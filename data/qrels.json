@@ -1,0 +1,556 @@
+[
+  {
+    "query_id": "Q01",
+    "query": "DRP-24V240W-S1",
+    "category": "exact_sku_code",
+    "relevance": {
+      "DRP-24V240W-S1": 2,
+      "DRP-24V240W-RED": 1
+    }
+  },
+  {
+    "query_id": "Q02",
+    "query": "DRP-48V480W-S3",
+    "category": "exact_sku_code",
+    "relevance": {
+      "DRP-48V480W-S3": 2,
+      "DRP-24V480W-S3": 1
+    }
+  },
+  {
+    "query_id": "Q03",
+    "query": "replacement for ISW-8POE-2SFP",
+    "category": "exact_sku_code",
+    "relevance": {
+      "ISW-8POE-2SFP": 2,
+      "ISW-8POE-IP67": 1
+    }
+  },
+  {
+    "query_id": "Q04",
+    "query": "CAT6A-SFTP-305M-BLK",
+    "category": "exact_sku_code",
+    "relevance": {
+      "CAT6A-SFTP-305M-BLK": 2
+    }
+  },
+  {
+    "query_id": "Q05",
+    "query": "PROX-M12-NPN-8MM",
+    "category": "exact_sku_code",
+    "relevance": {
+      "PROX-M12-NPN-8MM": 2,
+      "PROX-M12-PNP-4MM": 1
+    }
+  },
+  {
+    "query_id": "Q06",
+    "query": "USLV-420MA-4M",
+    "category": "exact_sku_code",
+    "relevance": {
+      "USLV-420MA-4M": 2,
+      "USLV-RS485-8M": 1
+    }
+  },
+  {
+    "query_id": "Q07",
+    "query": "NEMA4X-403020-SS",
+    "category": "exact_sku_code",
+    "relevance": {
+      "NEMA4X-403020-SS": 2,
+      "NEMA4X-604025-SS": 1
+    }
+  },
+  {
+    "query_id": "Q08",
+    "query": "HTR-DIN-150W-PTC",
+    "category": "exact_sku_code",
+    "relevance": {
+      "HTR-DIN-150W-PTC": 2,
+      "HTR-DIN-50W-PTC": 1
+    }
+  },
+  {
+    "query_id": "Q09",
+    "query": "TB4-DOCK-96W-DUAL",
+    "category": "exact_sku_code",
+    "relevance": {
+      "TB4-DOCK-96W-DUAL": 2
+    }
+  },
+  {
+    "query_id": "Q10",
+    "query": "GAN-140W-USBC-4P",
+    "category": "exact_sku_code",
+    "relevance": {
+      "GAN-140W-USBC-4P": 2,
+      "GAN-240W-DESK-6P": 1
+    }
+  },
+  {
+    "query_id": "Q11",
+    "query": "UPS-2U-3000VA-ONL",
+    "category": "exact_sku_code",
+    "relevance": {
+      "UPS-2U-3000VA-ONL": 2,
+      "UPS-1U-1500VA-ONL": 1
+    }
+  },
+  {
+    "query_id": "Q12",
+    "query": "SSD-U2-3840G-PLP",
+    "category": "exact_sku_code",
+    "relevance": {
+      "SSD-U2-3840G-PLP": 2,
+      "SSD-U2-7680G-PLP": 1
+    }
+  },
+  {
+    "query_id": "Q13",
+    "query": "OSC-4CH-200M-LAB",
+    "category": "exact_sku_code",
+    "relevance": {
+      "OSC-4CH-200M-LAB": 2,
+      "OSC-4CH-500M-PRO": 1
+    }
+  },
+  {
+    "query_id": "Q14",
+    "query": "CAM-4K-TUR-IR30",
+    "category": "exact_sku_code",
+    "relevance": {
+      "CAM-4K-TUR-IR30": 2,
+      "CAM-4K-BUL-IR50": 1
+    }
+  },
+  {
+    "query_id": "Q15",
+    "query": "RFID-WIEG-NFC-IP65",
+    "category": "exact_sku_code",
+    "relevance": {
+      "RFID-WIEG-NFC-IP65": 2,
+      "RFID-KPAD-PIN-IP66": 1
+    }
+  },
+  {
+    "query_id": "Q16",
+    "query": "prevent moisture buildup and winter frost inside outdoor electrical control cabinet",
+    "category": "semantic_intent",
+    "relevance": {
+      "HTR-DIN-150W-PTC": 2,
+      "HTR-DIN-400W-FAN": 2,
+      "HYGRO-DIN-24V": 2,
+      "HTR-DIN-50W-PTC": 1,
+      "DESICC-DIN-500G": 1
+    }
+  },
+  {
+    "query_id": "Q17",
+    "query": "share one ultrawide display keyboard and mouse between two laptops on a desk",
+    "category": "semantic_intent",
+    "relevance": {
+      "KVM-2PC-4K120-USBC": 2,
+      "KVM-4PC-4K60-DP": 1
+    }
+  },
+  {
+    "query_id": "Q18",
+    "query": "detect steel parts moving down an assembly belt without touching them",
+    "category": "semantic_intent",
+    "relevance": {
+      "PROX-M12-PNP-4MM": 2,
+      "PROX-M18-PNP-12MM": 2,
+      "PROX-M12-NPN-8MM": 1,
+      "PROX-M30-PNP-22MM": 1
+    }
+  },
+  {
+    "query_id": "Q19",
+    "query": "connect old serial factory equipment to a modern Ethernet TCP network",
+    "category": "semantic_intent",
+    "relevance": {
+      "GW-MB-RS485-1P": 2,
+      "GW-MB-RS485-4P": 2,
+      "GW-OPCUA-EDGE": 1
+    }
+  },
+  {
+    "query_id": "Q20",
+    "query": "keep database servers running with zero interruption when building power fails",
+    "category": "semantic_intent",
+    "relevance": {
+      "UPS-2U-3000VA-ONL": 2,
+      "UPS-1U-1500VA-ONL": 2,
+      "ATS-1U-16A-DUAL": 1
+    }
+  },
+  {
+    "query_id": "Q21",
+    "query": "avoid losing written database pages on NVMe storage during sudden power cuts",
+    "category": "semantic_intent",
+    "relevance": {
+      "SSD-U2-3840G-PLP": 2,
+      "SSD-U2-7680G-PLP": 2,
+      "SSD-M2-1920G-PLP": 2
+    }
+  },
+  {
+    "query_id": "Q22",
+    "query": "stop a robot arm immediately if a worker puts their hand into the cell",
+    "category": "semantic_intent",
+    "relevance": {
+      "CURT-SAFE-900MM": 2,
+      "REL-SAFE-ESTOP": 1
+    }
+  },
+  {
+    "query_id": "Q23",
+    "query": "access BIOS and reinstall operating system remotely on a frozen headless server",
+    "category": "semantic_intent",
+    "relevance": {
+      "KVM-IP-1P-PIKVM": 2,
+      "CONS-ETH-4P": 1
+    }
+  },
+  {
+    "query_id": "Q24",
+    "query": "reduce wrist pain and forearm twisting during long coding hours",
+    "category": "semantic_intent",
+    "relevance": {
+      "MS-VERT-ERGO-WL": 2,
+      "KB-SPLIT-ERGO-QMK": 2,
+      "MS-TRACK-THUMB-WL": 1
+    }
+  },
+  {
+    "query_id": "Q25",
+    "query": "get instant alerts if cooling pipes drip water under raised server room floor",
+    "category": "semantic_intent",
+    "relevance": {
+      "LEAK-LORA-SPOT": 2,
+      "ENV-MON-RACK": 2,
+      "LEAK-ZIG-PUCK": 1
+    }
+  },
+  {
+    "query_id": "Q26",
+    "query": "keep meeting room lights from turning off while people sit quietly at the table",
+    "category": "semantic_intent",
+    "relevance": {
+      "PRES-MMW-ZIG": 2
+    }
+  },
+  {
+    "query_id": "Q27",
+    "query": "isolate noisy electrical ground loops ruining analog sensor signals to PLC",
+    "category": "semantic_intent",
+    "relevance": {
+      "LOOP-ISO-420": 2,
+      "TEMP-KTYPE-DIN": 1
+    }
+  },
+  {
+    "query_id": "Q28",
+    "query": "remotely reboot a hung network switch port by port over SNMP",
+    "category": "semantic_intent",
+    "relevance": {
+      "PDU-1U-SW-8C13": 2
+    }
+  },
+  {
+    "query_id": "Q29",
+    "query": "cool a sealed outdoor electronics box without letting factory dust inside",
+    "category": "semantic_intent",
+    "relevance": {
+      "COOL-PELT-100W": 2,
+      "COOL-PELT-200W": 2,
+      "COOL-AC-1000W": 2,
+      "HEX-AIR2AIR-35W": 1
+    }
+  },
+  {
+    "query_id": "Q30",
+    "query": "monitor stuffy conference room air freshness so ventilation kicks in automatically",
+    "category": "semantic_intent",
+    "relevance": {
+      "CO2-NDIR-ZIG-MAT": 2,
+      "CO2-LORA-EINK": 2,
+      "PM25-MODB-WALL": 1
+    }
+  },
+  {
+    "query_id": "Q31",
+    "query": "24V 240W redundant DIN rail power supply ORing",
+    "category": "attribute_spec",
+    "relevance": {
+      "DRP-24V240W-RED": 2,
+      "DRP-24V480W-RED": 1,
+      "ORING-24V-40A": 1,
+      "DRP-24V240W-S1": 1
+    }
+  },
+  {
+    "query_id": "Q32",
+    "query": "IP67 waterproof outdoor 8 port PoE switch M12 SFP",
+    "category": "attribute_spec",
+    "relevance": {
+      "ISW-8POE-IP67": 2,
+      "ISW-8POE-2SFP": 1
+    }
+  },
+  {
+    "query_id": "Q33",
+    "query": "4 channel 200MHz 12 bit bench oscilloscope",
+    "category": "attribute_spec",
+    "relevance": {
+      "OSC-4CH-200M-LAB": 2,
+      "OSC-4CH-500M-PRO": 1,
+      "OSC-2CH-100M-LAB": 1
+    }
+  },
+  {
+    "query_id": "Q34",
+    "query": "1200 lb holding force fail safe electromagnetic door lock",
+    "category": "attribute_spec",
+    "relevance": {
+      "MAG-LOCK-1200LB": 2,
+      "MAG-LOCK-600LB": 1,
+      "BRKT-ZL-1200": 1
+    }
+  },
+  {
+    "query_id": "Q35",
+    "query": "140W 4 port USB-C PD 3.1 GaN charger",
+    "category": "attribute_spec",
+    "relevance": {
+      "GAN-140W-USBC-4P": 2,
+      "GAN-240W-DESK-6P": 1,
+      "GAN-65W-USBC-3P": 1
+    }
+  },
+  {
+    "query_id": "Q36",
+    "query": "316 stainless steel NEMA 4X enclosure 400x300x200",
+    "category": "attribute_spec",
+    "relevance": {
+      "NEMA4X-403020-SS": 2,
+      "NEMA4X-604025-SS": 1
+    }
+  },
+  {
+    "query_id": "Q37",
+    "query": "Class I Div 2 hazardous location 24V 240W DIN rail power supply",
+    "category": "attribute_spec",
+    "relevance": {
+      "DRP-24V240W-EX": 2,
+      "DRP-24V120W-EX": 1
+    }
+  },
+  {
+    "query_id": "Q38",
+    "query": "dual SIM 5G industrial cellular router WireGuard VPN",
+    "category": "attribute_spec",
+    "relevance": {
+      "RTR-5G-DUALSIM": 2,
+      "RTR-4G-LTE-DIN": 1
+    }
+  },
+  {
+    "query_id": "Q39",
+    "query": "3 channel linear low noise programmable DC bench power supply 30V 5A",
+    "category": "attribute_spec",
+    "relevance": {
+      "BPSU-3CH-30V5A": 2
+    }
+  },
+  {
+    "query_id": "Q40",
+    "query": "25GbE dual port SFP28 PCIe server NIC RDMA",
+    "category": "attribute_spec",
+    "relevance": {
+      "NIC-25G-DUAL-SFP28": 2,
+      "DAC-25G-SFP28-2M": 1
+    }
+  },
+  {
+    "query_id": "Q41",
+    "query": "Thunderbolt 4 dock 96W charging dual 4K 2.5GbE",
+    "category": "attribute_spec",
+    "relevance": {
+      "TB4-DOCK-96W-DUAL": 2,
+      "DOCK-USBC-TRIPLE": 1
+    }
+  },
+  {
+    "query_id": "Q42",
+    "query": "4K 8MP outdoor PoE turret security camera 30m IR IP67",
+    "category": "attribute_spec",
+    "relevance": {
+      "CAM-4K-TUR-IR30": 2,
+      "CAM-4K-BUL-IR50": 1
+    }
+  },
+  {
+    "query_id": "Q43",
+    "query": "True RMS 600A AC DC clamp meter inrush CAT IV",
+    "category": "attribute_spec",
+    "relevance": {
+      "CLAMP-TRMS-600A": 2,
+      "DMM-HAND-IP67": 1
+    }
+  },
+  {
+    "query_id": "Q44",
+    "query": "75 percent low profile wireless mechanical keyboard QMK hot swap",
+    "category": "attribute_spec",
+    "relevance": {
+      "KB-MECH-75-LP-WL": 2,
+      "KB-TKL-80-SILENT": 1
+    }
+  },
+  {
+    "query_id": "Q45",
+    "query": "outdoor UV shielded Cat6A S/FTP 305m solid copper cable",
+    "category": "attribute_spec",
+    "relevance": {
+      "CAT6A-SFTP-305M-BLK": 2,
+      "CAT6-UTP-305M-GRY": 1
+    }
+  },
+  {
+    "query_id": "Q46",
+    "query": "compact fast power brick to charge MacBook Pro and phone together",
+    "category": "ambiguous_synonym",
+    "relevance": {
+      "GAN-140W-USBC-4P": 2,
+      "GAN-240W-DESK-6P": 2,
+      "GAN-65W-USBC-3P": 1
+    }
+  },
+  {
+    "query_id": "Q47",
+    "query": "heat camera to spot hot circuit breakers and loose electrical lugs",
+    "category": "ambiguous_synonym",
+    "relevance": {
+      "THERM-CAM-256-PRO": 2,
+      "THERM-CAM-384-IND": 2
+    }
+  },
+  {
+    "query_id": "Q48",
+    "query": "copper to optical gigabit ethernet fiber converter box",
+    "category": "ambiguous_synonym",
+    "relevance": {
+      "FMC-1G-RJ45-SFP": 2,
+      "FMC-1G-POE-SC": 1
+    }
+  },
+  {
+    "query_id": "Q49",
+    "query": "no-touch water height gauge for storage tank",
+    "category": "ambiguous_synonym",
+    "relevance": {
+      "USLV-420MA-4M": 2,
+      "USLV-RS485-8M": 2,
+      "RADAR-80G-20M": 1
+    }
+  },
+  {
+    "query_id": "Q50",
+    "query": "employee keycard badge tap reader for office door entry",
+    "category": "ambiguous_synonym",
+    "relevance": {
+      "RFID-WIEG-NFC-IP65": 2,
+      "RFID-KPAD-PIN-IP66": 2,
+      "CTRL-DOOR-4P-POE": 1
+    }
+  },
+  {
+    "query_id": "Q51",
+    "query": "battery backup module for 24 volt PLC cabinet power rail",
+    "category": "ambiguous_synonym",
+    "relevance": {
+      "DCUPS-24V-20A": 2,
+      "DCUPS-24V-10A": 2,
+      "BUF-24V-20A-CAP": 1
+    }
+  },
+  {
+    "query_id": "Q52",
+    "query": "twinax copper patch cable for 25G rack switch to server NIC",
+    "category": "ambiguous_synonym",
+    "relevance": {
+      "DAC-25G-SFP28-2M": 2,
+      "DAC-10G-SFPP-3M": 1
+    }
+  },
+  {
+    "query_id": "Q53",
+    "query": "wave hand contactless exit switch for magnetic door lock",
+    "category": "ambiguous_synonym",
+    "relevance": {
+      "REX-TOUCH-IR": 2
+    }
+  },
+  {
+    "query_id": "Q54",
+    "query": "fast heat-up precision electronics soldering iron for SMD board rework",
+    "category": "ambiguous_synonym",
+    "relevance": {
+      "SOLDER-ESD-120W": 2,
+      "HOTAIR-REWORK-1KW": 1
+    }
+  },
+  {
+    "query_id": "Q55",
+    "query": "stack light beacon tower with alarm horn for factory machine status",
+    "category": "ambiguous_synonym",
+    "relevance": {
+      "TOWER-LED-3SEG": 2
+    }
+  },
+  {
+    "query_id": "Q56",
+    "query": "long fiber optic DisplayPort cord for 4K 144Hz monitor across room",
+    "category": "ambiguous_synonym",
+    "relevance": {
+      "DP14-AOC-15M": 2,
+      "HDMI21-AOC-10M": 1
+    }
+  },
+  {
+    "query_id": "Q57",
+    "query": "hardware two-factor security token key for GitHub and SSH login",
+    "category": "ambiguous_synonym",
+    "relevance": {
+      "YUBI-FIDO2-USBC": 2
+    }
+  },
+  {
+    "query_id": "Q58",
+    "query": "camera that reads car license plates and opens parking gate automatically",
+    "category": "ambiguous_synonym",
+    "relevance": {
+      "CAM-ANPR-LPR": 2,
+      "CAM-4K-BUL-IR50": 1
+    }
+  },
+  {
+    "query_id": "Q59",
+    "query": "clamp-on current sensor for energy metering without disconnecting power wires",
+    "category": "ambiguous_synonym",
+    "relevance": {
+      "CT-SPLIT-200A": 2,
+      "CLAMP-TRMS-600A": 1
+    }
+  },
+  {
+    "query_id": "Q60",
+    "query": "wireless weatherproof gateway for long-range battery IoT field sensors",
+    "category": "ambiguous_synonym",
+    "relevance": {
+      "LORA-GW-IP67": 2,
+      "RTR-5G-DUALSIM": 1
+    }
+  }
+]

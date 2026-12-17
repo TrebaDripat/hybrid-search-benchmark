@@ -1,0 +1,4382 @@
+[
+  {
+    "product_id": "PRD-0001",
+    "sku": "DRP-12V60W-S1",
+    "title": "MeanWell 12V 60W DIN Rail Switching Power Supply (Single-Phase)",
+    "brand": "MeanWell",
+    "category": "Industrial Power Supplies",
+    "description": "Compact metal-chassis DIN-rail power supply delivering regulated 12V DC at 5A from single-phase AC mains. Includes overload protection, active PFC, and wide -25C to +70C operating envelope for factory automation panels.",
+    "specs": {
+      "voltage": "12V",
+      "power": "60W",
+      "current": "5A",
+      "phase": "single-phase",
+      "mount": "TS-35 DIN rail",
+      "ingress": "IP20"
+    },
+    "price_usd": 42.0
+  },
+  {
+    "product_id": "PRD-0002",
+    "sku": "DRP-12V120W-S1",
+    "title": "PhoenixGrid 12V 120W DIN Rail Switching Power Supply (Single-Phase)",
+    "brand": "PhoenixGrid",
+    "category": "Industrial Power Supplies",
+    "description": "Compact metal-chassis DIN-rail power supply delivering regulated 12V DC at 10A from single-phase AC mains. Includes overload protection, active PFC, and wide -25C to +70C operating envelope for factory automation panels.",
+    "specs": {
+      "voltage": "12V",
+      "power": "120W",
+      "current": "10A",
+      "phase": "single-phase",
+      "mount": "TS-35 DIN rail",
+      "ingress": "IP20"
+    },
+    "price_usd": 64.0
+  },
+  {
+    "product_id": "PRD-0003",
+    "sku": "DRP-12V240W-S1",
+    "title": "TracoCore 12V 240W DIN Rail Switching Power Supply (Single-Phase)",
+    "brand": "TracoCore",
+    "category": "Industrial Power Supplies",
+    "description": "Compact metal-chassis DIN-rail power supply delivering regulated 12V DC at 20A from single-phase AC mains. Includes overload protection, active PFC, and wide -25C to +70C operating envelope for factory automation panels.",
+    "specs": {
+      "voltage": "12V",
+      "power": "240W",
+      "current": "20A",
+      "phase": "single-phase",
+      "mount": "TS-35 DIN rail",
+      "ingress": "IP20"
+    },
+    "price_usd": 108.0
+  },
+  {
+    "product_id": "PRD-0004",
+    "sku": "DRP-24V60W-S1",
+    "title": "DeltaRail 24V 60W DIN Rail Switching Power Supply (Single-Phase)",
+    "brand": "DeltaRail",
+    "category": "Industrial Power Supplies",
+    "description": "Compact metal-chassis DIN-rail power supply delivering regulated 24V DC at 2.5A from single-phase AC mains. Includes overload protection, active PFC, and wide -25C to +70C operating envelope for factory automation panels.",
+    "specs": {
+      "voltage": "24V",
+      "power": "60W",
+      "current": "2.5A",
+      "phase": "single-phase",
+      "mount": "TS-35 DIN rail",
+      "ingress": "IP20"
+    },
+    "price_usd": 46.0
+  },
+  {
+    "product_id": "PRD-0005",
+    "sku": "DRP-24V120W-S1",
+    "title": "MeanWell 24V 120W DIN Rail Switching Power Supply (Single-Phase)",
+    "brand": "MeanWell",
+    "category": "Industrial Power Supplies",
+    "description": "Compact metal-chassis DIN-rail power supply delivering regulated 24V DC at 5A from single-phase AC mains. Includes overload protection, active PFC, and wide -25C to +70C operating envelope for factory automation panels.",
+    "specs": {
+      "voltage": "24V",
+      "power": "120W",
+      "current": "5A",
+      "phase": "single-phase",
+      "mount": "TS-35 DIN rail",
+      "ingress": "IP20"
+    },
+    "price_usd": 72.0
+  },
+  {
+    "product_id": "PRD-0006",
+    "sku": "DRP-24V240W-S1",
+    "title": "PhoenixGrid 24V 240W DIN Rail Switching Power Supply (Single-Phase)",
+    "brand": "PhoenixGrid",
+    "category": "Industrial Power Supplies",
+    "description": "Compact metal-chassis DIN-rail power supply delivering regulated 24V DC at 10A from single-phase AC mains. Includes overload protection, active PFC, and wide -25C to +70C operating envelope for factory automation panels.",
+    "specs": {
+      "voltage": "24V",
+      "power": "240W",
+      "current": "10A",
+      "phase": "single-phase",
+      "mount": "TS-35 DIN rail",
+      "ingress": "IP20"
+    },
+    "price_usd": 118.0
+  },
+  {
+    "product_id": "PRD-0007",
+    "sku": "DRP-24V480W-S1",
+    "title": "TracoCore 24V 480W DIN Rail Switching Power Supply (Single-Phase)",
+    "brand": "TracoCore",
+    "category": "Industrial Power Supplies",
+    "description": "Compact metal-chassis DIN-rail power supply delivering regulated 24V DC at 20A from single-phase AC mains. Includes overload protection, active PFC, and wide -25C to +70C operating envelope for factory automation panels.",
+    "specs": {
+      "voltage": "24V",
+      "power": "480W",
+      "current": "20A",
+      "phase": "single-phase",
+      "mount": "TS-35 DIN rail",
+      "ingress": "IP20"
+    },
+    "price_usd": 196.0
+  },
+  {
+    "product_id": "PRD-0008",
+    "sku": "DRP-24V480W-S3",
+    "title": "DeltaRail 24V 480W DIN Rail Switching Power Supply (Three-Phase)",
+    "brand": "DeltaRail",
+    "category": "Industrial Power Supplies",
+    "description": "Compact metal-chassis DIN-rail power supply delivering regulated 24V DC at 20A from three-phase AC mains. Includes overload protection, active PFC, and wide -25C to +70C operating envelope for factory automation panels.",
+    "specs": {
+      "voltage": "24V",
+      "power": "480W",
+      "current": "20A",
+      "phase": "three-phase",
+      "mount": "TS-35 DIN rail",
+      "ingress": "IP20"
+    },
+    "price_usd": 224.0
+  },
+  {
+    "product_id": "PRD-0009",
+    "sku": "DRP-24V960W-S3",
+    "title": "MeanWell 24V 960W DIN Rail Switching Power Supply (Three-Phase)",
+    "brand": "MeanWell",
+    "category": "Industrial Power Supplies",
+    "description": "Compact metal-chassis DIN-rail power supply delivering regulated 24V DC at 40A from three-phase AC mains. Includes overload protection, active PFC, and wide -25C to +70C operating envelope for factory automation panels.",
+    "specs": {
+      "voltage": "24V",
+      "power": "960W",
+      "current": "40A",
+      "phase": "three-phase",
+      "mount": "TS-35 DIN rail",
+      "ingress": "IP20"
+    },
+    "price_usd": 365.0
+  },
+  {
+    "product_id": "PRD-0010",
+    "sku": "DRP-48V120W-S1",
+    "title": "PhoenixGrid 48V 120W DIN Rail Switching Power Supply (Single-Phase)",
+    "brand": "PhoenixGrid",
+    "category": "Industrial Power Supplies",
+    "description": "Compact metal-chassis DIN-rail power supply delivering regulated 48V DC at 2.5A from single-phase AC mains. Includes overload protection, active PFC, and wide -25C to +70C operating envelope for factory automation panels.",
+    "specs": {
+      "voltage": "48V",
+      "power": "120W",
+      "current": "2.5A",
+      "phase": "single-phase",
+      "mount": "TS-35 DIN rail",
+      "ingress": "IP20"
+    },
+    "price_usd": 79.0
+  },
+  {
+    "product_id": "PRD-0011",
+    "sku": "DRP-48V240W-S1",
+    "title": "TracoCore 48V 240W DIN Rail Switching Power Supply (Single-Phase)",
+    "brand": "TracoCore",
+    "category": "Industrial Power Supplies",
+    "description": "Compact metal-chassis DIN-rail power supply delivering regulated 48V DC at 5A from single-phase AC mains. Includes overload protection, active PFC, and wide -25C to +70C operating envelope for factory automation panels.",
+    "specs": {
+      "voltage": "48V",
+      "power": "240W",
+      "current": "5A",
+      "phase": "single-phase",
+      "mount": "TS-35 DIN rail",
+      "ingress": "IP20"
+    },
+    "price_usd": 129.0
+  },
+  {
+    "product_id": "PRD-0012",
+    "sku": "DRP-48V480W-S3",
+    "title": "DeltaRail 48V 480W DIN Rail Switching Power Supply (Three-Phase)",
+    "brand": "DeltaRail",
+    "category": "Industrial Power Supplies",
+    "description": "Compact metal-chassis DIN-rail power supply delivering regulated 48V DC at 10A from three-phase AC mains. Includes overload protection, active PFC, and wide -25C to +70C operating envelope for factory automation panels.",
+    "specs": {
+      "voltage": "48V",
+      "power": "480W",
+      "current": "10A",
+      "phase": "three-phase",
+      "mount": "TS-35 DIN rail",
+      "ingress": "IP20"
+    },
+    "price_usd": 238.0
+  },
+  {
+    "product_id": "PRD-0013",
+    "sku": "DRP-24V240W-RED",
+    "title": "PhoenixGrid 24V 240W Redundant DIN Rail Power Supply with Integrated ORing Diode",
+    "brand": "PhoenixGrid",
+    "category": "Industrial Power Supplies",
+    "description": "Dual-bus N+1 redundant 24V 240W DIN-rail power supply with built-in MOSFET ORing decoupling, DC-OK relay contact, and hot-swap parallel load sharing for mission-critical PLC cabinets.",
+    "specs": {
+      "voltage": "24V",
+      "power": "240W",
+      "feature": "N+1 redundant ORing",
+      "mount": "DIN rail"
+    },
+    "price_usd": 189.0
+  },
+  {
+    "product_id": "PRD-0014",
+    "sku": "DRP-24V480W-RED",
+    "title": "PhoenixGrid 24V 480W Redundant DIN Rail Power Supply with Active Load Sharing",
+    "brand": "PhoenixGrid",
+    "category": "Industrial Power Supplies",
+    "description": "High-capacity N+1 redundant 24V 480W DIN-rail supply featuring active current balancing, protective conformal coating, and zero-interruption failover on dual AC feeds.",
+    "specs": {
+      "voltage": "24V",
+      "power": "480W",
+      "feature": "N+1 redundant",
+      "mount": "DIN rail"
+    },
+    "price_usd": 289.0
+  },
+  {
+    "product_id": "PRD-0015",
+    "sku": "DRP-24V120W-EX",
+    "title": "TracoCore 24V 120W Hazardous Location Class I Div 2 DIN Rail PSU",
+    "brand": "TracoCore",
+    "category": "Industrial Power Supplies",
+    "description": "ATEX and UL Class I Division 2 certified 24V 120W DIN-rail power supply engineered for oil, gas, and petrochemical control cabinets with conformal-coated PCB.",
+    "specs": {
+      "voltage": "24V",
+      "power": "120W",
+      "certification": "Class I Div 2 / ATEX",
+      "mount": "DIN rail"
+    },
+    "price_usd": 162.0
+  },
+  {
+    "product_id": "PRD-0016",
+    "sku": "DRP-24V240W-EX",
+    "title": "TracoCore 24V 240W Hazardous Location Class I Div 2 DIN Rail PSU",
+    "brand": "TracoCore",
+    "category": "Industrial Power Supplies",
+    "description": "Explosion-zone rated Class I Div 2 and ATEX 24V 240W industrial power supply with 150% peak power boost for inductive valve actuation.",
+    "specs": {
+      "voltage": "24V",
+      "power": "240W",
+      "certification": "Class I Div 2 / ATEX",
+      "mount": "DIN rail"
+    },
+    "price_usd": 215.0
+  },
+  {
+    "product_id": "PRD-0017",
+    "sku": "DCUPS-24V-20A",
+    "title": "DeltaRail 24V 20A DIN Rail DC-UPS Controller for AGM and LiFePO4 Batteries",
+    "brand": "DeltaRail",
+    "category": "Industrial Power Supplies",
+    "description": "Uninterruptible 24V DC backup controller managing external 24V battery banks with temperature-compensated charging, USB diagnostics, and zero-drop DC bus holdover.",
+    "specs": {
+      "voltage": "24V",
+      "current": "20A",
+      "type": "DC-UPS controller",
+      "mount": "DIN rail"
+    },
+    "price_usd": 210.0
+  },
+  {
+    "product_id": "PRD-0018",
+    "sku": "DCUPS-24V-10A",
+    "title": "DeltaRail 24V 10A Compact DIN Rail DC-UPS Battery Backup Module",
+    "brand": "DeltaRail",
+    "category": "Industrial Power Supplies",
+    "description": "Slim 24V 10A industrial DC-UPS module sustaining PLC CPUs and telemetry gateways during mains brownouts with dry-contact battery health alarms.",
+    "specs": {
+      "voltage": "24V",
+      "current": "10A",
+      "type": "DC-UPS controller",
+      "mount": "DIN rail"
+    },
+    "price_usd": 148.0
+  },
+  {
+    "product_id": "PRD-0019",
+    "sku": "BUF-24V-20A-CAP",
+    "title": "MeanWell 24V 20A Maintenance-Free Ultracapacitor Buffer Module",
+    "brand": "MeanWell",
+    "category": "Industrial Power Supplies",
+    "description": "Electrolytic and ultracapacitor DIN-rail buffer module providing 250ms to 4s ride-through during brief AC sags without chemical batteries.",
+    "specs": {
+      "voltage": "24V",
+      "current": "20A",
+      "type": "capacitor buffer",
+      "mount": "DIN rail"
+    },
+    "price_usd": 175.0
+  },
+  {
+    "product_id": "PRD-0020",
+    "sku": "ORING-24V-40A",
+    "title": "MeanWell 24V 40A Dual-Input DIN Rail Redundancy ORing Module",
+    "brand": "MeanWell",
+    "category": "Industrial Power Supplies",
+    "description": "Low-loss MOSFET redundancy module combining two independent 24V DIN-rail power supplies onto one fault-tolerant control bus with dual DC-OK relays.",
+    "specs": {
+      "voltage": "24V",
+      "current": "40A",
+      "type": "redundancy module",
+      "mount": "DIN rail"
+    },
+    "price_usd": 84.0
+  },
+  {
+    "product_id": "PRD-0021",
+    "sku": "DCDC-48T24-120W",
+    "title": "MeanWell 48V to 24V 120W Isolated DC-DC Converter",
+    "brand": "MeanWell",
+    "category": "Industrial Power Supplies",
+    "description": "Galvanically isolated 48V to 24V 120W DC-DC voltage converter for telecom racks and vehicle/mobile control panels.",
+    "specs": {
+      "voltage": "48V to 24V",
+      "power": "120W",
+      "ingress": "IP20",
+      "mount": "DIN rail"
+    },
+    "price_usd": 88.0
+  },
+  {
+    "product_id": "PRD-0022",
+    "sku": "DCDC-48T12-120W",
+    "title": "PhoenixGrid 48V to 12V 120W Isolated DC-DC Converter",
+    "brand": "PhoenixGrid",
+    "category": "Industrial Power Supplies",
+    "description": "Galvanically isolated 48V to 12V 120W DC-DC voltage converter for telecom racks and vehicle/mobile control panels.",
+    "specs": {
+      "voltage": "48V to 12V",
+      "power": "120W",
+      "ingress": "IP20",
+      "mount": "DIN rail"
+    },
+    "price_usd": 86.0
+  },
+  {
+    "product_id": "PRD-0023",
+    "sku": "DCDC-24T12-60W",
+    "title": "TracoCore 24V to 12V 60W Isolated DC-DC Converter",
+    "brand": "TracoCore",
+    "category": "Industrial Power Supplies",
+    "description": "Galvanically isolated 24V to 12V 60W DC-DC voltage converter for telecom racks and vehicle/mobile control panels.",
+    "specs": {
+      "voltage": "24V to 12V",
+      "power": "60W",
+      "ingress": "IP20",
+      "mount": "DIN rail"
+    },
+    "price_usd": 54.0
+  },
+  {
+    "product_id": "PRD-0024",
+    "sku": "DCDC-24T5-30W",
+    "title": "DeltaRail 24V to 5V 30W Isolated DC-DC Converter",
+    "brand": "DeltaRail",
+    "category": "Industrial Power Supplies",
+    "description": "Galvanically isolated 24V to 5V 30W DC-DC voltage converter for telecom racks and vehicle/mobile control panels.",
+    "specs": {
+      "voltage": "24V to 5V",
+      "power": "30W",
+      "ingress": "IP20",
+      "mount": "DIN rail"
+    },
+    "price_usd": 44.0
+  },
+  {
+    "product_id": "PRD-0025",
+    "sku": "DCDC-12T24-120W",
+    "title": "MeanWell 12V to 24V 120W Isolated DC-DC Converter",
+    "brand": "MeanWell",
+    "category": "Industrial Power Supplies",
+    "description": "Galvanically isolated 12V to 24V 120W DC-DC voltage converter for telecom racks and vehicle/mobile control panels.",
+    "specs": {
+      "voltage": "12V to 24V",
+      "power": "120W",
+      "ingress": "IP20",
+      "mount": "DIN rail"
+    },
+    "price_usd": 91.0
+  },
+  {
+    "product_id": "PRD-0026",
+    "sku": "DCDC-24T48-240W",
+    "title": "PhoenixGrid 24V to 48V 240W Isolated DC-DC Converter",
+    "brand": "PhoenixGrid",
+    "category": "Industrial Power Supplies",
+    "description": "Galvanically isolated 24V to 48V 240W DC-DC voltage converter for telecom racks and vehicle/mobile control panels.",
+    "specs": {
+      "voltage": "24V to 48V",
+      "power": "240W",
+      "ingress": "IP20",
+      "mount": "DIN rail"
+    },
+    "price_usd": 134.0
+  },
+  {
+    "product_id": "PRD-0027",
+    "sku": "IP67-12V100W-LED",
+    "title": "TracoCore 12V DC 100W Waterproof Sealed Power Supply",
+    "brand": "TracoCore",
+    "category": "Industrial Power Supplies",
+    "description": "Fully potted IP67 dustproof and waterproof 12V DC 100W outdoor power supply for harsh washdown and signage installations.",
+    "specs": {
+      "voltage": "12V DC",
+      "power": "100W",
+      "ingress": "IP67",
+      "mount": "chassis mount"
+    },
+    "price_usd": 58.0
+  },
+  {
+    "product_id": "PRD-0028",
+    "sku": "IP67-24V150W-LED",
+    "title": "DeltaRail 24V DC 150W Waterproof Sealed Power Supply",
+    "brand": "DeltaRail",
+    "category": "Industrial Power Supplies",
+    "description": "Fully potted IP67 dustproof and waterproof 24V DC 150W outdoor power supply for harsh washdown and signage installations.",
+    "specs": {
+      "voltage": "24V DC",
+      "power": "150W",
+      "ingress": "IP67",
+      "mount": "chassis mount"
+    },
+    "price_usd": 74.0
+  },
+  {
+    "product_id": "PRD-0029",
+    "sku": "IP67-24V240W-OUT",
+    "title": "MeanWell 24V DC 240W Waterproof Sealed Power Supply",
+    "brand": "MeanWell",
+    "category": "Industrial Power Supplies",
+    "description": "Fully potted IP67 dustproof and waterproof 24V DC 240W outdoor power supply for harsh washdown and signage installations.",
+    "specs": {
+      "voltage": "24V DC",
+      "power": "240W",
+      "ingress": "IP67",
+      "mount": "outdoor aluminum"
+    },
+    "price_usd": 112.0
+  },
+  {
+    "product_id": "PRD-0030",
+    "sku": "IP67-48V320W-OUT",
+    "title": "PhoenixGrid 48V DC 320W Waterproof Sealed Power Supply",
+    "brand": "PhoenixGrid",
+    "category": "Industrial Power Supplies",
+    "description": "Fully potted IP67 dustproof and waterproof 48V DC 320W outdoor power supply for harsh washdown and signage installations.",
+    "specs": {
+      "voltage": "48V DC",
+      "power": "320W",
+      "ingress": "IP67",
+      "mount": "outdoor aluminum"
+    },
+    "price_usd": 149.0
+  },
+  {
+    "product_id": "PRD-0031",
+    "sku": "ENC-5V50W-LRS",
+    "title": "TracoCore 5V DC 50W Enclosed AC-DC Switching Power Supply",
+    "brand": "TracoCore",
+    "category": "Industrial Power Supplies",
+    "description": "Low-profile 1U enclosed 5V DC 50W AC-DC power supply with screw terminals and 5G vibration resistance.",
+    "specs": {
+      "voltage": "5V DC",
+      "power": "50W",
+      "ingress": "IP20",
+      "mount": "enclosed perforated"
+    },
+    "price_usd": 21.0
+  },
+  {
+    "product_id": "PRD-0032",
+    "sku": "ENC-12V150W-LRS",
+    "title": "DeltaRail 12V DC 150W Enclosed AC-DC Switching Power Supply",
+    "brand": "DeltaRail",
+    "category": "Industrial Power Supplies",
+    "description": "Low-profile 1U enclosed 12V DC 150W AC-DC power supply with screw terminals and 5G vibration resistance.",
+    "specs": {
+      "voltage": "12V DC",
+      "power": "150W",
+      "ingress": "IP20",
+      "mount": "enclosed perforated"
+    },
+    "price_usd": 29.0
+  },
+  {
+    "product_id": "PRD-0033",
+    "sku": "ENC-24V150W-LRS",
+    "title": "MeanWell 24V DC 150W Enclosed AC-DC Switching Power Supply",
+    "brand": "MeanWell",
+    "category": "Industrial Power Supplies",
+    "description": "Low-profile 1U enclosed 24V DC 150W AC-DC power supply with screw terminals and 5G vibration resistance.",
+    "specs": {
+      "voltage": "24V DC",
+      "power": "150W",
+      "ingress": "IP20",
+      "mount": "enclosed perforated"
+    },
+    "price_usd": 31.0
+  },
+  {
+    "product_id": "PRD-0034",
+    "sku": "ENC-24V350W-LRS",
+    "title": "PhoenixGrid 24V DC 350W Enclosed AC-DC Switching Power Supply",
+    "brand": "PhoenixGrid",
+    "category": "Industrial Power Supplies",
+    "description": "Low-profile 1U enclosed 24V DC 350W AC-DC power supply with screw terminals and 5G vibration resistance.",
+    "specs": {
+      "voltage": "24V DC",
+      "power": "350W",
+      "ingress": "IP20",
+      "mount": "enclosed perforated"
+    },
+    "price_usd": 45.0
+  },
+  {
+    "product_id": "PRD-0035",
+    "sku": "ENC-48V350W-LRS",
+    "title": "TracoCore 48V DC 350W Enclosed AC-DC Switching Power Supply",
+    "brand": "TracoCore",
+    "category": "Industrial Power Supplies",
+    "description": "Low-profile 1U enclosed 48V DC 350W AC-DC power supply with screw terminals and 5G vibration resistance.",
+    "specs": {
+      "voltage": "48V DC",
+      "power": "350W",
+      "ingress": "IP20",
+      "mount": "enclosed perforated"
+    },
+    "price_usd": 48.0
+  },
+  {
+    "product_id": "PRD-0036",
+    "sku": "POE-INJ-48V90W",
+    "title": "DeltaRail 54V DC 90W Industrial PoE++ Power Injector",
+    "brand": "DeltaRail",
+    "category": "Industrial Power Supplies",
+    "description": "Hardened IEEE 802.3bt/at 90W gigabit Ethernet power injector supplying 54V DC over Cat6 cabling to remote cameras and access points.",
+    "specs": {
+      "voltage": "54V DC",
+      "power": "90W",
+      "ingress": "IP30",
+      "mount": "DIN rail"
+    },
+    "price_usd": 92.0
+  },
+  {
+    "product_id": "PRD-0037",
+    "sku": "POE-INJ-48V30W",
+    "title": "MeanWell 48V DC 30W Industrial PoE++ Power Injector",
+    "brand": "MeanWell",
+    "category": "Industrial Power Supplies",
+    "description": "Hardened IEEE 802.3bt/at 30W gigabit Ethernet power injector supplying 48V DC over Cat6 cabling to remote cameras and access points.",
+    "specs": {
+      "voltage": "48V DC",
+      "power": "30W",
+      "ingress": "IP30",
+      "mount": "DIN rail"
+    },
+    "price_usd": 52.0
+  },
+  {
+    "product_id": "PRD-0038",
+    "sku": "SOLAR-MPPT-24V20A",
+    "title": "PhoenixGrid 12V/24V DC 520W Industrial DIN Rail MPPT Solar Charge Controller",
+    "brand": "PhoenixGrid",
+    "category": "Industrial Power Supplies",
+    "description": "Wide-temperature MPPT solar charge controller regulating 12V/24V DC battery systems for off-grid telemetry cabinets.",
+    "specs": {
+      "voltage": "12V/24V DC",
+      "power": "520W",
+      "ingress": "IP32",
+      "mount": "DIN rail"
+    },
+    "price_usd": 139.0
+  },
+  {
+    "product_id": "PRD-0039",
+    "sku": "EFUSE-24V-4CH",
+    "title": "TracoCore 24V DC 4x10A Electronic Multi-Channel Circuit Breaker",
+    "brand": "TracoCore",
+    "category": "Industrial Power Supplies",
+    "description": "Selective electronic fuse module protecting 4x10A 24V branch loads so a short circuit on one sensor never collapses the main PLC rail.",
+    "specs": {
+      "voltage": "24V DC",
+      "power": "4x10A",
+      "ingress": "IP20",
+      "mount": "DIN rail"
+    },
+    "price_usd": 118.0
+  },
+  {
+    "product_id": "PRD-0040",
+    "sku": "EFUSE-24V-8CH",
+    "title": "DeltaRail 24V DC 8x10A Electronic Multi-Channel Circuit Breaker",
+    "brand": "DeltaRail",
+    "category": "Industrial Power Supplies",
+    "description": "Selective electronic fuse module protecting 8x10A 24V branch loads so a short circuit on one sensor never collapses the main PLC rail.",
+    "specs": {
+      "voltage": "24V DC",
+      "power": "8x10A",
+      "ingress": "IP20",
+      "mount": "DIN rail"
+    },
+    "price_usd": 174.0
+  },
+  {
+    "product_id": "PRD-0041",
+    "sku": "ISW-5G-UNM",
+    "title": "MoxaEdge 5-Port Unmanaged Gigabit Industrial DIN Rail Switch",
+    "brand": "MoxaEdge",
+    "category": "Industrial Networking",
+    "description": "Compact IP30 5-port 10/100/1000BaseT unmanaged Ethernet switch with redundant 12-48V DC power inputs for factory floor cabinets.",
+    "specs": {
+      "ports": "5x RJ45 1GbE",
+      "management": "unmanaged",
+      "poe": "no",
+      "ingress": "IP30"
+    },
+    "price_usd": 98.0
+  },
+  {
+    "product_id": "PRD-0042",
+    "sku": "ISW-8G-UNM",
+    "title": "MoxaEdge 8-Port Unmanaged Gigabit Industrial DIN Rail Switch",
+    "brand": "MoxaEdge",
+    "category": "Industrial Networking",
+    "description": "Fanless 8-port gigabit DIN-rail Ethernet switch rated -40C to +75C with broadcast storm protection and dual DC terminal blocks.",
+    "specs": {
+      "ports": "8x RJ45 1GbE",
+      "management": "unmanaged",
+      "poe": "no",
+      "ingress": "IP30"
+    },
+    "price_usd": 135.0
+  },
+  {
+    "product_id": "PRD-0043",
+    "sku": "ISW-8POE-2SFP",
+    "title": "HirschNet 8-Port Managed Industrial PoE+ Switch with 2x SFP Fiber Uplinks",
+    "brand": "HirschNet",
+    "category": "Industrial Networking",
+    "description": "Layer-2 managed DIN-rail switch with 8 IEEE 802.3at PoE+ ports (240W budget) and 2 gigabit SFP fiber uplink slots supporting VLAN, RSTP ring recovery, and SNMPv3.",
+    "specs": {
+      "ports": "8x PoE+ RJ45 + 2x SFP",
+      "management": "L2 managed",
+      "poe": "240W PoE+",
+      "ingress": "IP30"
+    },
+    "price_usd": 420.0
+  },
+  {
+    "product_id": "PRD-0044",
+    "sku": "ISW-8POE-IP67",
+    "title": "HirschNet IP67 Waterproof 8-Port M12 Outdoor Industrial PoE+ Switch with SFP",
+    "brand": "HirschNet",
+    "category": "Industrial Networking",
+    "description": "Rugged sealed IP67 waterproof outdoor 8-port PoE+ Ethernet switch using vibration-proof M12 X-coded connectors and dual fiber SFP uplinks for railway, mining, and pole-mount deployments.",
+    "specs": {
+      "ports": "8x M12 PoE+ + 2x SFP",
+      "management": "L2 managed",
+      "poe": "240W PoE+",
+      "ingress": "IP67"
+    },
+    "price_usd": 790.0
+  },
+  {
+    "product_id": "PRD-0045",
+    "sku": "ISW-16G-4SFP-M",
+    "title": "MoxaEdge 16-Port L2+ Managed Industrial Switch with 4x 10G SFP+ Uplinks",
+    "brand": "MoxaEdge",
+    "category": "Industrial Networking",
+    "description": "High-density industrial aggregation switch delivering 16 gigabit copper ports and 4x 10GbE SFP+ fiber cages with <20ms ring failover.",
+    "specs": {
+      "ports": "16x RJ45 + 4x 10G SFP+",
+      "management": "L2+ managed",
+      "poe": "no",
+      "ingress": "IP30"
+    },
+    "price_usd": 840.0
+  },
+  {
+    "product_id": "PRD-0046",
+    "sku": "ISW-4POE-1SFP",
+    "title": "AdvantechLink 4-Port Compact Industrial PoE+ Switch with 1x SFP Slot",
+    "brand": "AdvantechLink",
+    "category": "Industrial Networking",
+    "description": "Space-saving 4-port PoE+ DIN-rail switch with single fiber uplink for roadside traffic cabinets and remote IP camera poles.",
+    "specs": {
+      "ports": "4x PoE+ RJ45 + 1x SFP",
+      "management": "unmanaged",
+      "poe": "120W PoE+",
+      "ingress": "IP30"
+    },
+    "price_usd": 215.0
+  },
+  {
+    "product_id": "PRD-0047",
+    "sku": "GW-MB-RS485-1P",
+    "title": "MoxaEdge 1-Port RS-485/RS-232 Serial to Ethernet Modbus TCP Gateway",
+    "brand": "MoxaEdge",
+    "category": "Industrial Networking",
+    "description": "Protocol bridge converting legacy RS-485 Modbus RTU/ASCII serial factory machines, drives, and meters onto modern Modbus TCP Ethernet networks with 2kV serial isolation.",
+    "specs": {
+      "serial": "1x RS-232/422/485",
+      "protocol": "Modbus RTU to Modbus TCP",
+      "mount": "DIN rail"
+    },
+    "price_usd": 168.0
+  },
+  {
+    "product_id": "PRD-0048",
+    "sku": "GW-MB-RS485-4P",
+    "title": "MoxaEdge 4-Port RS-485 Serial Device Server and Modbus TCP Gateway",
+    "brand": "MoxaEdge",
+    "category": "Industrial Networking",
+    "description": "Multi-port industrial serial-to-Ethernet gateway integrating up to four independent RS-485 bus segments into SCADA and cloud MQTT/TCP pipelines.",
+    "specs": {
+      "serial": "4x RS-485 isolated",
+      "protocol": "Modbus RTU/TCP + Raw TCP",
+      "mount": "DIN rail"
+    },
+    "price_usd": 345.0
+  },
+  {
+    "product_id": "PRD-0049",
+    "sku": "GW-CAN-ETH-2P",
+    "title": "AdvantechLink Dual-Channel CANopen / J1939 to Ethernet Industrial Gateway",
+    "brand": "AdvantechLink",
+    "category": "Industrial Networking",
+    "description": "Real-time CAN bus to Ethernet converter bridging mobile machinery and battery management systems onto IP telemetry backbones.",
+    "specs": {
+      "interface": "2x CAN 2.0B + 1x GbE",
+      "protocol": "CANopen / J1939 / TCP",
+      "mount": "DIN rail"
+    },
+    "price_usd": 290.0
+  },
+  {
+    "product_id": "PRD-0050",
+    "sku": "GW-OPCUA-EDGE",
+    "title": "AdvantechLink Industrial Edge Protocol Gateway (Modbus/PROFINET to OPC-UA & MQTT)",
+    "brand": "AdvantechLink",
+    "category": "Industrial Networking",
+    "description": "Fanless ARM edge gateway polling legacy PLC registers and publishing TLS-encrypted OPC-UA and Sparkplug B MQTT telemetry.",
+    "specs": {
+      "protocol": "Modbus / PROFINET / OPC-UA / MQTT",
+      "mount": "DIN rail"
+    },
+    "price_usd": 410.0
+  },
+  {
+    "product_id": "PRD-0051",
+    "sku": "RTR-5G-DUALSIM",
+    "title": "TeltonikPro Industrial 5G NR Cellular Router with Dual SIM Failover & WireGuard VPN",
+    "brand": "TeltonikPro",
+    "category": "Industrial Networking",
+    "description": "High-throughput 5G cellular gateway with automatic dual-SIM carrier failover, 4 gigabit LAN ports, GPS, and hardware-accelerated WireGuard/IPsec VPN tunnels.",
+    "specs": {
+      "cellular": "5G NR / LTE Cat20",
+      "sim": "Dual SIM failover",
+      "vpn": "WireGuard / IPsec / OpenVPN"
+    },
+    "price_usd": 560.0
+  },
+  {
+    "product_id": "PRD-0052",
+    "sku": "RTR-4G-LTE-DIN",
+    "title": "TeltonikPro Compact Industrial 4G LTE Cat4 Cellular Router (DIN Rail)",
+    "brand": "TeltonikPro",
+    "category": "Industrial Networking",
+    "description": "Cost-effective industrial LTE router for remote pump stations, vending kiosks, and out-of-band management with SMS alerts and OpenVPN.",
+    "specs": {
+      "cellular": "4G LTE Cat4",
+      "sim": "Dual SIM",
+      "vpn": "OpenVPN / IPsec"
+    },
+    "price_usd": 185.0
+  },
+  {
+    "product_id": "PRD-0053",
+    "sku": "FMC-1G-RJ45-SFP",
+    "title": "HirschNet Industrial Gigabit Copper RJ45 to Optical SFP Fiber Media Converter",
+    "brand": "HirschNet",
+    "category": "Industrial Networking",
+    "description": "Hardened 10/100/1000BaseT copper-to-fiber optical media converter accepting standard single-mode or multi-mode SFP transceivers with Link Fault Pass-Through.",
+    "specs": {
+      "conversion": "RJ45 copper to SFP optical",
+      "speed": "1 Gbps",
+      "mount": "DIN rail"
+    },
+    "price_usd": 112.0
+  },
+  {
+    "product_id": "PRD-0054",
+    "sku": "FMC-1G-POE-SC",
+    "title": "HirschNet Industrial PoE+ Copper to Single-Mode SC Fiber Media Converter (20km)",
+    "brand": "HirschNet",
+    "category": "Industrial Networking",
+    "description": "Long-haul 20km single-mode SC fiber converter with integrated 30W PoE+ injector for perimeter security cameras.",
+    "specs": {
+      "conversion": "PoE+ RJ45 to SM SC 20km",
+      "speed": "1 Gbps",
+      "mount": "DIN rail"
+    },
+    "price_usd": 164.0
+  },
+  {
+    "product_id": "PRD-0055",
+    "sku": "CAT6A-SFTP-305M-BLK",
+    "title": "HirschNet 305m Outdoor UV-Resistant Cat6A S/FTP Double-Shielded 10GbE Cable (Black)",
+    "brand": "HirschNet",
+    "category": "Industrial Networking",
+    "description": "Direct-burial and outdoor UV-jacketed 23AWG pure solid copper Cat6A S/FTP shielded Ethernet bulk spool rated for 10Gbps PoE++ runs up to 100 meters.",
+    "specs": {
+      "category_rating": "Cat6A 500MHz",
+      "shielding": "S/FTP foil + braid",
+      "length": "305m",
+      "jacket": "PE outdoor UV"
+    },
+    "price_usd": 285.0
+  },
+  {
+    "product_id": "PRD-0056",
+    "sku": "CAT6-UTP-305M-GRY",
+    "title": "AdvantechLink 305m Indoor CMR Cat6 UTP Solid Copper Bulk Ethernet Cable (Gray)",
+    "brand": "AdvantechLink",
+    "category": "Industrial Networking",
+    "description": "Standard indoor riser-rated unshielded Cat6 twisted-pair bulk cable for office horizontal structured cabling.",
+    "specs": {
+      "category_rating": "Cat6 250MHz",
+      "shielding": "UTP unshielded",
+      "length": "305m",
+      "jacket": "CMR PVC"
+    },
+    "price_usd": 142.0
+  },
+  {
+    "product_id": "PRD-0057",
+    "sku": "SFP-1G-SX-MM",
+    "title": "MoxaEdge 1GBASE-SX Multi-Mode 850nm LC Fiber SFP Transceiver (550m)",
+    "brand": "MoxaEdge",
+    "category": "Industrial Networking",
+    "description": "Optical SFP transceiver for short-range multi-mode OM3/OM4 fiber links in industrial switches.",
+    "specs": {
+      "speed": "1G",
+      "fiber": "MMF 550m"
+    },
+    "price_usd": 28.0
+  },
+  {
+    "product_id": "PRD-0058",
+    "sku": "SFP-1G-LX-SM",
+    "title": "HirschNet 1GBASE-LX Single-Mode 1310nm LC Fiber SFP Transceiver (10km)",
+    "brand": "HirschNet",
+    "category": "Industrial Networking",
+    "description": "Industrial-temp (-40C..85C) single-mode fiber SFP module for campus and plant backbones.",
+    "specs": {
+      "speed": "1G",
+      "fiber": "SMF 10km"
+    },
+    "price_usd": 39.0
+  },
+  {
+    "product_id": "PRD-0059",
+    "sku": "SFP-1G-BIDI-20K",
+    "title": "TeltonikPro 1GBASE-BX BiDi Single-Strand Single-Mode SFP Module (20km)",
+    "brand": "TeltonikPro",
+    "category": "Industrial Networking",
+    "description": "Bidirectional single-fiber WDM transceiver doubling fiber capacity on existing plant ducts.",
+    "specs": {
+      "speed": "1G",
+      "fiber": "BiDi SMF 20km"
+    },
+    "price_usd": 54.0
+  },
+  {
+    "product_id": "PRD-0060",
+    "sku": "SFPP-10G-SR-MM",
+    "title": "AdvantechLink 10GBASE-SR Multi-Mode 850nm LC SFP+ Transceiver (300m)",
+    "brand": "AdvantechLink",
+    "category": "Industrial Networking",
+    "description": "Low-power 10GbE optical SFP+ transceiver for rack-to-rack and aggregation switch uplinks.",
+    "specs": {
+      "speed": "10G",
+      "fiber": "MMF 300m"
+    },
+    "price_usd": 46.0
+  },
+  {
+    "product_id": "PRD-0061",
+    "sku": "SFPP-10G-LR-SM",
+    "title": "MoxaEdge 10GBASE-LR Single-Mode 1310nm LC SFP+ Transceiver (10km)",
+    "brand": "MoxaEdge",
+    "category": "Industrial Networking",
+    "description": "Long-reach 10GbE single-mode optical SFP+ transceiver with DDM digital diagnostics.",
+    "specs": {
+      "speed": "10G",
+      "fiber": "SMF 10km"
+    },
+    "price_usd": 68.0
+  },
+  {
+    "product_id": "PRD-0062",
+    "sku": "SFPP-10G-T-30M",
+    "title": "HirschNet 10GBASE-T Copper RJ45 SFP+ Transceiver Module (30m)",
+    "brand": "HirschNet",
+    "category": "Industrial Networking",
+    "description": "Hot-pluggable copper SFP+ transceiver adapting 10G fiber cages to Cat6A RJ45 ports.",
+    "specs": {
+      "speed": "10G",
+      "media": "RJ45 Cat6A 30m"
+    },
+    "price_usd": 74.0
+  },
+  {
+    "product_id": "PRD-0063",
+    "sku": "WAP-IP67-WIFI6",
+    "title": "TeltonikPro Outdoor IP67 Industrial Wi-Fi 6 Dual-Band Access Point",
+    "brand": "TeltonikPro",
+    "category": "Industrial Networking",
+    "description": "Weatherproof IEEE 802.11ax outdoor wireless AP with PoE+ power and external N-type antenna ports.",
+    "specs": {
+      "standard": "Wi-Fi 6 AX3000",
+      "ingress": "IP67"
+    },
+    "price_usd": 315.0
+  },
+  {
+    "product_id": "PRD-0064",
+    "sku": "WAP-DIN-CLIENT",
+    "title": "AdvantechLink Compact DIN Rail Wi-Fi 6 Industrial Wireless Bridge & Client",
+    "brand": "AdvantechLink",
+    "category": "Industrial Networking",
+    "description": "Fast-roaming (<50ms) wireless Ethernet bridge connecting AGVs and mobile cranes to plant Wi-Fi.",
+    "specs": {
+      "standard": "Wi-Fi 6",
+      "mount": "DIN rail"
+    },
+    "price_usd": 245.0
+  },
+  {
+    "product_id": "PRD-0065",
+    "sku": "ETH-SURGE-POE",
+    "title": "MoxaEdge Outdoor Gigabit PoE++ Ethernet Surge Arrester (10kA)",
+    "brand": "MoxaEdge",
+    "category": "Industrial Networking",
+    "description": "Weatherproof gas-discharge Ethernet lightning protector safeguarding pole-mounted cameras and switches.",
+    "specs": {
+      "protection": "10kA surge",
+      "speed": "1GbE PoE++"
+    },
+    "price_usd": 38.0
+  },
+  {
+    "product_id": "PRD-0066",
+    "sku": "ETH-ISOL-4KV",
+    "title": "HirschNet Medical & Industrial 4kV Galvanic Ethernet Network Isolator",
+    "brand": "HirschNet",
+    "category": "Industrial Networking",
+    "description": "Passive inline RJ45 galvanic isolator breaking ground loops between remote buildings and test benches.",
+    "specs": {
+      "isolation": "4kV",
+      "speed": "1GbE"
+    },
+    "price_usd": 64.0
+  },
+  {
+    "product_id": "PRD-0067",
+    "sku": "M12-X-RJ45-3M",
+    "title": "TeltonikPro 3m Industrial M12 X-Coded Male to RJ45 Shielded Cat6A Patch Cable",
+    "brand": "TeltonikPro",
+    "category": "Industrial Networking",
+    "description": "Oil-resistant PUR jacketed high-flex drag-chain Ethernet cordset for M12 industrial switches.",
+    "specs": {
+      "connector": "M12-X to RJ45",
+      "length": "3m"
+    },
+    "price_usd": 36.0
+  },
+  {
+    "product_id": "PRD-0068",
+    "sku": "M12-D-RJ45-5M",
+    "title": "AdvantechLink 5m Industrial M12 D-Coded 4-Pin to RJ45 PROFINET Cable",
+    "brand": "AdvantechLink",
+    "category": "Industrial Networking",
+    "description": "Green TPE jacketed 100Mbps PROFINET fieldbus cordset for PLC-to-drive links.",
+    "specs": {
+      "connector": "M12-D to RJ45",
+      "length": "5m"
+    },
+    "price_usd": 32.0
+  },
+  {
+    "product_id": "PRD-0069",
+    "sku": "PATCH-OM4-LC-5M",
+    "title": "MoxaEdge 5m Armored LC-LC Duplex OM4 Multi-Mode Fiber Patch Cord",
+    "brand": "MoxaEdge",
+    "category": "Industrial Networking",
+    "description": "Crush-resistant stainless-helix armored OM4 fiber jumper for industrial enclosures.",
+    "specs": {
+      "fiber": "OM4 Duplex LC",
+      "length": "5m"
+    },
+    "price_usd": 29.0
+  },
+  {
+    "product_id": "PRD-0070",
+    "sku": "PATCH-OS2-LC-10M",
+    "title": "HirschNet 10m Outdoor Armored LC-LC Single-Mode OS2 Fiber Patch Cord",
+    "brand": "HirschNet",
+    "category": "Industrial Networking",
+    "description": "Single-mode OS2 armored optical jumper rated for conduit and plant tray runs.",
+    "specs": {
+      "fiber": "OS2 Duplex LC",
+      "length": "10m"
+    },
+    "price_usd": 41.0
+  },
+  {
+    "product_id": "PRD-0071",
+    "sku": "ANT-5G-MIMO-OUT",
+    "title": "TeltonikPro Outdoor 4x4 MIMO 5G/LTE Omnidirectional Pole Antenna",
+    "brand": "TeltonikPro",
+    "category": "Industrial Networking",
+    "description": "IP67 UV-stabilized multi-band cellular antenna boosting 5G router reception in metal warehouses.",
+    "specs": {
+      "bands": "600-6000MHz",
+      "mimo": "4x4"
+    },
+    "price_usd": 135.0
+  },
+  {
+    "product_id": "PRD-0072",
+    "sku": "DIN-PATCH-12P",
+    "title": "AdvantechLink 12-Port Shielded DIN Rail RJ45 Cat6A Patch Panel",
+    "brand": "AdvantechLink",
+    "category": "Industrial Networking",
+    "description": "Compact DIN-rail structured cabling termination box for neatly transitioning field cables inside cabinets.",
+    "specs": {
+      "ports": "12x RJ45 Cat6A",
+      "mount": "DIN rail"
+    },
+    "price_usd": 62.0
+  },
+  {
+    "product_id": "PRD-0073",
+    "sku": "DIN-FIBER-12LC",
+    "title": "MoxaEdge 12-Port DIN Rail Fiber Optic Splice & LC Patch Box",
+    "brand": "MoxaEdge",
+    "category": "Industrial Networking",
+    "description": "Dust-sealed DIN-rail optical termination enclosure with integrated splice tray.",
+    "specs": {
+      "ports": "12x LC duplex",
+      "mount": "DIN rail"
+    },
+    "price_usd": 78.0
+  },
+  {
+    "product_id": "PRD-0074",
+    "sku": "POE-SPLIT-24V",
+    "title": "HirschNet Industrial PoE+ to 24V DC Passive Power Splitter",
+    "brand": "HirschNet",
+    "category": "Industrial Networking",
+    "description": "Extracts regulated 24V DC and gigabit data from IEEE 802.3at PoE+ switches to power non-PoE sensors.",
+    "specs": {
+      "output": "24V 20W",
+      "mount": "DIN rail"
+    },
+    "price_usd": 56.0
+  },
+  {
+    "product_id": "PRD-0075",
+    "sku": "POE-EXT-IP67",
+    "title": "TeltonikPro Outdoor IP67 100m Gigabit PoE+ Repeater & Extender",
+    "brand": "TeltonikPro",
+    "category": "Industrial Networking",
+    "description": "PoE-powered inline Ethernet repeater extending gigabit copper and PoE+ reach to 200 meters without local AC.",
+    "specs": {
+      "reach": "+100m",
+      "ingress": "IP67"
+    },
+    "price_usd": 89.0
+  },
+  {
+    "product_id": "PRD-0076",
+    "sku": "VPN-FW-IND-4G",
+    "title": "AdvantechLink Industrial DIN Rail Hardware Firewall & IPSec Security Router",
+    "brand": "AdvantechLink",
+    "category": "Industrial Networking",
+    "description": "Deep-packet Modbus/OPC-UA firewall segmenting OT factory floors from corporate IT LANs.",
+    "specs": {
+      "throughput": "500 Mbps",
+      "security": "OT DPI + IPSec"
+    },
+    "price_usd": 540.0
+  },
+  {
+    "product_id": "PRD-0077",
+    "sku": "CONS-ETH-4P",
+    "title": "MoxaEdge 4-Port RS-232 Out-of-Band Serial Console Server",
+    "brand": "MoxaEdge",
+    "category": "Industrial Networking",
+    "description": "SSH-accessible serial console server for remote recovery of routers, switches, and headless Linux hosts.",
+    "specs": {
+      "ports": "4x RS-232 RJ45",
+      "protocol": "SSHv2"
+    },
+    "price_usd": 295.0
+  },
+  {
+    "product_id": "PRD-0078",
+    "sku": "LORA-GW-IP67",
+    "title": "HirschNet Outdoor IP67 8-Channel LoRaWAN Industrial IoT Gateway (PoE + LTE)",
+    "brand": "HirschNet",
+    "category": "Industrial Networking",
+    "description": "Multi-kilometer sub-GHz LoRaWAN base station aggregating battery-powered field sensors over PoE or LTE backhaul.",
+    "specs": {
+      "radio": "LoRaWAN 8ch 868/915MHz",
+      "ingress": "IP67"
+    },
+    "price_usd": 465.0
+  },
+  {
+    "product_id": "PRD-0079",
+    "sku": "RS485-REP-ISO",
+    "title": "TeltonikPro Industrial 3kV Isolated RS-485 Bus Repeater & Surge Protector",
+    "brand": "TeltonikPro",
+    "category": "Industrial Networking",
+    "description": "Extends RS-485 fieldbus length by 1,200m and protects PLC serial ports from transient surges.",
+    "specs": {
+      "bus": "RS-485",
+      "isolation": "3kV"
+    },
+    "price_usd": 69.0
+  },
+  {
+    "product_id": "PRD-0080",
+    "sku": "TIME-PTP-GPS",
+    "title": "AdvantechLink Industrial DIN Rail NTP / IEEE 1588 PTP GPS Grandmaster Clock",
+    "brand": "AdvantechLink",
+    "category": "Industrial Networking",
+    "description": "GNSS-disciplined sub-microsecond network time server synchronizing substation IEDs and industrial logs.",
+    "specs": {
+      "protocol": "NTP / PTPv2",
+      "mount": "DIN rail"
+    },
+    "price_usd": 690.0
+  },
+  {
+    "product_id": "PRD-0081",
+    "sku": "PROX-M12-PNP-4MM",
+    "title": "IfmPulse M12 Inductive Proximity Sensor (4mm Flush, PNP NO, IP67)",
+    "brand": "IfmPulse",
+    "category": "Sensors & Automation",
+    "description": "Contactless stainless-steel M12 inductive proximity switch detecting ferrous and non-ferrous metal parts on conveyors at 4mm sensing distance with PNP normally-open output.",
+    "specs": {
+      "type": "inductive proximity",
+      "thread": "M12",
+      "range": "4mm",
+      "output": "PNP NO",
+      "ingress": "IP67"
+    },
+    "price_usd": 34.0
+  },
+  {
+    "product_id": "PRD-0082",
+    "sku": "PROX-M12-NPN-8MM",
+    "title": "IfmPulse M12 Inductive Proximity Sensor (8mm Non-Flush, NPN NO, IP67)",
+    "brand": "IfmPulse",
+    "category": "Sensors & Automation",
+    "description": "Extended-range 8mm non-flush M12 inductive metal detector sensor with NPN sinking output and 360-degree LED status ring for automated packaging machinery.",
+    "specs": {
+      "type": "inductive proximity",
+      "thread": "M12",
+      "range": "8mm",
+      "output": "NPN NO",
+      "ingress": "IP67"
+    },
+    "price_usd": 38.0
+  },
+  {
+    "product_id": "PRD-0083",
+    "sku": "PROX-M18-PNP-12MM",
+    "title": "TurckSense M18 Inductive Proximity Sensor (12mm Non-Flush, PNP NO, IP68)",
+    "brand": "TurckSense",
+    "category": "Sensors & Automation",
+    "description": "Heavy-duty IP68 washdown M18 inductive sensor detecting passing steel components up to 12mm away without physical contact.",
+    "specs": {
+      "type": "inductive proximity",
+      "thread": "M18",
+      "range": "12mm",
+      "output": "PNP NO",
+      "ingress": "IP68"
+    },
+    "price_usd": 46.0
+  },
+  {
+    "product_id": "PRD-0084",
+    "sku": "PROX-M30-PNP-22MM",
+    "title": "TurckSense M30 Long-Range Inductive Proximity Sensor (22mm, PNP NO/NC)",
+    "brand": "TurckSense",
+    "category": "Sensors & Automation",
+    "description": "Large-barrel M30 inductive proximity switch for rugged heavy-industry pallet and crane end-stop metal detection at 22mm range.",
+    "specs": {
+      "type": "inductive proximity",
+      "thread": "M30",
+      "range": "22mm",
+      "output": "PNP NO/NC",
+      "ingress": "IP67"
+    },
+    "price_usd": 59.0
+  },
+  {
+    "product_id": "PRD-0085",
+    "sku": "USLV-420MA-4M",
+    "title": "SickWave Non-Contact Ultrasonic Tank Level Transmitter (0.2m-4m, 4-20mA, IP67)",
+    "brand": "SickWave",
+    "category": "Sensors & Automation",
+    "description": "Acoustic ultrasonic level sensor measuring liquid and water height inside storage tanks without touching the fluid; outputs 4-20mA analog signal with temperature compensation.",
+    "specs": {
+      "type": "ultrasonic level",
+      "range": "0.2m to 4.0m",
+      "output": "4-20mA",
+      "ingress": "IP67"
+    },
+    "price_usd": 245.0
+  },
+  {
+    "product_id": "PRD-0086",
+    "sku": "USLV-RS485-8M",
+    "title": "SickWave Long-Range Ultrasonic Level Gauge (0.3m-8m, Modbus RS-485, IP68)",
+    "brand": "SickWave",
+    "category": "Sensors & Automation",
+    "description": "Non-contact acoustic level transmitter monitoring deep sumps, silos, and water reservoirs up to 8 meters over Modbus RTU RS-485.",
+    "specs": {
+      "type": "ultrasonic level",
+      "range": "0.3m to 8.0m",
+      "output": "RS-485 Modbus",
+      "ingress": "IP68"
+    },
+    "price_usd": 320.0
+  },
+  {
+    "product_id": "PRD-0087",
+    "sku": "RADAR-80G-20M",
+    "title": "SickWave 80GHz FMCW Non-Contact Radar Level Transmitter (20m, 4-20mA/HART)",
+    "brand": "SickWave",
+    "category": "Sensors & Automation",
+    "description": "High-precision 80GHz radar level gauge unaffected by steam, foam, or dust in chemical reactors and grain silos.",
+    "specs": {
+      "type": "80GHz radar level",
+      "range": "20m",
+      "output": "4-20mA HART",
+      "ingress": "IP68"
+    },
+    "price_usd": 680.0
+  },
+  {
+    "product_id": "PRD-0088",
+    "sku": "PHOTO-RETR-6M",
+    "title": "OmronEdge Polarized Retroreflective Photoelectric Sensor (6m, IP67)",
+    "brand": "OmronEdge",
+    "category": "Sensors & Automation",
+    "description": "Red-LED polarized optical photoelectric beam sensor detecting shiny shrink-wrapped boxes on high-speed conveyor lines with reflector.",
+    "specs": {
+      "type": "photoelectric retroreflective",
+      "range": "6m",
+      "output": "PNP",
+      "ingress": "IP67"
+    },
+    "price_usd": 68.0
+  },
+  {
+    "product_id": "PRD-0089",
+    "sku": "PHOTO-BGS-400",
+    "title": "OmronEdge Background-Suppression Diffuse Photoelectric Sensor (400mm, IP67)",
+    "brand": "OmronEdge",
+    "category": "Sensors & Automation",
+    "description": "Triangulation optical sensor accurately detecting dark matte or reflective objects up to 400mm while ignoring shiny conveyor backgrounds.",
+    "specs": {
+      "type": "photoelectric diffuse BGS",
+      "range": "400mm",
+      "output": "PNP/IO-Link",
+      "ingress": "IP67"
+    },
+    "price_usd": 84.0
+  },
+  {
+    "product_id": "PRD-0090",
+    "sku": "LASER-TOF-10M",
+    "title": "SickWave Class-1 Laser Time-of-Flight Distance Sensor (0.1m-10m, IO-Link)",
+    "brand": "SickWave",
+    "category": "Sensors & Automation",
+    "description": "Millimeter-accuracy laser distance measurement sensor for AGV positioning, roll diameter monitoring, and automated warehousing.",
+    "specs": {
+      "type": "laser ToF distance",
+      "range": "10m",
+      "output": "4-20mA + IO-Link",
+      "ingress": "IP67"
+    },
+    "price_usd": 295.0
+  },
+  {
+    "product_id": "PRD-0091",
+    "sku": "TEMP-PT100-420",
+    "title": "IfmPulse PT100 RTD Temperature Probe with Integrated 4-20mA Transmitter (-50..200C)",
+    "brand": "IfmPulse",
+    "category": "Sensors & Automation",
+    "description": "316L stainless-steel sanitary PT100 resistance temperature sensor with built-in linearized 4-20mA head transmitter and G1/2 process thread.",
+    "specs": {
+      "type": "PT100 RTD",
+      "range": "-50C to +200C",
+      "output": "4-20mA",
+      "ingress": "IP67"
+    },
+    "price_usd": 118.0
+  },
+  {
+    "product_id": "PRD-0092",
+    "sku": "TEMP-KTYPE-DIN",
+    "title": "OmronEdge Type-K Thermocouple to 4-20mA Isolated DIN Rail Signal Conditioner",
+    "brand": "OmronEdge",
+    "category": "Sensors & Automation",
+    "description": "Galvanically isolated thermocouple amplifier with cold-junction compensation converting high-heat kiln probes (0-1200C) into noise-immune 4-20mA PLC signals.",
+    "specs": {
+      "type": "thermocouple transmitter",
+      "input": "Type-K",
+      "output": "4-20mA",
+      "mount": "DIN rail"
+    },
+    "price_usd": 96.0
+  },
+  {
+    "product_id": "PRD-0093",
+    "sku": "LOOP-ISO-420",
+    "title": "TurckSense 2-Channel 4-20mA Analog Current Loop Galvanic Isolator (DIN Rail)",
+    "brand": "TurckSense",
+    "category": "Sensors & Automation",
+    "description": "Slim 6.2mm 3-way galvanic signal isolator eliminating ground-loop noise and protecting PLC analog input cards on 4-20mA instrumentation lines.",
+    "specs": {
+      "channels": "2x 4-20mA",
+      "isolation": "2.5kV 3-way",
+      "mount": "DIN rail"
+    },
+    "price_usd": 74.0
+  },
+  {
+    "product_id": "PRD-0094",
+    "sku": "PLC-COMP-16IO",
+    "title": "OmronEdge Compact DIN Rail Micro PLC (8 DI, 8 Relay DO, 2 AI, Ethernet/Modbus)",
+    "brand": "OmronEdge",
+    "category": "Sensors & Automation",
+    "description": "IEC 61131-3 programmable micro-PLC with built-in Modbus TCP Ethernet, RS-485 port, and high-speed counters for standalone machine control.",
+    "specs": {
+      "io": "8 DI / 8 DO / 2 AI",
+      "comms": "Ethernet + RS-485",
+      "mount": "DIN rail"
+    },
+    "price_usd": 265.0
+  },
+  {
+    "product_id": "PRD-0095",
+    "sku": "PLC-MOD-32IO",
+    "title": "OmronEdge Modular Industrial PLC CPU with EtherCAT & PROFINET Support",
+    "brand": "OmronEdge",
+    "category": "Sensors & Automation",
+    "description": "High-speed dual-core PLC controller supporting 1ms cycle motion control, expandable to 256 I/O points, with onboard web HMI diagnostics.",
+    "specs": {
+      "io": "expandable 256 I/O",
+      "comms": "EtherCAT / PROFINET / OPC-UA",
+      "mount": "DIN rail"
+    },
+    "price_usd": 640.0
+  },
+  {
+    "product_id": "PRD-0096",
+    "sku": "ENC-INC-1024",
+    "title": "TurckSense 1024 PPR Incremental Rotary Shaft Encoder (HTL/TTL, 6mm Shaft, IP65)",
+    "brand": "TurckSense",
+    "category": "Sensors & Automation",
+    "description": "Optical quadrature rotary encoder tracking motor RPM, conveyor belt speed, and cut-to-length position feedback.",
+    "specs": {
+      "type": "incremental encoder",
+      "resolution": "1024 PPR",
+      "output": "HTL/TTL push-pull"
+    },
+    "price_usd": 128.0
+  },
+  {
+    "product_id": "PRD-0097",
+    "sku": "ENC-ABS-SSI-16B",
+    "title": "SickWave 16-Bit Single-Turn Absolute Rotary Encoder (SSI / CANopen)",
+    "brand": "SickWave",
+    "category": "Sensors & Automation",
+    "description": "Magnetic absolute encoder retaining exact angular shaft position across power cycles.",
+    "specs": {
+      "resolution": "16-bit",
+      "output": "SSI/CANopen"
+    },
+    "price_usd": 245.0
+  },
+  {
+    "product_id": "PRD-0098",
+    "sku": "PRES-010BAR-420",
+    "title": "IfmPulse 0-10 Bar Stainless Pressure Transducer (4-20mA, G1/4, IP67)",
+    "brand": "IfmPulse",
+    "category": "Sensors & Automation",
+    "description": "Piezoresistive hydraulic and pneumatic pressure transmitter for pumps and compressed air lines.",
+    "specs": {
+      "range": "0-10 bar",
+      "output": "4-20mA"
+    },
+    "price_usd": 89.0
+  },
+  {
+    "product_id": "PRD-0099",
+    "sku": "PRES-0400BAR-HYD",
+    "title": "OmronEdge 0-400 Bar High-Pressure Hydraulic Transmitter (0-10V, IP67)",
+    "brand": "OmronEdge",
+    "category": "Sensors & Automation",
+    "description": "Shock-resistant hydraulic manifold pressure sensor for presses and injection molding machines.",
+    "specs": {
+      "range": "0-400 bar",
+      "output": "0-10V"
+    },
+    "price_usd": 112.0
+  },
+  {
+    "product_id": "PRD-0100",
+    "sku": "DIFF-PRES-HVAC",
+    "title": "TurckSense 0-500 Pa Differential Air Pressure Sensor for Cleanrooms & Filters",
+    "brand": "TurckSense",
+    "category": "Sensors & Automation",
+    "description": "Low-range differential air pressure transmitter detecting clogged HVAC HEPA filters and positive room pressure.",
+    "specs": {
+      "range": "0-500 Pa",
+      "output": "4-20mA / 0-10V"
+    },
+    "price_usd": 104.0
+  },
+  {
+    "product_id": "PRD-0101",
+    "sku": "FLOW-MAG-DN25",
+    "title": "SickWave DN25 Electromagnetic Conductive Liquid Flow Meter (4-20mA + Pulse)",
+    "brand": "SickWave",
+    "category": "Sensors & Automation",
+    "description": "No-moving-parts magmeter measuring cooling water and process fluid flow rates with 0.5% accuracy.",
+    "specs": {
+      "size": "DN25",
+      "output": "4-20mA + Pulse"
+    },
+    "price_usd": 490.0
+  },
+  {
+    "product_id": "PRD-0102",
+    "sku": "FLOW-AIR-THERM",
+    "title": "IfmPulse Inline Thermal Mass Compressed Air Flow Sensor (IO-Link)",
+    "brand": "IfmPulse",
+    "category": "Sensors & Automation",
+    "description": "Detects compressed air leaks and tracks pneumatic line consumption in Nm3/h.",
+    "specs": {
+      "media": "compressed air",
+      "output": "IO-Link + 4-20mA"
+    },
+    "price_usd": 365.0
+  },
+  {
+    "product_id": "PRD-0103",
+    "sku": "VIB-MEMS-IO",
+    "title": "OmronEdge Triaxial Industrial Vibration & Bearing Health Sensor (IO-Link, IP68)",
+    "brand": "OmronEdge",
+    "category": "Sensors & Automation",
+    "description": "Continuous RMS velocity and acceleration vibration monitor catching motor bearing wear before failure.",
+    "specs": {
+      "axes": "3-axis RMS",
+      "output": "IO-Link"
+    },
+    "price_usd": 275.0
+  },
+  {
+    "product_id": "PRD-0104",
+    "sku": "LOAD-500KG-S",
+    "title": "TurckSense 500 kg Stainless S-Beam Tension/Compression Load Cell (IP67)",
+    "brand": "TurckSense",
+    "category": "Sensors & Automation",
+    "description": "Precision strain-gauge load cell for hopper weighing, crane scales, and batching systems.",
+    "specs": {
+      "capacity": "500 kg",
+      "ingress": "IP67"
+    },
+    "price_usd": 138.0
+  },
+  {
+    "product_id": "PRD-0105",
+    "sku": "CAP-M18-LIQ-8MM",
+    "title": "SickWave M18 Capacitive Proximity Sensor for Plastics, Grain & Non-Metallic Liquids",
+    "brand": "SickWave",
+    "category": "Sensors & Automation",
+    "description": "Adjustable capacitive sensor detecting fluid levels through non-metallic sight glasses and hopper walls.",
+    "specs": {
+      "type": "capacitive",
+      "range": "8mm"
+    },
+    "price_usd": 52.0
+  },
+  {
+    "product_id": "PRD-0106",
+    "sku": "CURT-SAFE-900MM",
+    "title": "IfmPulse Type-4 Safety Light Curtain Pair (900mm Protective Height, 30mm Hand Resolution)",
+    "brand": "IfmPulse",
+    "category": "Sensors & Automation",
+    "description": "OSSD dual-channel optical safety barrier halting robotic cells instantly when an operator reaches in.",
+    "specs": {
+      "height": "900mm",
+      "safety": "Type 4 SIL3"
+    },
+    "price_usd": 620.0
+  },
+  {
+    "product_id": "PRD-0107",
+    "sku": "REL-SAFE-ESTOP",
+    "title": "OmronEdge 24V Dual-Channel Emergency Stop Safety Relay (3 NO + 1 NC, SIL3/PLe)",
+    "brand": "OmronEdge",
+    "category": "Sensors & Automation",
+    "description": "Force-guided safety relay monitoring E-stop mushroom buttons and guard interlock switches.",
+    "specs": {
+      "safety": "SIL3 / PLe",
+      "mount": "DIN rail"
+    },
+    "price_usd": 145.0
+  },
+  {
+    "product_id": "PRD-0108",
+    "sku": "HMI-7IN-ETH",
+    "title": "TurckSense 7-Inch Widescreen Industrial Touch HMI Panel (IP65 Front, Modbus/OPC-UA)",
+    "brand": "TurckSense",
+    "category": "Sensors & Automation",
+    "description": "High-brightness capacitive operator panel visualizing PLC alarms, trends, and recipe controls.",
+    "specs": {
+      "screen": "7-inch 1024x600",
+      "comms": "Ethernet + RS-485"
+    },
+    "price_usd": 395.0
+  },
+  {
+    "product_id": "PRD-0109",
+    "sku": "HMI-10IN-ETH",
+    "title": "SickWave 10.1-Inch Industrial Capacitive Touch HMI with Dual Ethernet & VNC",
+    "brand": "SickWave",
+    "category": "Sensors & Automation",
+    "description": "Rugged operator interface terminal supporting remote VNC monitoring and SD card data logging.",
+    "specs": {
+      "screen": "10.1-inch 1280x800",
+      "comms": "2x Ethernet"
+    },
+    "price_usd": 580.0
+  },
+  {
+    "product_id": "PRD-0110",
+    "sku": "IOL-MSTR-8P",
+    "title": "IfmPulse 8-Port IP67 Field-Mount IO-Link Master with PROFINET & MQTT",
+    "brand": "IfmPulse",
+    "category": "Sensors & Automation",
+    "description": "Collects smart diagnostic data from up to 8 IO-Link field sensors directly into PLC and cloud analytics.",
+    "specs": {
+      "ports": "8x M12 IO-Link",
+      "ingress": "IP67"
+    },
+    "price_usd": 430.0
+  },
+  {
+    "product_id": "PRD-0111",
+    "sku": "SSR-3PH-40A",
+    "title": "OmronEdge 3-Phase 40A Zero-Cross Solid State Relay with Integrated Heatsink",
+    "brand": "OmronEdge",
+    "category": "Sensors & Automation",
+    "description": "Silent, wear-free DIN-rail solid-state contactor switching industrial heating elements rapidly.",
+    "specs": {
+      "rating": "3-phase 40A 480VAC",
+      "mount": "DIN rail"
+    },
+    "price_usd": 94.0
+  },
+  {
+    "product_id": "PRD-0112",
+    "sku": "VFD-2.2KW-3PH",
+    "title": "TurckSense 2.2kW (3HP) Compact Sensorless Vector VFD Motor Inverter (400V 3-Phase)",
+    "brand": "TurckSense",
+    "category": "Sensors & Automation",
+    "description": "Variable frequency drive with built-in Modbus RS-485 controlling conveyor and pump motor speed smoothly.",
+    "specs": {
+      "power": "2.2kW",
+      "input": "400V 3-phase"
+    },
+    "price_usd": 268.0
+  },
+  {
+    "product_id": "PRD-0113",
+    "sku": "STEP-DRV-CL",
+    "title": "SickWave Closed-Loop NEMA 23/24 Stepper Motor Driver with Encoder Feedback",
+    "brand": "SickWave",
+    "category": "Sensors & Automation",
+    "description": "Eliminates lost steps on CNC axes and pick-and-place gantries with stall detection and silent microstepping.",
+    "specs": {
+      "current": "6A max",
+      "feedback": "closed-loop"
+    },
+    "price_usd": 115.0
+  },
+  {
+    "product_id": "PRD-0114",
+    "sku": "SOL-VALVE-52-24V",
+    "title": "IfmPulse 5/2-Way Pneumatic Solenoid Valve (G1/4, 24V DC Coil, IP65)",
+    "brand": "IfmPulse",
+    "category": "Sensors & Automation",
+    "description": "Fast-response directional air valve actuating double-acting pneumatic cylinders.",
+    "specs": {
+      "ports": "G1/4 5/2-way",
+      "coil": "24V DC"
+    },
+    "price_usd": 42.0
+  },
+  {
+    "product_id": "PRD-0115",
+    "sku": "TOWER-LED-3SEG",
+    "title": "OmronEdge 3-Tier Red/Amber/Green Industrial Andon Stack Light with 90dB Buzzer",
+    "brand": "OmronEdge",
+    "category": "Sensors & Automation",
+    "description": "24V LED machine status beacon signaling production run, starve, and fault conditions across factory aisles.",
+    "specs": {
+      "voltage": "24V DC",
+      "buzzer": "90dB"
+    },
+    "price_usd": 68.0
+  },
+  {
+    "product_id": "PRD-0116",
+    "sku": "CT-SPLIT-200A",
+    "title": "TurckSense 200A Split-Core AC Current Transformer (0-5A / 4-20mA) for Energy Submetering",
+    "brand": "TurckSense",
+    "category": "Sensors & Automation",
+    "description": "Clamp-on current sensor retrofitting over live motor feeders without disconnecting busbars.",
+    "specs": {
+      "range": "200A AC",
+      "type": "split-core"
+    },
+    "price_usd": 49.0
+  },
+  {
+    "product_id": "PRD-0117",
+    "sku": "PWR-MTR-3PH-MB",
+    "title": "SickWave DIN Rail 3-Phase Power Quality & kWh Energy Meter (Modbus RS-485)",
+    "brand": "SickWave",
+    "category": "Sensors & Automation",
+    "description": "Tracks voltage, current, power factor, harmonics, and kWh per machine over Modbus RTU.",
+    "specs": {
+      "phases": "3-phase",
+      "comms": "Modbus RS-485"
+    },
+    "price_usd": 132.0
+  },
+  {
+    "product_id": "PRD-0118",
+    "sku": "BARCODE-FIX-2D",
+    "title": "IfmPulse Fixed-Mount Industrial 2D DataMatrix & QR Barcode Scanner (Ethernet/TCP)",
+    "brand": "IfmPulse",
+    "category": "Sensors & Automation",
+    "description": "High-speed vision code reader verifying laser-etched serial codes on moving assembly pallets.",
+    "specs": {
+      "codes": "1D/2D DataMatrix/QR",
+      "ingress": "IP65"
+    },
+    "price_usd": 540.0
+  },
+  {
+    "product_id": "PRD-0119",
+    "sku": "REL-8CH-DIN",
+    "title": "OmronEdge 8-Channel 24V Plug-In Electromechanical Interface Relay Module (DIN Rail)",
+    "brand": "OmronEdge",
+    "category": "Sensors & Automation",
+    "description": "Pre-wired relay interface strip isolating PLC transistor outputs from 250VAC inductive loads.",
+    "specs": {
+      "channels": "8x SPDT 6A",
+      "coil": "24V DC"
+    },
+    "price_usd": 58.0
+  },
+  {
+    "product_id": "PRD-0120",
+    "sku": "TERM-DIST-24V",
+    "title": "TurckSense 16-Way Push-In DIN Rail 24V Potential Distribution Terminal Block",
+    "brand": "TurckSense",
+    "category": "Sensors & Automation",
+    "description": "Tool-free spring-cage distribution block splitting 24V DC power and 0V common cleanly across cabinet sensors.",
+    "specs": {
+      "ways": "16-way",
+      "mount": "DIN rail"
+    },
+    "price_usd": 24.0
+  },
+  {
+    "product_id": "PRD-0121",
+    "sku": "HTR-DIN-150W-PTC",
+    "title": "StegoTherm 150W DIN Rail Anti-Condensation PTC Cabinet Heater",
+    "brand": "StegoTherm",
+    "category": "Enclosures & Thermal",
+    "description": "Self-regulating touch-safe PTC enclosure heater preventing cold-weather moisture condensation, frost, and PCB corrosion inside outdoor electrical and telecom cabinets.",
+    "specs": {
+      "power": "150W",
+      "voltage": "110-250V AC",
+      "mount": "DIN rail",
+      "purpose": "anti-condensation"
+    },
+    "price_usd": 74.0
+  },
+  {
+    "product_id": "PRD-0122",
+    "sku": "HTR-DIN-400W-FAN",
+    "title": "StegoTherm 400W Fan-Assisted DIN Rail Enclosure Heater for Sub-Zero Cabinets",
+    "brand": "StegoTherm",
+    "category": "Enclosures & Thermal",
+    "description": "Forced-air convection cabinet heater rapidly circulating warm dry air inside large outdoor automation panels to prevent winter dew and freezing.",
+    "specs": {
+      "power": "400W",
+      "airflow": "fan-assisted",
+      "mount": "DIN rail",
+      "purpose": "anti-condensation"
+    },
+    "price_usd": 132.0
+  },
+  {
+    "product_id": "PRD-0123",
+    "sku": "HYGRO-DIN-24V",
+    "title": "StegoTherm DIN Rail Electronic Hygrostat & Humidity Controller (40-90% RH)",
+    "brand": "StegoTherm",
+    "category": "Enclosures & Thermal",
+    "description": "Automatic relative-humidity switch energizing cabinet heaters or filter fans whenever internal enclosure moisture crosses critical dew-point thresholds.",
+    "specs": {
+      "range": "40-90% RH",
+      "mount": "DIN rail",
+      "function": "condensation control"
+    },
+    "price_usd": 68.0
+  },
+  {
+    "product_id": "PRD-0124",
+    "sku": "THERM-DIN-DUAL",
+    "title": "StegoTherm Dual-Contact DIN Rail Thermostat (NC Heater + NO Cooling Fan)",
+    "brand": "StegoTherm",
+    "category": "Enclosures & Thermal",
+    "description": "Compact bimetallic dual thermostat independently triggering enclosure heating below 5C and cabinet cooling fans above 35C.",
+    "specs": {
+      "contacts": "1x NC + 1x NO",
+      "mount": "DIN rail"
+    },
+    "price_usd": 49.0
+  },
+  {
+    "product_id": "PRD-0125",
+    "sku": "NEMA4X-403020-SS",
+    "title": "HoffmanVault 400x300x200mm NEMA 4X 316 Stainless Steel Wall Enclosure",
+    "brand": "HoffmanVault",
+    "category": "Enclosures & Thermal",
+    "description": "Corrosion-proof IP66 / NEMA 4X 316L stainless-steel control box with seamless polyurethane gasket and galvanized mounting subpanel for coastal and food-grade washdown zones.",
+    "specs": {
+      "dimensions": "400x300x200mm",
+      "material": "316L stainless",
+      "rating": "NEMA 4X / IP66"
+    },
+    "price_usd": 345.0
+  },
+  {
+    "product_id": "PRD-0126",
+    "sku": "NEMA4X-604025-SS",
+    "title": "HoffmanVault 600x400x250mm NEMA 4X 316 Stainless Steel Control Cabinet",
+    "brand": "HoffmanVault",
+    "category": "Enclosures & Thermal",
+    "description": "Medium-format washdown-rated 316 stainless enclosure with quarter-turn sanitary latches and removable gland plate.",
+    "specs": {
+      "dimensions": "600x400x250mm",
+      "material": "316L stainless",
+      "rating": "NEMA 4X / IP66"
+    },
+    "price_usd": 495.0
+  },
+  {
+    "product_id": "PRD-0127",
+    "sku": "JBOX-IP66-281913-PC",
+    "title": "FiboxCase 280x190x130mm IP66/IK08 Polycarbonate Outdoor Junction Box",
+    "brand": "FiboxCase",
+    "category": "Enclosures & Thermal",
+    "description": "UV-stabilized non-conductive polycarbonate outdoor enclosure transparent to Wi-Fi and LoRa RF signals, ideal for pole-mounted telemetry nodes.",
+    "specs": {
+      "dimensions": "280x190x130mm",
+      "material": "polycarbonate",
+      "rating": "IP66 / IK08"
+    },
+    "price_usd": 56.0
+  },
+  {
+    "product_id": "PRD-0128",
+    "sku": "JBOX-IP67-181310-WIN",
+    "title": "FiboxCase 180x130x100mm IP67 Hinged Polycarbonate Box with Clear Window Door",
+    "brand": "FiboxCase",
+    "category": "Enclosures & Thermal",
+    "description": "Weatherproof transparent-lid field box allowing visual inspection of indicator LEDs, meters, and breakers without opening the gasketed door.",
+    "specs": {
+      "dimensions": "180x130x100mm",
+      "material": "polycarbonate clear lid",
+      "rating": "IP67"
+    },
+    "price_usd": 48.0
+  },
+  {
+    "product_id": "PRD-0129",
+    "sku": "COOL-PELT-100W",
+    "title": "RittalShield 100W Solid-State Thermoelectric Peltier Enclosure Cooler (24V DC, IP66)",
+    "brand": "RittalShield",
+    "category": "Enclosures & Thermal",
+    "description": "Compressor-free, refrigerant-free Peltier cabinet air conditioner cooling sealed outdoor electronics boxes below ambient temperature in dusty factories.",
+    "specs": {
+      "cooling": "100W Peltier",
+      "voltage": "24V DC",
+      "rating": "IP66 / NEMA 4X"
+    },
+    "price_usd": 520.0
+  },
+  {
+    "product_id": "PRD-0130",
+    "sku": "COOL-AC-1000W",
+    "title": "RittalShield 1000W Side-Mount Industrial Cabinet Air Conditioner (230V)",
+    "brand": "RittalShield",
+    "category": "Enclosures & Thermal",
+    "description": "Closed-loop compressor cooling unit rejecting VFD and PLC heat from sealed control cabinets while keeping airborne oil mist and dust outside.",
+    "specs": {
+      "cooling": "1000W compressor",
+      "voltage": "230V AC",
+      "rating": "IP54"
+    },
+    "price_usd": 1390.0
+  },
+  {
+    "product_id": "PRD-0131",
+    "sku": "FAN-FLT-24V-120",
+    "title": "StegoTherm 120x120mm IP54 24V DC Enclosure Filter Fan Kit (65 m3/h)",
+    "brand": "StegoTherm",
+    "category": "Enclosures & Thermal",
+    "description": "Tool-free snap-in cabinet exhaust fan with washable G4 dust filter mat for ventilated control panels.",
+    "specs": {
+      "size": "120x120mm",
+      "voltage": "24V DC",
+      "airflow": "65 m3/h",
+      "rating": "IP54"
+    },
+    "price_usd": 64.0
+  },
+  {
+    "product_id": "PRD-0132",
+    "sku": "FAN-FLT-230V-250",
+    "title": "RittalShield 250x250mm IP54 230V AC High-Flow Cabinet Filter Fan (240 m3/h)",
+    "brand": "RittalShield",
+    "category": "Enclosures & Thermal",
+    "description": "High-volume panel intake fan paired with matching louver exhaust grille to cool multi-drive electrical enclosures.",
+    "specs": {
+      "size": "250x250mm",
+      "voltage": "230V AC",
+      "airflow": "240 m3/h",
+      "rating": "IP54"
+    },
+    "price_usd": 118.0
+  },
+  {
+    "product_id": "PRD-0133",
+    "sku": "HTR-DIN-50W-PTC",
+    "title": "RittalShield 50W Compact DIN Rail Anti-Condensation Heater",
+    "brand": "RittalShield",
+    "category": "Enclosures & Thermal",
+    "description": "Small touch-safe enclosure heater protecting compact pole boxes and junction cabinets from winter dew.",
+    "specs": {
+      "power": "50W",
+      "mount": "DIN rail"
+    },
+    "price_usd": 42.0
+  },
+  {
+    "product_id": "PRD-0134",
+    "sku": "HTR-DIN-250W-FAN",
+    "title": "StegoTherm 250W Fan-Assisted DIN Rail Cabinet Heater (24V/120V)",
+    "brand": "StegoTherm",
+    "category": "Enclosures & Thermal",
+    "description": "Compact convection heater keeping industrial cameras and control relays dry during overnight temperature drops.",
+    "specs": {
+      "power": "250W",
+      "mount": "DIN rail"
+    },
+    "price_usd": 108.0
+  },
+  {
+    "product_id": "PRD-0135",
+    "sku": "CAB-CS-504021",
+    "title": "HoffmanVault 500x400x210mm Powder-Coated Carbon Steel Wall Cabinet (IP66)",
+    "brand": "HoffmanVault",
+    "category": "Enclosures & Thermal",
+    "description": "General-purpose RAL7035 sheet-steel industrial control enclosure with mounting plate.",
+    "specs": {
+      "material": "carbon steel",
+      "rating": "IP66"
+    },
+    "price_usd": 145.0
+  },
+  {
+    "product_id": "PRD-0136",
+    "sku": "CAB-CS-806030",
+    "title": "FiboxCase 800x600x300mm Powder-Coated Steel Industrial Wall Cabinet (IP66)",
+    "brand": "FiboxCase",
+    "category": "Enclosures & Thermal",
+    "description": "Spacious dual-lock steel control panel cabinet accommodating PLCs, VFDs, and DIN power buses.",
+    "specs": {
+      "material": "carbon steel",
+      "rating": "IP66"
+    },
+    "price_usd": 265.0
+  },
+  {
+    "product_id": "PRD-0137",
+    "sku": "CAB-FL-180805",
+    "title": "RittalShield 1800x800x500mm Free-Standing Bayable Industrial Floor Cabinet (IP55)",
+    "brand": "RittalShield",
+    "category": "Enclosures & Thermal",
+    "description": "Heavy-duty welded frame floor-standing switchgear cabinet with plinth and removable side walls.",
+    "specs": {
+      "dimensions": "1800x800x500mm",
+      "rating": "IP55"
+    },
+    "price_usd": 980.0
+  },
+  {
+    "product_id": "PRD-0138",
+    "sku": "JBOX-ALU-221208",
+    "title": "StegoTherm 220x120x80mm Die-Cast Aluminum EMI-Shielded IP66 Box",
+    "brand": "StegoTherm",
+    "category": "Enclosures & Thermal",
+    "description": "Rugged cast aluminum enclosure blocking radio-frequency interference around sensitive instrumentation.",
+    "specs": {
+      "material": "die-cast aluminum",
+      "rating": "IP66"
+    },
+    "price_usd": 62.0
+  },
+  {
+    "product_id": "PRD-0139",
+    "sku": "JBOX-GRP-403020",
+    "title": "HoffmanVault 400x300x200mm Fiberglass Reinforced Polyester NEMA 4X Box",
+    "brand": "HoffmanVault",
+    "category": "Enclosures & Thermal",
+    "description": "Chemical-resistant GRP enclosure ideal for wastewater treatment plants and battery storage rooms.",
+    "specs": {
+      "material": "fiberglass GRP",
+      "rating": "NEMA 4X"
+    },
+    "price_usd": 178.0
+  },
+  {
+    "product_id": "PRD-0140",
+    "sku": "COOL-PELT-200W",
+    "title": "FiboxCase 200W Side-Mount Thermoelectric Peltier Cooler (24V DC, IP66)",
+    "brand": "FiboxCase",
+    "category": "Enclosures & Thermal",
+    "description": "Higher-capacity solid-state Peltier cooling unit for sealed outdoor telecom and kiosk cabinets.",
+    "specs": {
+      "cooling": "200W Peltier",
+      "rating": "IP66"
+    },
+    "price_usd": 740.0
+  },
+  {
+    "product_id": "PRD-0141",
+    "sku": "HEX-AIR2AIR-35W",
+    "title": "RittalShield 35W/K Sealed Air-to-Air Aluminum Cabinet Heat Exchanger",
+    "brand": "RittalShield",
+    "category": "Enclosures & Thermal",
+    "description": "Closed-loop passive plate heat exchanger transferring internal heat outward without ambient dust ingress.",
+    "specs": {
+      "capacity": "35W/K",
+      "rating": "IP55"
+    },
+    "price_usd": 420.0
+  },
+  {
+    "product_id": "PRD-0142",
+    "sku": "FAN-ROOF-400M3",
+    "title": "StegoTherm Roof-Mount Industrial Cabinet Exhaust Fan Unit (400 m3/h, IP54)",
+    "brand": "StegoTherm",
+    "category": "Enclosures & Thermal",
+    "description": "Top-mounted centrifugal extraction fan pulling rising hot air directly off high-power drives.",
+    "specs": {
+      "airflow": "400 m3/h",
+      "mount": "roof"
+    },
+    "price_usd": 185.0
+  },
+  {
+    "product_id": "PRD-0143",
+    "sku": "VENT-BREATH-M12",
+    "title": "HoffmanVault IP68 ePTFE Pressure-Equalization Breather Drain Vent (M12, Pack of 5)",
+    "brand": "HoffmanVault",
+    "category": "Enclosures & Thermal",
+    "description": "Hydrophobic membrane vent equalizing barometric pressure to stop gasket vacuum leaks and condensation inside outdoor boxes.",
+    "specs": {
+      "thread": "M12",
+      "rating": "IP68"
+    },
+    "price_usd": 34.0
+  },
+  {
+    "product_id": "PRD-0144",
+    "sku": "GLAND-M20-EMC",
+    "title": "FiboxCase Nickel-Plated Brass EMC Shielded M20 Cable Gland (IP68, Pack of 10)",
+    "brand": "FiboxCase",
+    "category": "Enclosures & Thermal",
+    "description": "360-degree braided-shield grounding cable glands keeping VFD motor noise sealed inside panels.",
+    "specs": {
+      "thread": "M20",
+      "rating": "IP68 EMC"
+    },
+    "price_usd": 46.0
+  },
+  {
+    "product_id": "PRD-0145",
+    "sku": "GLAND-M25-NYL",
+    "title": "RittalShield IP68 Strain-Relief Polyamide M25 Cable Gland Kit (Pack of 20)",
+    "brand": "RittalShield",
+    "category": "Enclosures & Thermal",
+    "description": "Weatherproof nylon cable entry glands with locknuts for 13-18mm outer-diameter cables.",
+    "specs": {
+      "thread": "M25",
+      "rating": "IP68"
+    },
+    "price_usd": 28.0
+  },
+  {
+    "product_id": "PRD-0146",
+    "sku": "LED-CAB-24V-PIR",
+    "title": "StegoTherm 24V Magnetic LED Enclosure Work Light with Motion Sensor",
+    "brand": "StegoTherm",
+    "category": "Enclosures & Thermal",
+    "description": "Snap-in cabinet interior strip lamp automatically illuminating electrical panels when the door opens.",
+    "specs": {
+      "voltage": "24V DC",
+      "sensor": "PIR motion"
+    },
+    "price_usd": 54.0
+  },
+  {
+    "product_id": "PRD-0147",
+    "sku": "DIN-RAIL-35-1M",
+    "title": "HoffmanVault Slotted 35x7.5mm Zinc-Plated Steel TS-35 DIN Rail (10-Pack, 1m)",
+    "brand": "HoffmanVault",
+    "category": "Enclosures & Thermal",
+    "description": "Standard IEC 60715 mounting rails for power supplies, relays, terminals, and industrial switches.",
+    "specs": {
+      "profile": "TS-35x7.5",
+      "length": "1m x 10"
+    },
+    "price_usd": 44.0
+  },
+  {
+    "product_id": "PRD-0148",
+    "sku": "DUCT-SLAT-4060",
+    "title": "FiboxCase 40x60mm Halogen-Free Slotted PVC Control Panel Wiring Duct (2m x 4)",
+    "brand": "FiboxCase",
+    "category": "Enclosures & Thermal",
+    "description": "Flame-retardant wireway troughs routing control and sensor cabling neatly inside electrical cabinets.",
+    "specs": {
+      "size": "40x60mm",
+      "material": "halogen-free"
+    },
+    "price_usd": 48.0
+  },
+  {
+    "product_id": "PRD-0149",
+    "sku": "POLE-MNT-400",
+    "title": "RittalShield Stainless Steel Pole Mounting Bracket Kit for 300-400mm Enclosures",
+    "brand": "RittalShield",
+    "category": "Enclosures & Thermal",
+    "description": "Band-clamp mounting rails securing outdoor NEMA 4X and polycarbonate boxes onto round streetlight poles.",
+    "specs": {
+      "material": "304 stainless",
+      "width": "400mm"
+    },
+    "price_usd": 52.0
+  },
+  {
+    "product_id": "PRD-0150",
+    "sku": "RAIN-HOOD-4020",
+    "title": "StegoTherm 316 Stainless Steel Rain & Sun Shield Canopy (400x200mm)",
+    "brand": "StegoTherm",
+    "category": "Enclosures & Thermal",
+    "description": "Sloped drip hood reducing direct solar heat gain and shedding water away from outdoor enclosure door gaskets.",
+    "specs": {
+      "material": "316 stainless",
+      "fit": "400x200mm"
+    },
+    "price_usd": 68.0
+  },
+  {
+    "product_id": "PRD-0151",
+    "sku": "DESICC-DIN-500G",
+    "title": "HoffmanVault Rechargeable Indicating Silica Gel Cabinet Desiccant Cartridge",
+    "brand": "HoffmanVault",
+    "category": "Enclosures & Thermal",
+    "description": "Passive moisture absorber with color-changing saturation window for unpowered junction boxes.",
+    "specs": {
+      "weight": "500g",
+      "purpose": "moisture absorption"
+    },
+    "price_usd": 26.0
+  },
+  {
+    "product_id": "PRD-0152",
+    "sku": "DOOR-SW-NCNO",
+    "title": "FiboxCase Enclosure Door Interlock Limit Switch (1 NO + 1 NC)",
+    "brand": "FiboxCase",
+    "category": "Enclosures & Thermal",
+    "description": "Detects cabinet door opening to trigger panel lighting, HVAC interlocks, or tamper security alarms.",
+    "specs": {
+      "contacts": "1NO+1NC",
+      "mount": "snap-in"
+    },
+    "price_usd": 22.0
+  },
+  {
+    "product_id": "PRD-0153",
+    "sku": "FLTR-MAT-G4-120",
+    "title": "RittalShield Replacement G4 Synthetic Filter Mats for 120mm Fans (Pack of 10)",
+    "brand": "RittalShield",
+    "category": "Enclosures & Thermal",
+    "description": "Washable progressive-density dust mats maintaining airflow across cabinet intake grilles.",
+    "specs": {
+      "size": "120x120mm",
+      "grade": "G4"
+    },
+    "price_usd": 19.0
+  },
+  {
+    "product_id": "PRD-0154",
+    "sku": "TEMP-DISP-DIN",
+    "title": "StegoTherm DIN Rail Digital Temperature & Humidity Panel Monitor with Alarm Relay",
+    "brand": "StegoTherm",
+    "category": "Enclosures & Thermal",
+    "description": "Live dual-readout LED monitor logging cabinet thermal peaks and switching external warning relays.",
+    "specs": {
+      "measure": "temp + RH%",
+      "mount": "DIN rail"
+    },
+    "price_usd": 79.0
+  },
+  {
+    "product_id": "PRD-0155",
+    "sku": "GROUND-BAR-12P",
+    "title": "HoffmanVault 12-Terminal Copper Protective Earth (PE) Grounding Busbar with Insulators",
+    "brand": "HoffmanVault",
+    "category": "Enclosures & Thermal",
+    "description": "High-conductivity copper ground bar bonding cabinet doors, shields, and surge arresters to earth.",
+    "specs": {
+      "terminals": "12-way",
+      "material": "electrolytic copper"
+    },
+    "price_usd": 29.0
+  },
+  {
+    "product_id": "PRD-0156",
+    "sku": "KEY-LOCK-IP65",
+    "title": "FiboxCase IP65 Quarter-Turn Keyed Compression Latch Replacement Kit",
+    "brand": "FiboxCase",
+    "category": "Enclosures & Thermal",
+    "description": "Vibration-tight compression door handle compressing enclosure gaskets uniformly.",
+    "specs": {
+      "rating": "IP65",
+      "type": "compression latch"
+    },
+    "price_usd": 31.0
+  },
+  {
+    "product_id": "PRD-0157",
+    "sku": "POCKET-DOC-A4",
+    "title": "RittalShield Self-Adhesive A4 Metal Wiring Schematic Pocket for Cabinet Doors",
+    "brand": "RittalShield",
+    "category": "Enclosures & Thermal",
+    "description": "Durable inside-door holder storing printed electrical schematics and maintenance checklists.",
+    "specs": {
+      "size": "A4",
+      "material": "powder-coated steel"
+    },
+    "price_usd": 24.0
+  },
+  {
+    "product_id": "PRD-0158",
+    "sku": "SUNSHIELD-6025",
+    "title": "StegoTherm Aluminum Double-Wall Solar Heat Shield Kit for 600x250mm Cabinets",
+    "brand": "StegoTherm",
+    "category": "Enclosures & Thermal",
+    "description": "Ventilated aluminum thermal skin cutting solar radiation load inside outdoor roadside cabinets by up to 40%.",
+    "specs": {
+      "fit": "600x250mm",
+      "material": "aluminum"
+    },
+    "price_usd": 114.0
+  },
+  {
+    "product_id": "PRD-0159",
+    "sku": "FAN-TRAY-19-3F",
+    "title": "HoffmanVault 19-Inch 1U Rackmount 3-Fan Thermostat Cooling Tray (230V)",
+    "brand": "HoffmanVault",
+    "category": "Enclosures & Thermal",
+    "description": "Low-noise rack airflow module with digital temperature trigger for wall-mounted network cabinets.",
+    "specs": {
+      "size": "19-inch 1U",
+      "fans": "3x 120mm"
+    },
+    "price_usd": 109.0
+  },
+  {
+    "product_id": "PRD-0160",
+    "sku": "SEAL-ENTRY-16C",
+    "title": "FiboxCase IP66 Split-Frame Multi-Cable Transit Entry Plate (16 Pre-Terminated Cables)",
+    "brand": "FiboxCase",
+    "category": "Enclosures & Thermal",
+    "description": "Modular rubber grommet frame routing pre-connectorized Ethernet and sensor cables without cutting plugs.",
+    "specs": {
+      "capacity": "16 cables",
+      "rating": "IP66"
+    },
+    "price_usd": 86.0
+  },
+  {
+    "product_id": "PRD-0161",
+    "sku": "TB4-DOCK-96W-DUAL",
+    "title": "CalDigitPro Thunderbolt 4 Pro Dock (96W Host Charging, Dual 4K60, 2.5GbE)",
+    "brand": "CalDigitPro",
+    "category": "Workstation & Peripherals",
+    "description": "Single-cable Thunderbolt 4 workstation hub with 96W USB-C power delivery, 2.5Gbps Ethernet, UHS-II SD reader, and dual 4K60 DisplayPort/Thunderbolt monitor outputs.",
+    "specs": {
+      "interface": "Thunderbolt 4",
+      "power_delivery": "96W",
+      "displays": "Dual 4K 60Hz",
+      "ethernet": "2.5GbE"
+    },
+    "price_usd": 299.0
+  },
+  {
+    "product_id": "PRD-0162",
+    "sku": "USBC-HUB-100W-11P",
+    "title": "AnkerForge 11-in-1 USB-C Portable Hub (100W Pass-Through, HDMI 4K60, 1GbE)",
+    "brand": "AnkerForge",
+    "category": "Workstation & Peripherals",
+    "description": "Travel-sized aluminum USB-C multiport adapter adding HDMI, gigabit Ethernet, SD/microSD slots, and USB-A ports to thin laptops.",
+    "specs": {
+      "interface": "USB-C 10Gbps",
+      "power_delivery": "100W pass-through",
+      "displays": "Single 4K 60Hz"
+    },
+    "price_usd": 68.0
+  },
+  {
+    "product_id": "PRD-0163",
+    "sku": "KVM-2PC-4K120-USBC",
+    "title": "CalDigitPro 2-Host Dual-Monitor 4K120 KVM Switch with USB-C PD & Shared Peripherals",
+    "brand": "CalDigitPro",
+    "category": "Workstation & Peripherals",
+    "description": "Desktop KVM switch letting two laptops or workstations share one ultrawide or dual 4K monitor, mechanical keyboard, mouse, and webcam at the push of a button with EDID emulation.",
+    "specs": {
+      "hosts": "2 computers (USB-C + DP/HDMI)",
+      "video": "4K 120Hz / ultrawide",
+      "usb": "4x USB 3.2 shared"
+    },
+    "price_usd": 249.0
+  },
+  {
+    "product_id": "PRD-0164",
+    "sku": "KVM-4PC-4K60-DP",
+    "title": "CalDigitPro 4-Port DisplayPort 1.4 4K60 Desktop KVM Switch",
+    "brand": "CalDigitPro",
+    "category": "Workstation & Peripherals",
+    "description": "Four-computer DisplayPort KVM switch with hotkey and wired remote switching for engineering benches and multi-OS test rigs.",
+    "specs": {
+      "hosts": "4 computers",
+      "video": "DP 1.4 4K 60Hz",
+      "usb": "4x USB 3.0"
+    },
+    "price_usd": 310.0
+  },
+  {
+    "product_id": "PRD-0165",
+    "sku": "GAN-140W-USBC-4P",
+    "title": "AnkerForge 140W 4-Port USB-C PD 3.1 GaN Fast Wall Charger (3x USB-C + 1x USB-A)",
+    "brand": "AnkerForge",
+    "category": "Workstation & Peripherals",
+    "description": "Compact gallium-nitride power brick replacing bulky laptop adapters; delivers up to 140W single-port PD 3.1 to charge a 16-inch MacBook Pro, smartphone, and tablet simultaneously.",
+    "specs": {
+      "power": "140W PD 3.1",
+      "ports": "3x USB-C + 1x USB-A",
+      "tech": "GaN"
+    },
+    "price_usd": 89.0
+  },
+  {
+    "product_id": "PRD-0166",
+    "sku": "GAN-65W-USBC-3P",
+    "title": "AnkerForge 65W Ultra-Slim 3-Port USB-C GaN Travel Charger",
+    "brand": "AnkerForge",
+    "category": "Workstation & Peripherals",
+    "description": "Pocket-sized foldable-prong 65W GaN adapter powering ultrabooks and phones while traveling.",
+    "specs": {
+      "power": "65W PD 3.0",
+      "ports": "2x USB-C + 1x USB-A",
+      "tech": "GaN"
+    },
+    "price_usd": 42.0
+  },
+  {
+    "product_id": "PRD-0167",
+    "sku": "GAN-240W-DESK-6P",
+    "title": "AnkerForge 240W 6-Port GaN Desktop USB-C Charging Station",
+    "brand": "AnkerForge",
+    "category": "Workstation & Peripherals",
+    "description": "High-output desktop AC charging tower with dual 140W/100W USB-C ports powering two developer laptops and four mobile devices simultaneously.",
+    "specs": {
+      "power": "240W total",
+      "ports": "4x USB-C + 2x USB-A",
+      "tech": "GaN desktop"
+    },
+    "price_usd": 139.0
+  },
+  {
+    "product_id": "PRD-0168",
+    "sku": "KB-MECH-75-LP-WL",
+    "title": "KeychronLab 75% Low-Profile Wireless Mechanical Keyboard (QMK/VIA, Hot-Swap)",
+    "brand": "KeychronLab",
+    "category": "Workstation & Peripherals",
+    "description": "CNC aluminum 75% wireless mechanical keyboard with tactile brown low-profile switches, 2.4GHz + 3-host Bluetooth switching, and open-source QMK/VIA remapping.",
+    "specs": {
+      "layout": "75% ANSI",
+      "switches": "hot-swap tactile brown",
+      "connectivity": "2.4GHz / BT 5.1 / USB-C"
+    },
+    "price_usd": 149.0
+  },
+  {
+    "product_id": "PRD-0169",
+    "sku": "KB-SPLIT-ERGO-QMK",
+    "title": "KeychronLab Split Columnar Ergonomic Mechanical Keyboard with Tenting Kit",
+    "brand": "KeychronLab",
+    "category": "Workstation & Peripherals",
+    "description": "Two-piece tented ergonomic split keyboard reducing ulnar deviation and wrist pronation during long software engineering sessions.",
+    "specs": {
+      "layout": "split ergonomic",
+      "firmware": "QMK/VIA",
+      "connectivity": "USB-C / BT"
+    },
+    "price_usd": 229.0
+  },
+  {
+    "product_id": "PRD-0170",
+    "sku": "MS-VERT-ERGO-WL",
+    "title": "LogiErgo 57-Degree Vertical Ergonomic Wireless Mouse (Multi-Device, Silent Click)",
+    "brand": "LogiErgo",
+    "category": "Workstation & Peripherals",
+    "description": "Handshake-angle vertical wireless mouse engineered to relieve forearm twisting and carpal wrist strain with 3-device Easy-Switch pairing.",
+    "specs": {
+      "angle": "57-degree vertical",
+      "dpi": "4000 DPI",
+      "connectivity": "Bolt 2.4GHz / Bluetooth"
+    },
+    "price_usd": 95.0
+  },
+  {
+    "product_id": "PRD-0171",
+    "sku": "MS-TRACK-THUMB-WL",
+    "title": "LogiErgo Precision Wireless Thumb Trackball Mouse (20-Degree Tilt)",
+    "brand": "LogiErgo",
+    "category": "Workstation & Peripherals",
+    "description": "Stationary thumb-controlled trackball mouse ideal for cramped lab desks and repetitive-strain prevention.",
+    "specs": {
+      "type": "thumb trackball",
+      "connectivity": "2.4GHz / Bluetooth"
+    },
+    "price_usd": 84.0
+  },
+  {
+    "product_id": "PRD-0172",
+    "sku": "DP14-AOC-15M",
+    "title": "CalDigitPro 15m Active Optical DisplayPort 1.4 Cable (8K60 / 4K144)",
+    "brand": "CalDigitPro",
+    "category": "Workstation & Peripherals",
+    "description": "Zero-loss fiber-optic DisplayPort 1.4 cable driving uncompressed high-refresh 4K144 monitors from noisy workstations located in another room.",
+    "specs": {
+      "standard": "DP 1.4 32.4Gbps",
+      "length": "15m",
+      "type": "active optical"
+    },
+    "price_usd": 92.0
+  },
+  {
+    "product_id": "PRD-0173",
+    "sku": "TB4-CBL-2M-240W",
+    "title": "CalDigitPro 2m Certified Thunderbolt 4 / USB4 Cable (40Gbps, 240W EPR)",
+    "brand": "CalDigitPro",
+    "category": "Workstation & Peripherals",
+    "description": "Active braided 2-meter Thunderbolt 4 cable supporting 8K video, PCIe tunneling, and 240W charging.",
+    "specs": {
+      "speed": "40Gbps",
+      "power": "240W"
+    },
+    "price_usd": 54.0
+  },
+  {
+    "product_id": "PRD-0174",
+    "sku": "USBC-CBL-2M-240W",
+    "title": "AnkerForge 2m Silicone Soft-Touch USB-C to USB-C 240W PD 3.1 Charging Cable",
+    "brand": "AnkerForge",
+    "category": "Workstation & Peripherals",
+    "description": "Tangle-free high-wattage USB-C cable with E-Marker chip for 140W-240W GaN bricks.",
+    "specs": {
+      "power": "240W",
+      "length": "2m"
+    },
+    "price_usd": 19.0
+  },
+  {
+    "product_id": "PRD-0175",
+    "sku": "TB4-ENCL-NVME",
+    "title": "KeychronLab Fanless Aluminum USB4 / Thunderbolt NVMe M.2 40Gbps SSD Enclosure",
+    "brand": "KeychronLab",
+    "category": "Workstation & Peripherals",
+    "description": "Tool-free heatsink SSD enclosure achieving 3,100 MB/s external scratch-disk speeds.",
+    "specs": {
+      "speed": "40Gbps",
+      "form": "M.2 2280"
+    },
+    "price_usd": 98.0
+  },
+  {
+    "product_id": "PRD-0176",
+    "sku": "PBANK-27K-140W",
+    "title": "LogiErgo 27,650mAh 140W Airline-Safe USB-C Laptop Power Bank with OLED Display",
+    "brand": "LogiErgo",
+    "category": "Workstation & Peripherals",
+    "description": "TSA-compliant high-wattage portable battery recharging MacBooks and handheld rigs in the field.",
+    "specs": {
+      "capacity": "99.5Wh",
+      "output": "140W PD 3.1"
+    },
+    "price_usd": 149.0
+  },
+  {
+    "product_id": "PRD-0177",
+    "sku": "MON-ARM-HD-38",
+    "title": "CalDigitPro Heavy-Duty Gas-Spring Monitor Arm for 34-49 Inch Ultrawide Displays",
+    "brand": "CalDigitPro",
+    "category": "Workstation & Peripherals",
+    "description": "Desk-clamp articulated aluminum arm supporting up to 18kg curved ultrawide screens with cable channels.",
+    "specs": {
+      "capacity": "18 kg",
+      "vesa": "75/100mm"
+    },
+    "price_usd": 129.0
+  },
+  {
+    "product_id": "PRD-0178",
+    "sku": "MON-ARM-DUAL-27",
+    "title": "AnkerForge Dual-Screen Pneumatic VESA Monitor Mount (Up to Two 32-Inch Displays)",
+    "brand": "AnkerForge",
+    "category": "Workstation & Peripherals",
+    "description": "Independent gas-spring arms aligning two coding monitors cleanly above desk level.",
+    "specs": {
+      "screens": "2x up to 32-inch",
+      "vesa": "75/100mm"
+    },
+    "price_usd": 145.0
+  },
+  {
+    "product_id": "PRD-0179",
+    "sku": "WEBCAM-4K-HDR",
+    "title": "KeychronLab 4K 30fps Sony STARVIS USB-C Conference Webcam with Privacy Shutter",
+    "brand": "KeychronLab",
+    "category": "Workstation & Peripherals",
+    "description": "Low-light auto-framing HDR webcam with dual beamforming microphones for remote engineering calls.",
+    "specs": {
+      "resolution": "4K 30fps",
+      "interface": "USB-C"
+    },
+    "price_usd": 159.0
+  },
+  {
+    "product_id": "PRD-0180",
+    "sku": "MIC-USB-XLR-DYN",
+    "title": "LogiErgo Broadcast Dynamic USB-C / XLR Desk Microphone with Shock Mount",
+    "brand": "LogiErgo",
+    "category": "Workstation & Peripherals",
+    "description": "Cardioid dynamic vocal microphone rejecting mechanical keyboard clatter and room echo during calls.",
+    "specs": {
+      "capsule": "dynamic cardioid",
+      "interface": "USB-C + XLR"
+    },
+    "price_usd": 128.0
+  },
+  {
+    "product_id": "PRD-0181",
+    "sku": "HDST-ANC-DUAL",
+    "title": "CalDigitPro Bluetooth + USB-C Dongle Active Noise-Cancelling Office Headset",
+    "brand": "CalDigitPro",
+    "category": "Workstation & Peripherals",
+    "description": "All-day memory-foam wireless headset with flip-to-mute boom mic and multipoint laptop/phone pairing.",
+    "specs": {
+      "anc": "hybrid ANC",
+      "mic": "noise-cancelling boom"
+    },
+    "price_usd": 189.0
+  },
+  {
+    "product_id": "PRD-0182",
+    "sku": "SPKR-CONF-360",
+    "title": "AnkerForge Portable 360-Degree USB-C / Bluetooth Conference Speakerphone",
+    "brand": "AnkerForge",
+    "category": "Workstation & Peripherals",
+    "description": "Full-duplex echo-cancelling puck speakerphone for huddle rooms and home offices.",
+    "specs": {
+      "mics": "6-mic array",
+      "connectivity": "USB-C / BT"
+    },
+    "price_usd": 119.0
+  },
+  {
+    "product_id": "PRD-0183",
+    "sku": "LIGHT-BAR-MON",
+    "title": "KeychronLab Asymmetric LED Monitor Light Bar with Wireless Rotary Dimmer Puck",
+    "brand": "KeychronLab",
+    "category": "Workstation & Peripherals",
+    "description": "Glare-free desk illumination clamping atop curved or flat monitors without screen reflection.",
+    "specs": {
+      "cri": "Ra>95",
+      "control": "wireless puck"
+    },
+    "price_usd": 86.0
+  },
+  {
+    "product_id": "PRD-0184",
+    "sku": "KB-TKL-80-SILENT",
+    "title": "LogiErgo Tenkeyless 80% Gasket-Mount Mechanical Keyboard (Silent Linear Switches)",
+    "brand": "LogiErgo",
+    "category": "Workstation & Peripherals",
+    "description": "Acoustic foam-damped aluminum TKL keyboard tuned for quiet open-office typing.",
+    "specs": {
+      "layout": "80% TKL",
+      "switches": "silent linear"
+    },
+    "price_usd": 164.0
+  },
+  {
+    "product_id": "PRD-0185",
+    "sku": "KB-FULL-100-WL",
+    "title": "CalDigitPro Full-Size 108-Key Wireless Mechanical Keyboard with Numpad (BT + 2.4GHz)",
+    "brand": "CalDigitPro",
+    "category": "Workstation & Peripherals",
+    "description": "Full-layout developer and finance keyboard featuring dedicated calculator and media keys.",
+    "specs": {
+      "layout": "100% full-size",
+      "connectivity": "2.4GHz / BT"
+    },
+    "price_usd": 138.0
+  },
+  {
+    "product_id": "PRD-0186",
+    "sku": "NUMPAD-QMK-WL",
+    "title": "AnkerForge Wireless Programmable Mechanical Numpad & Macro Pad with Rotary Knob",
+    "brand": "AnkerForge",
+    "category": "Workstation & Peripherals",
+    "description": "Standalone 20-key QMK macro pad accelerating CAD shortcuts, spreadsheet entry, and audio control.",
+    "specs": {
+      "keys": "20 + encoder",
+      "firmware": "QMK/VIA"
+    },
+    "price_usd": 59.0
+  },
+  {
+    "product_id": "PRD-0187",
+    "sku": "MS-PROD-MAG-WL",
+    "title": "KeychronLab Precision Wireless Productivity Mouse with MagSpeed Electromagnetic Wheel",
+    "brand": "KeychronLab",
+    "category": "Workstation & Peripherals",
+    "description": "Ergonomic sculpted mouse with thumb horizontal scroll wheel and 8000 DPI glass-tracking sensor.",
+    "specs": {
+      "dpi": "8000 DPI",
+      "scroll": "MagSpeed + thumb wheel"
+    },
+    "price_usd": 99.0
+  },
+  {
+    "product_id": "PRD-0188",
+    "sku": "MAT-DESK-WOOL",
+    "title": "LogiErgo 900x400mm Merino Felt & Natural Cork Anti-Slip Desk Mat",
+    "brand": "LogiErgo",
+    "category": "Workstation & Peripherals",
+    "description": "Acoustic desk pad dampening keyboard resonance and protecting wooden worktops.",
+    "specs": {
+      "size": "900x400mm",
+      "material": "felt + cork"
+    },
+    "price_usd": 38.0
+  },
+  {
+    "product_id": "PRD-0189",
+    "sku": "STAND-LAP-ALU",
+    "title": "CalDigitPro Foldable Ventilated CNC Aluminum Laptop Riser Stand",
+    "brand": "CalDigitPro",
+    "category": "Workstation & Peripherals",
+    "description": "Elevates 13-17 inch laptops to eye level while improving bottom intake airflow.",
+    "specs": {
+      "material": "CNC aluminum",
+      "fit": "13-17 inch"
+    },
+    "price_usd": 34.0
+  },
+  {
+    "product_id": "PRD-0190",
+    "sku": "HDMI21-AOC-10M",
+    "title": "AnkerForge 10m Active Optical HDMI 2.1 Ultra High Speed Cable (48Gbps 4K120/8K60)",
+    "brand": "AnkerForge",
+    "category": "Workstation & Peripherals",
+    "description": "Directional fiber-optic HDMI 2.1 cable eliminating signal dropouts on long conference-room runs.",
+    "specs": {
+      "standard": "HDMI 2.1 48Gbps",
+      "length": "10m"
+    },
+    "price_usd": 72.0
+  },
+  {
+    "product_id": "PRD-0191",
+    "sku": "USB3-HUB-7P-PWR",
+    "title": "KeychronLab 7-Port Powered Industrial-Grade Metal USB 3.2 Gen 2 Hub (10Gbps, 60W PSU)",
+    "brand": "KeychronLab",
+    "category": "Workstation & Peripherals",
+    "description": "Self-powered steel desk hub with individual port power switches for dev boards, probes, and drives.",
+    "specs": {
+      "ports": "7x USB 3.2 10Gbps",
+      "power": "60W external"
+    },
+    "price_usd": 79.0
+  },
+  {
+    "product_id": "PRD-0192",
+    "sku": "NIC-USBC-5GBE",
+    "title": "LogiErgo USB-C to 5GbE Multi-Gigabit Aluminum Ethernet Adapter",
+    "brand": "LogiErgo",
+    "category": "Workstation & Peripherals",
+    "description": "Realtek-based 5Gbps/2.5Gbps/1Gbps Ethernet dongle unlocking fast NAS transfers from laptops.",
+    "specs": {
+      "speed": "5GbE",
+      "interface": "USB-C"
+    },
+    "price_usd": 56.0
+  },
+  {
+    "product_id": "PRD-0193",
+    "sku": "CAPT-HDMI-4K60",
+    "title": "CalDigitPro Driverless USB-C 4K60 HDR Video Capture Card with Zero-Latency Passthrough",
+    "brand": "CalDigitPro",
+    "category": "Workstation & Peripherals",
+    "description": "UVC hardware HDMI capture dongle for product demos, BIOS troubleshooting, and live streaming.",
+    "specs": {
+      "capture": "4K60 / 1080p240",
+      "interface": "USB-C"
+    },
+    "price_usd": 144.0
+  },
+  {
+    "product_id": "PRD-0194",
+    "sku": "DOCK-USBC-TRIPLE",
+    "title": "AnkerForge DisplayLink USB-C Triple-4K Docking Station for M1/M2/M3 MacBooks & Windows",
+    "brand": "AnkerForge",
+    "category": "Workstation & Peripherals",
+    "description": "Bypasses single-external-display laptop limits to drive three independent 4K60 monitors over one cable.",
+    "specs": {
+      "displays": "Triple 4K60",
+      "power_delivery": "100W"
+    },
+    "price_usd": 239.0
+  },
+  {
+    "product_id": "PRD-0195",
+    "sku": "YUBI-FIDO2-USBC",
+    "title": "KeychronLab Hardware FIDO2 / WebAuthn & SSH PIV USB-C Security Key (IP68)",
+    "brand": "KeychronLab",
+    "category": "Workstation & Peripherals",
+    "description": "Phishing-resistant cryptographic token securing GitHub, AWS, and SSH production logins.",
+    "specs": {
+      "protocols": "FIDO2 / PIV / OpenPGP",
+      "interface": "USB-C + NFC"
+    },
+    "price_usd": 58.0
+  },
+  {
+    "product_id": "PRD-0196",
+    "sku": "PRIV-FILT-16",
+    "title": "LogiErgo Magnetic 16-Inch Laptop Privacy Screen Filter (60-Degree Viewing Cone)",
+    "brand": "LogiErgo",
+    "category": "Workstation & Peripherals",
+    "description": "Snap-on microlouver screen shield blocking shoulder surfing on flights and coworking spaces.",
+    "specs": {
+      "fit": "16-inch 16:10",
+      "mount": "magnetic"
+    },
+    "price_usd": 46.0
+  },
+  {
+    "product_id": "PRD-0197",
+    "sku": "CLAMP-PWR-DESK",
+    "title": "CalDigitPro Edge-Mount Desk Power Strip (4x AC Outlets + 65W USB-C PD)",
+    "brand": "CalDigitPro",
+    "category": "Workstation & Peripherals",
+    "description": "Clamps directly to desk edge putting surge-protected AC sockets and fast USB-C charging within reach.",
+    "specs": {
+      "outlets": "4x AC + 2x USB-C",
+      "power": "65W PD"
+    },
+    "price_usd": 52.0
+  },
+  {
+    "product_id": "PRD-0198",
+    "sku": "FOOTREST-ERGO",
+    "title": "AnkerForge Adjustable Tilt Anti-Slip Ergonomic Under-Desk Footrest",
+    "brand": "AnkerForge",
+    "category": "Workstation & Peripherals",
+    "description": "Supports lower-leg circulation and neutral lumbar posture during seated desk work.",
+    "specs": {
+      "tilt": "0-25 degrees",
+      "material": "textured polymer"
+    },
+    "price_usd": 44.0
+  },
+  {
+    "product_id": "PRD-0199",
+    "sku": "CLEAN-KEY-KIT",
+    "title": "KeychronLab Precision Electronics & Keyboard Cleaning Brush, Air Blower & Keycap Puller Kit",
+    "brand": "KeychronLab",
+    "category": "Workstation & Peripherals",
+    "description": "Anti-static maintenance kit for switches, lenses, laptop fans, and USB-C ports.",
+    "specs": {
+      "type": "maintenance kit"
+    },
+    "price_usd": 22.0
+  },
+  {
+    "product_id": "PRD-0200",
+    "sku": "PORT-MON-15-OLED",
+    "title": "LogiErgo 15.6-Inch 1080p Portable USB-C OLED Travel Monitor (400 nits)",
+    "brand": "LogiErgo",
+    "category": "Workstation & Peripherals",
+    "description": "Ultra-thin second display powered by a single USB-C cable for mobile coding and field commissioning.",
+    "specs": {
+      "panel": "15.6-inch OLED",
+      "interface": "2x USB-C + miniHDMI"
+    },
+    "price_usd": 289.0
+  },
+  {
+    "product_id": "PRD-0201",
+    "sku": "UPS-2U-3000VA-ONL",
+    "title": "EatonRack 2U 3000VA / 2700W Online Double-Conversion Rackmount UPS (Zero Transfer Time)",
+    "brand": "EatonRack",
+    "category": "Server & Rack Infra",
+    "description": "True online double-conversion rack UPS delivering continuous pure sine-wave power with 0ms switchover delay to protect critical database servers and network cores from blackouts and sags.",
+    "specs": {
+      "topology": "online double-conversion",
+      "capacity": "3000VA / 2700W",
+      "form": "2U rack",
+      "transfer_time": "0 ms"
+    },
+    "price_usd": 1280.0
+  },
+  {
+    "product_id": "PRD-0202",
+    "sku": "UPS-1U-1500VA-ONL",
+    "title": "EatonRack 1U 1500VA / 1350W Online Double-Conversion Rackmount UPS",
+    "brand": "EatonRack",
+    "category": "Server & Rack Infra",
+    "description": "Space-saving 1U online double-conversion UPS with zero transfer time, SNMP network management card slot, and hot-swappable battery pack for edge server racks.",
+    "specs": {
+      "topology": "online double-conversion",
+      "capacity": "1500VA / 1350W",
+      "form": "1U rack",
+      "transfer_time": "0 ms"
+    },
+    "price_usd": 790.0
+  },
+  {
+    "product_id": "PRD-0203",
+    "sku": "UPS-2U-1500VA-LI",
+    "title": "VertivCore 2U 1500VA Line-Interactive Rackmount UPS with AVR",
+    "brand": "VertivCore",
+    "category": "Server & Rack Infra",
+    "description": "Line-interactive rack UPS with automatic voltage regulation and 4ms transfer time suitable for non-critical office file servers and switches.",
+    "specs": {
+      "topology": "line-interactive",
+      "capacity": "1500VA / 1000W",
+      "form": "2U rack",
+      "transfer_time": "4 ms"
+    },
+    "price_usd": 445.0
+  },
+  {
+    "product_id": "PRD-0204",
+    "sku": "PDU-1U-SW-8C13",
+    "title": "VertivCore 1U Horizontal Switched & Metered Rack PDU (8x IEC C13, SNMP/REST)",
+    "brand": "VertivCore",
+    "category": "Server & Rack Infra",
+    "description": "Network-managed 1U rack power distribution unit providing per-outlet remote reboot, real-time kWh/amp metering, and threshold SNMP alerts.",
+    "specs": {
+      "outlets": "8x C13",
+      "management": "switched + outlet-metered",
+      "form": "1U rack"
+    },
+    "price_usd": 460.0
+  },
+  {
+    "product_id": "PRD-0205",
+    "sku": "PDU-0U-MT-24C13",
+    "title": "VertivCore 0U Vertical Metered Rack PDU (20x C13 + 4x C19, 32A)",
+    "brand": "VertivCore",
+    "category": "Server & Rack Infra",
+    "description": "Zero-U vertical datacenter power strip monitoring phase load locally on OLED and remotely over HTTPS/SNMP without occupying rack U height.",
+    "specs": {
+      "outlets": "20x C13 + 4x C19",
+      "management": "phase-metered",
+      "form": "0U vertical"
+    },
+    "price_usd": 385.0
+  },
+  {
+    "product_id": "PRD-0206",
+    "sku": "SSD-U2-3840G-PLP",
+    "title": "KioxiaVault 3.84TB Enterprise PCIe Gen4 U.2 NVMe SSD with Power-Loss Protection",
+    "brand": "KioxiaVault",
+    "category": "Server & Rack Infra",
+    "description": "Hot-swap 2.5-inch U.2 datacenter NVMe drive featuring tantalum hardware power-loss protection (PLP) capacitors and 1 DWPD endurance for PostgreSQL and Ceph clusters.",
+    "specs": {
+      "capacity": "3.84 TB",
+      "interface": "PCIe 4.0 U.2 NVMe",
+      "plp": "hardware PLP",
+      "endurance": "1 DWPD"
+    },
+    "price_usd": 495.0
+  },
+  {
+    "product_id": "PRD-0207",
+    "sku": "SSD-U2-7680G-PLP",
+    "title": "KioxiaVault 7.68TB Enterprise PCIe Gen4 U.2 NVMe SSD with Power-Loss Protection",
+    "brand": "KioxiaVault",
+    "category": "Server & Rack Infra",
+    "description": "High-capacity mixed-use enterprise U.2 NVMe storage with end-to-end data path protection and consistent low-tail-latency writes.",
+    "specs": {
+      "capacity": "7.68 TB",
+      "interface": "PCIe 4.0 U.2 NVMe",
+      "plp": "hardware PLP",
+      "endurance": "1 DWPD"
+    },
+    "price_usd": 890.0
+  },
+  {
+    "product_id": "PRD-0208",
+    "sku": "SSD-M2-1920G-PLP",
+    "title": "KioxiaVault 1.92TB M.2 22110 Enterprise NVMe Boot & WAL SSD (Hardware PLP)",
+    "brand": "KioxiaVault",
+    "category": "Server & Rack Infra",
+    "description": "Extended-length 22110 enterprise M.2 NVMe drive with hardware power-loss protection designed for hypervisor boot mirrors and database write-ahead logs.",
+    "specs": {
+      "capacity": "1.92 TB",
+      "interface": "M.2 22110 NVMe",
+      "plp": "hardware PLP"
+    },
+    "price_usd": 275.0
+  },
+  {
+    "product_id": "PRD-0209",
+    "sku": "DAC-25G-SFP28-2M",
+    "title": "SuperMicroSys 2m Passive 25GBASE-CR Twinax SFP28 Direct-Attach Copper Cable",
+    "brand": "SuperMicroSys",
+    "category": "Server & Rack Infra",
+    "description": "Ultra-low-latency, sub-0.1W passive twinax SFP28 DAC cable linking top-of-rack 25GbE switches to server NICs.",
+    "specs": {
+      "speed": "25 Gbps",
+      "connector": "SFP28 to SFP28",
+      "length": "2m"
+    },
+    "price_usd": 34.0
+  },
+  {
+    "product_id": "PRD-0210",
+    "sku": "DAC-10G-SFPP-3M",
+    "title": "SuperMicroSys 3m Passive 10GBASE-CR Twinax SFP+ Direct-Attach Copper Cable",
+    "brand": "SuperMicroSys",
+    "category": "Server & Rack Infra",
+    "description": "Cost-effective passive 10GbE twinax copper jumper connecting SAN arrays and rack servers within adjacent cabinets.",
+    "specs": {
+      "speed": "10 Gbps",
+      "connector": "SFP+ to SFP+",
+      "length": "3m"
+    },
+    "price_usd": 24.0
+  },
+  {
+    "product_id": "PRD-0211",
+    "sku": "NIC-25G-DUAL-SFP28",
+    "title": "SuperMicroSys Dual-Port 25GbE SFP28 PCIe 4.0 Server Network Card (RDMA RoCEv2)",
+    "brand": "SuperMicroSys",
+    "category": "Server & Rack Infra",
+    "description": "Low-profile server Ethernet adapter with hardware RDMA RoCEv2 offload and SR-IOV virtualization for Kubernetes and distributed storage nodes.",
+    "specs": {
+      "ports": "2x 25G SFP28",
+      "bus": "PCIe 4.0 x8",
+      "offload": "RDMA RoCEv2 / SR-IOV"
+    },
+    "price_usd": 265.0
+  },
+  {
+    "product_id": "PRD-0212",
+    "sku": "KVM-IP-1P-PIKVM",
+    "title": "SuperMicroSys Open-Standard Hardware KVM-over-IP Remote BIOS & Virtual Media Box",
+    "brand": "SuperMicroSys",
+    "category": "Server & Rack Infra",
+    "description": "Out-of-band HDMI + USB-HID network KVM appliance enabling browser-based BIOS access, ISO mounting, and ATX hard power cycling for headless servers.",
+    "specs": {
+      "video": "1080p60 HDMI",
+      "control": "USB HID + ATX power",
+      "network": "1GbE + PoE"
+    },
+    "price_usd": 235.0
+  },
+  {
+    "product_id": "PRD-0213",
+    "sku": "UPS-EBM-2U-72V",
+    "title": "EatonRack 2U External Battery Module (EBM) for 3000VA Online Rack UPS",
+    "brand": "EatonRack",
+    "category": "Server & Rack Infra",
+    "description": "Extends runtime of 2U 3000VA online double-conversion UPS during prolonged grid outages.",
+    "specs": {
+      "voltage": "72V DC",
+      "form": "2U rack"
+    },
+    "price_usd": 480.0
+  },
+  {
+    "product_id": "PRD-0214",
+    "sku": "UPS-SNMP-CARD",
+    "title": "VertivCore Gigabit SNMPv3 / HTTPS / Modbus Network Management Card for Rack UPS",
+    "brand": "VertivCore",
+    "category": "Server & Rack Infra",
+    "description": "Enables automated graceful VM shutdown and Prometheus SNMP metrics export.",
+    "specs": {
+      "protocols": "SNMPv3 / HTTPS / SSH"
+    },
+    "price_usd": 195.0
+  },
+  {
+    "product_id": "PRD-0215",
+    "sku": "ATS-1U-16A-DUAL",
+    "title": "SuperMicroSys 1U Dual-Input Automatic Transfer Switch (ATS, 2x C20 In, 8x C13 Out)",
+    "brand": "SuperMicroSys",
+    "category": "Server & Rack Infra",
+    "description": "Provides redundant A/B power feeds to single-PSU switches and firewalls with <10ms automatic failover.",
+    "specs": {
+      "rating": "16A 230V",
+      "form": "1U rack"
+    },
+    "price_usd": 390.0
+  },
+  {
+    "product_id": "PRD-0216",
+    "sku": "PDU-1U-BASIC-12",
+    "title": "KioxiaVault 1U Horizontal Basic Aluminum Rack PDU (12x C13, 16A Breaker)",
+    "brand": "KioxiaVault",
+    "category": "Server & Rack Infra",
+    "description": "Simple rugged horizontal distribution strip with hydraulic magnetic circuit breaker.",
+    "specs": {
+      "outlets": "12x C13",
+      "form": "1U rack"
+    },
+    "price_usd": 74.0
+  },
+  {
+    "product_id": "PRD-0217",
+    "sku": "NIC-10G-DUAL-RJ45",
+    "title": "EatonRack Dual-Port 10GBASE-T RJ45 PCIe 3.0 x8 Server Network Adapter",
+    "brand": "EatonRack",
+    "category": "Server & Rack Infra",
+    "description": "Intel X550-class copper 10GbE server NIC backward compatible with 5G/2.5G/1G switches.",
+    "specs": {
+      "ports": "2x 10GBASE-T",
+      "bus": "PCIe 3.0 x8"
+    },
+    "price_usd": 179.0
+  },
+  {
+    "product_id": "PRD-0218",
+    "sku": "HBA-SAS3-8I-IT",
+    "title": "VertivCore 8-Port 12Gb/s SAS/SATA PCIe Host Bus Adapter (IT-Mode Pass-Through)",
+    "brand": "VertivCore",
+    "category": "Server & Rack Infra",
+    "description": "Non-RAID HBA controller ideal for ZFS, TrueNAS, and Ceph direct disk management.",
+    "specs": {
+      "ports": "2x SFF-8643 (8 drives)",
+      "mode": "IT passthrough"
+    },
+    "price_usd": 165.0
+  },
+  {
+    "product_id": "PRD-0219",
+    "sku": "HDD-20TB-ENT-SATA",
+    "title": "SuperMicroSys 20TB 7200RPM Helium Enterprise SATA 3.5-Inch Datacenter Hard Drive",
+    "brand": "SuperMicroSys",
+    "category": "Server & Rack Infra",
+    "description": "CMR rotational vibration-compensated 24x7 archival and NAS bulk storage drive.",
+    "specs": {
+      "capacity": "20 TB",
+      "interface": "SATA 6Gbps CMR"
+    },
+    "price_usd": 365.0
+  },
+  {
+    "product_id": "PRD-0220",
+    "sku": "HDD-16TB-ENT-SAS",
+    "title": "KioxiaVault 16TB 7200RPM Dual-Port 12Gb/s Enterprise SAS 3.5-Inch Drive",
+    "brand": "KioxiaVault",
+    "category": "Server & Rack Infra",
+    "description": "High-availability dual-path SAS bulk drive for redundant JBOD storage enclosures.",
+    "specs": {
+      "capacity": "16 TB",
+      "interface": "SAS 12Gbps"
+    },
+    "price_usd": 340.0
+  },
+  {
+    "product_id": "PRD-0221",
+    "sku": "RAM-64G-DDR5-ECC",
+    "title": "EatonRack 64GB DDR5-5600 PC5-44800 Registered ECC RDIMM Server Memory",
+    "brand": "EatonRack",
+    "category": "Server & Rack Infra",
+    "description": "Single-module server RDIMM correcting single-bit errors automatically for 24x7 stability.",
+    "specs": {
+      "capacity": "64 GB",
+      "type": "DDR5-5600 RDIMM ECC"
+    },
+    "price_usd": 245.0
+  },
+  {
+    "product_id": "PRD-0222",
+    "sku": "RAM-32G-DDR4-ECC",
+    "title": "VertivCore 32GB DDR4-3200 PC4-25600 Registered ECC RDIMM Server Memory",
+    "brand": "VertivCore",
+    "category": "Server & Rack Infra",
+    "description": "Reliable dual-rank ECC server memory module for existing Xeon and EPYC platforms.",
+    "specs": {
+      "capacity": "32 GB",
+      "type": "DDR4-3200 RDIMM ECC"
+    },
+    "price_usd": 88.0
+  },
+  {
+    "product_id": "PRD-0223",
+    "sku": "CHASS-2U-8BAY",
+    "title": "SuperMicroSys 2U 19-Inch 8-Bay Hot-Swap NVMe/SAS Rackmount Server Chassis (800W Redundant)",
+    "brand": "SuperMicroSys",
+    "category": "Server & Rack Infra",
+    "description": "Dual-PSU 2U server chassis supporting ATX/E-ATX motherboards and front-accessible drive caddies.",
+    "specs": {
+      "form": "2U",
+      "bays": "8x 3.5/2.5 hot-swap"
+    },
+    "price_usd": 540.0
+  },
+  {
+    "product_id": "PRD-0224",
+    "sku": "CHASS-4U-GPU",
+    "title": "KioxiaVault 4U 19-Inch High-Airflow Quad-GPU AI Inference Server Chassis (2000W Redundant)",
+    "brand": "KioxiaVault",
+    "category": "Server & Rack Infra",
+    "description": "Deep 4U rackmount chassis with 7 high-static-pressure fans engineered for multi-GPU inference cards.",
+    "specs": {
+      "form": "4U",
+      "psu": "2000W 1+1 Platinum"
+    },
+    "price_usd": 890.0
+  },
+  {
+    "product_id": "PRD-0225",
+    "sku": "RAIL-UNIV-1U2U",
+    "title": "EatonRack Tool-Less Ball-Bearing Sliding Rack Rail Kit (Adjustable 600-900mm Depth)",
+    "brand": "EatonRack",
+    "category": "Server & Rack Infra",
+    "description": "Supports up to 45kg servers for effortless pull-out maintenance in 4-post cabinets.",
+    "specs": {
+      "load": "45 kg",
+      "depth": "600-900mm"
+    },
+    "price_usd": 68.0
+  },
+  {
+    "product_id": "PRD-0226",
+    "sku": "SHELF-1U-CANT",
+    "title": "VertivCore 1U Vented Heavy-Duty Cantilever Fixed Rack Shelf (350mm Depth)",
+    "brand": "VertivCore",
+    "category": "Server & Rack Infra",
+    "description": "Perforated cold-rolled steel shelf supporting mini-PCs, modems, and non-rackmount appliances.",
+    "specs": {
+      "form": "1U",
+      "load": "25 kg"
+    },
+    "price_usd": 36.0
+  },
+  {
+    "product_id": "PRD-0227",
+    "sku": "BLANK-1U-SNAP-10",
+    "title": "SuperMicroSys 1U Tool-Less Snap-In Rack Blanking Panels (Pack of 10)",
+    "brand": "SuperMicroSys",
+    "category": "Server & Rack Infra",
+    "description": "Blocks hot-aisle exhaust recirculation through empty rack slots to cut server intake temps.",
+    "specs": {
+      "form": "1U x 10",
+      "mount": "tool-less snap"
+    },
+    "price_usd": 42.0
+  },
+  {
+    "product_id": "PRD-0228",
+    "sku": "CBL-MGMT-1U-BRUSH",
+    "title": "KioxiaVault 1U Horizontal Steel Brush-Strip Cable Pass-Through Panel",
+    "brand": "KioxiaVault",
+    "category": "Server & Rack Infra",
+    "description": "Maintains front-to-back airflow sealing while routing patch cords cleanly into rack verticals.",
+    "specs": {
+      "form": "1U",
+      "type": "brush strip"
+    },
+    "price_usd": 24.0
+  },
+  {
+    "product_id": "PRD-0229",
+    "sku": "PATCH-24P-CAT6A",
+    "title": "EatonRack 1U 24-Port Shielded Cat6A Modular Keystone Patch Panel with Ground Wire",
+    "brand": "EatonRack",
+    "category": "Server & Rack Infra",
+    "description": "Rear support bar and snap-in shielded Cat6A jacks for clean structured rack cabling.",
+    "specs": {
+      "ports": "24x Cat6A shielded",
+      "form": "1U"
+    },
+    "price_usd": 76.0
+  },
+  {
+    "product_id": "PRD-0230",
+    "sku": "CAGE-NUT-M6-100",
+    "title": "VertivCore M6 Rackmount Cage Nuts, Screws & Nylon Washers Assortment (100-Pack)",
+    "brand": "VertivCore",
+    "category": "Server & Rack Infra",
+    "description": "Black zinc-plated server cabinet hardware kit for square-hole 19-inch racks.",
+    "specs": {
+      "thread": "M6",
+      "qty": "100 sets"
+    },
+    "price_usd": 26.0
+  },
+  {
+    "product_id": "PRD-0231",
+    "sku": "CBL-C14-C13-1M-5",
+    "title": "SuperMicroSys 1m Heavy-Duty 14AWG IEC C14 to C13 Locking Server Power Cords (5-Pack)",
+    "brand": "SuperMicroSys",
+    "category": "Server & Rack Infra",
+    "description": "Color-coded locking rack power jumpers preventing accidental unplugging on A/B PDUs.",
+    "specs": {
+      "gauge": "14AWG",
+      "length": "1m x 5"
+    },
+    "price_usd": 39.0
+  },
+  {
+    "product_id": "PRD-0232",
+    "sku": "RACK-WALL-12U",
+    "title": "KioxiaVault 12U Hinged 19-Inch Wall-Mount Network Cabinet (600mm Depth, Glass Door)",
+    "brand": "KioxiaVault",
+    "category": "Server & Rack Infra",
+    "description": "Lockable vented wall cabinet housing switches, patch panels, and compact 1U UPS units.",
+    "specs": {
+      "height": "12U",
+      "depth": "600mm"
+    },
+    "price_usd": 295.0
+  },
+  {
+    "product_id": "PRD-0233",
+    "sku": "RACK-OPEN-42U",
+    "title": "EatonRack 42U Adjustable-Depth 4-Post Open-Frame Server Rack (1000kg Capacity)",
+    "brand": "EatonRack",
+    "category": "Server & Rack Infra",
+    "description": "Heavy-gauge numbered-U open server rack with leveling feet and heavy casters.",
+    "specs": {
+      "height": "42U",
+      "load": "1000 kg"
+    },
+    "price_usd": 520.0
+  },
+  {
+    "product_id": "PRD-0234",
+    "sku": "ENV-MON-RACK",
+    "title": "VertivCore 1U Rack Environmental Sensor Hub (Temp, Humidity, Water Leak & Smoke, SNMP)",
+    "brand": "VertivCore",
+    "category": "Server & Rack Infra",
+    "description": "Monitors front/rear cabinet temperatures and floor water leaks with Prometheus/SNMP traps.",
+    "specs": {
+      "sensors": "temp/RH/leak/door",
+      "comms": "SNMP/HTTP"
+    },
+    "price_usd": 260.0
+  },
+  {
+    "product_id": "PRD-0235",
+    "sku": "QSFP-100G-DAC-2M",
+    "title": "SuperMicroSys 2m 100GBASE-CR4 Passive QSFP28 Twinax Direct-Attach Cable",
+    "brand": "SuperMicroSys",
+    "category": "Server & Rack Infra",
+    "description": "High-bandwidth 100GbE inter-switch and GPU-cluster fabric jumper.",
+    "specs": {
+      "speed": "100 Gbps",
+      "connector": "QSFP28"
+    },
+    "price_usd": 72.0
+  },
+  {
+    "product_id": "PRD-0236",
+    "sku": "QSFP-100G-SR4",
+    "title": "KioxiaVault 100GBASE-SR4 Multi-Mode MPO-12 Optical QSFP28 Transceiver (100m)",
+    "brand": "KioxiaVault",
+    "category": "Server & Rack Infra",
+    "description": "Parallel optical transceiver linking spine-leaf datacenter switches over OM4 fiber.",
+    "specs": {
+      "speed": "100 Gbps",
+      "fiber": "MMF MPO-12 100m"
+    },
+    "price_usd": 118.0
+  },
+  {
+    "product_id": "PRD-0237",
+    "sku": "PCI-RISER-X16-G4",
+    "title": "EatonRack PCIe 4.0 x16 Shielded 2U Right-Angle Server Riser Card",
+    "brand": "EatonRack",
+    "category": "Server & Rack Infra",
+    "description": "High-integrity signal riser enabling full-length NICs or accelerators inside 2U chassis.",
+    "specs": {
+      "bus": "PCIe 4.0 x16",
+      "fit": "2U"
+    },
+    "price_usd": 54.0
+  },
+  {
+    "product_id": "PRD-0238",
+    "sku": "CONS-TRAY-1U-LCD",
+    "title": "VertivCore 1U 17-Inch Slide-Out Rackmount LCD Monitor, Keyboard & Touchpad Console",
+    "brand": "VertivCore",
+    "category": "Server & Rack Infra",
+    "description": "Compact local crash-cart console built directly into 19-inch server racks.",
+    "specs": {
+      "form": "1U",
+      "screen": "17-inch 1080p"
+    },
+    "price_usd": 690.0
+  },
+  {
+    "product_id": "PRD-0239",
+    "sku": "PSU-CRPS-1200W",
+    "title": "SuperMicroSys 1200W 80+ Titanium Hot-Swap CRPS Redundant Server Power Supply Module",
+    "brand": "SuperMicroSys",
+    "category": "Server & Rack Infra",
+    "description": "High-efficiency spare hot-plug server power module matching standard CRPS cages.",
+    "specs": {
+      "power": "1200W",
+      "efficiency": "80+ Titanium"
+    },
+    "price_usd": 245.0
+  },
+  {
+    "product_id": "PRD-0240",
+    "sku": "THERM-PASTE-SRV",
+    "title": "KioxiaVault High-Conductivity Non-Curing Phase-Change Server CPU Thermal Pad (40x40mm)",
+    "brand": "KioxiaVault",
+    "category": "Server & Rack Infra",
+    "description": "Eliminates pump-out degradation on high-TDP Xeon and EPYC datacenter processors.",
+    "specs": {
+      "conductivity": "8.5 W/mK",
+      "size": "40x40mm"
+    },
+    "price_usd": 18.0
+  },
+  {
+    "product_id": "PRD-0241",
+    "sku": "OSC-4CH-200M-LAB",
+    "title": "RigolWave 4-Channel 200MHz 2GSa/s Digital Storage Oscilloscope (12-Bit)",
+    "brand": "RigolWave",
+    "category": "Test & Lab Instruments",
+    "description": "High-resolution 12-bit 4-channel 200MHz benchtop digital oscilloscope with 100Mpts memory depth, SPI/I2C/UART/CAN protocol decoding, and LAN SCPI automation.",
+    "specs": {
+      "channels": "4",
+      "bandwidth": "200 MHz",
+      "adc": "12-bit",
+      "sample_rate": "2 GSa/s"
+    },
+    "price_usd": 695.0
+  },
+  {
+    "product_id": "PRD-0242",
+    "sku": "OSC-2CH-100M-LAB",
+    "title": "RigolWave 2-Channel 100MHz 1GSa/s Compact Digital Oscilloscope",
+    "brand": "RigolWave",
+    "category": "Test & Lab Instruments",
+    "description": "Entry-level dual-channel 100MHz benchtop oscilloscope for power-supply ripple inspection and general MCU debugging.",
+    "specs": {
+      "channels": "2",
+      "bandwidth": "100 MHz",
+      "adc": "8-bit",
+      "sample_rate": "1 GSa/s"
+    },
+    "price_usd": 345.0
+  },
+  {
+    "product_id": "PRD-0243",
+    "sku": "OSC-4CH-500M-PRO",
+    "title": "RigolWave 4-Channel 500MHz 4GSa/s Mixed-Signal Oscilloscope (16 Logic Ch)",
+    "brand": "RigolWave",
+    "category": "Test & Lab Instruments",
+    "description": "High-bandwidth 500MHz mixed-signal oscilloscope combining 4 analog inputs and 16 digital logic channels for high-speed DDR and Ethernet PHY analysis.",
+    "specs": {
+      "channels": "4 analog + 16 digital",
+      "bandwidth": "500 MHz",
+      "sample_rate": "4 GSa/s"
+    },
+    "price_usd": 1890.0
+  },
+  {
+    "product_id": "PRD-0244",
+    "sku": "THERM-CAM-256-PRO",
+    "title": "SeekTherm 256x192 IR Handheld Thermal Imaging Camera (-20C to 550C, Wi-Fi)",
+    "brand": "SeekTherm",
+    "category": "Test & Lab Instruments",
+    "description": "Radiometric infrared heat camera pinpointing overloaded circuit breakers, hot electrical busbars, failing motor bearings, and shorted PCB components immediately.",
+    "specs": {
+      "resolution": "256x192 IR",
+      "range": "-20C to +550C",
+      "netd": "<40 mK"
+    },
+    "price_usd": 429.0
+  },
+  {
+    "product_id": "PRD-0245",
+    "sku": "THERM-CAM-384-IND",
+    "title": "SeekTherm 384x288 High-Resolution Industrial Thermal Imager with Macro Lens",
+    "brand": "SeekTherm",
+    "category": "Test & Lab Instruments",
+    "description": "Precision infrared thermography camera with macro attachment spotting tiny 0402 SMD hotspots on circuit boards and high-voltage switchgear faults.",
+    "specs": {
+      "resolution": "384x288 IR",
+      "range": "-20C to +650C",
+      "netd": "<35 mK"
+    },
+    "price_usd": 980.0
+  },
+  {
+    "product_id": "PRD-0246",
+    "sku": "CLAMP-TRMS-600A",
+    "title": "FlukeBench True-RMS AC/DC 600A Digital Clamp Meter with Inrush Current (CAT IV)",
+    "brand": "FlukeBench",
+    "category": "Test & Lab Instruments",
+    "description": "Safety-rated CAT IV 600V clamp ammeter measuring non-linear VFD motor currents, DC battery draw, and startup inrush peaks without breaking live conductors.",
+    "specs": {
+      "current": "600A AC/DC",
+      "safety": "CAT IV 600V",
+      "feature": "True-RMS + Inrush"
+    },
+    "price_usd": 265.0
+  },
+  {
+    "product_id": "PRD-0247",
+    "sku": "DMM-TRMS-BENCH",
+    "title": "FlukeBench 6.5-Digit Precision Benchtop Digital Multimeter (USB/LAN SCPI)",
+    "brand": "FlukeBench",
+    "category": "Test & Lab Instruments",
+    "description": "Laboratory-grade 6.5-digit True-RMS multimeter delivering 0.0035% DCV accuracy and automated Python SCPI data logging for hardware validation benches.",
+    "specs": {
+      "digits": "6.5-digit",
+      "comms": "USB / LAN SCPI",
+      "type": "benchtop DMM"
+    },
+    "price_usd": 680.0
+  },
+  {
+    "product_id": "PRD-0248",
+    "sku": "DMM-HAND-IP67",
+    "title": "FlukeBench Rugged IP67 Waterproof Industrial True-RMS Handheld Multimeter",
+    "brand": "FlukeBench",
+    "category": "Test & Lab Instruments",
+    "description": "Drop-tested field electrician multimeter with low-pass VFD filter, temperature thermocouple input, and CAT IV 600V protection.",
+    "specs": {
+      "counts": "6000 count",
+      "safety": "CAT IV 600V",
+      "ingress": "IP67"
+    },
+    "price_usd": 295.0
+  },
+  {
+    "product_id": "PRD-0249",
+    "sku": "BPSU-3CH-30V5A",
+    "title": "RigolWave Programmable 3-Channel Linear Bench DC Power Supply (2x 30V/5A + 6V/3A)",
+    "brand": "RigolWave",
+    "category": "Test & Lab Instruments",
+    "description": "Ultra-low-ripple (<350uVrms) linear programmable laboratory DC power supply with per-channel OCP/OVP protection and LAN/USB automation.",
+    "specs": {
+      "channels": "3 isolated",
+      "output": "2x 30V/5A + 6V/3A",
+      "type": "linear low-noise"
+    },
+    "price_usd": 449.0
+  },
+  {
+    "product_id": "PRD-0250",
+    "sku": "SOLDER-ESD-120W",
+    "title": "HakkoLab 120W ESD-Safe Rapid-Heat Digital Soldering Station (C245 Cartridge)",
+    "brand": "HakkoLab",
+    "category": "Test & Lab Instruments",
+    "description": "2-second heat-up precision soldering iron with auto-sleep cradle and grounded ESD tip for lead-free multilayer PCB rework.",
+    "specs": {
+      "power": "120W",
+      "tips": "C245 cartridge",
+      "safety": "ESD-safe"
+    },
+    "price_usd": 245.0
+  },
+  {
+    "product_id": "PRD-0251",
+    "sku": "NET-QUAL-10G",
+    "title": "FlukeBench 10GbE Copper & Fiber Network Cable Qualifier and PoE++ Load Tester",
+    "brand": "FlukeBench",
+    "category": "Test & Lab Instruments",
+    "description": "Handheld field tester verifying Cat6A 10Gbps link qualification, TDR cable fault distance, VLAN/LLDP switch port discovery, and 90W PoE++ under real load.",
+    "specs": {
+      "tests": "10G Cat6A / TDR / 90W PoE++ / LLDP"
+    },
+    "price_usd": 1490.0
+  },
+  {
+    "product_id": "PRD-0252",
+    "sku": "LOGIC-16CH-500M",
+    "title": "RigolWave 16-Channel 500MS/s USB-C Logic Analyzer & Protocol Decoder",
+    "brand": "RigolWave",
+    "category": "Test & Lab Instruments",
+    "description": "Pocket aluminum logic analyzer capturing deep multi-second SPI, I2C, CAN-FD, and I2S digital streams directly into cross-platform desktop software.",
+    "specs": {
+      "channels": "16 digital + analog",
+      "sample_rate": "500 MS/s"
+    },
+    "price_usd": 385.0
+  },
+  {
+    "product_id": "PRD-0253",
+    "sku": "ELOA-DC-300W",
+    "title": "FlukeBench 300W Programmable DC Electronic Load (150V/30A, Battery & PSU Testing)",
+    "brand": "FlukeBench",
+    "category": "Test & Lab Instruments",
+    "description": "Tests switching power supplies, solar regulators, and battery packs under CC/CV/CR/CP dynamic profiles.",
+    "specs": {
+      "power": "300W",
+      "rating": "150V 30A"
+    },
+    "price_usd": 365.0
+  },
+  {
+    "product_id": "PRD-0254",
+    "sku": "LCR-HAND-100KHZ",
+    "title": "RigolWave 100kHz Precision Handheld LCR Meter (ESR, Capacitance, Inductance)",
+    "brand": "RigolWave",
+    "category": "Test & Lab Instruments",
+    "description": "Diagnoses dried-out switching PSU electrolytic capacitors and matches SMD inductors with Kelvin clips.",
+    "specs": {
+      "frequency": "100Hz-100kHz",
+      "accuracy": "0.2%"
+    },
+    "price_usd": 215.0
+  },
+  {
+    "product_id": "PRD-0255",
+    "sku": "AWG-2CH-60MHZ",
+    "title": "SeekTherm Dual-Channel 60MHz Arbitrary Waveform & Function Generator",
+    "brand": "SeekTherm",
+    "category": "Test & Lab Instruments",
+    "description": "Generates precision sine, pulse, sweep, and custom sensor-emulation waveforms for bench testing.",
+    "specs": {
+      "channels": "2",
+      "bandwidth": "60 MHz"
+    },
+    "price_usd": 375.0
+  },
+  {
+    "product_id": "PRD-0256",
+    "sku": "SPEC-VNA-6GHZ",
+    "title": "HakkoLab 50kHz-6GHz Portable Vector Network Analyzer (NanoVNA Pro Class)",
+    "brand": "HakkoLab",
+    "category": "Test & Lab Instruments",
+    "description": "Measures antenna SWR, coaxial cable loss, and RF filter S-parameters for Wi-Fi, 5G, and LoRa tuning.",
+    "specs": {
+      "frequency": "50kHz-6GHz",
+      "type": "VNA"
+    },
+    "price_usd": 249.0
+  },
+  {
+    "product_id": "PRD-0257",
+    "sku": "INSUL-MEGG-1KV",
+    "title": "FlukeBench 1000V Digital Insulation Resistance Tester (Megohmmeter, CAT IV)",
+    "brand": "FlukeBench",
+    "category": "Test & Lab Instruments",
+    "description": "Verifies motor windings, feeder cables, and transformer dielectric insulation safely.",
+    "specs": {
+      "voltage": "50V-1000V DC",
+      "safety": "CAT IV 600V"
+    },
+    "price_usd": 380.0
+  },
+  {
+    "product_id": "PRD-0258",
+    "sku": "LOOP-CAL-420MA",
+    "title": "RigolWave Precision 4-20mA Process Loop Calibrator & Source Meter",
+    "brand": "RigolWave",
+    "category": "Test & Lab Instruments",
+    "description": "Sources, simulates, and measures 4-20mA PLC instrumentation loops with 24V loop power built in.",
+    "specs": {
+      "range": "0-24mA",
+      "accuracy": "0.02%"
+    },
+    "price_usd": 325.0
+  },
+  {
+    "product_id": "PRD-0259",
+    "sku": "PROBE-DIFF-100M",
+    "title": "SeekTherm 100MHz 1500V High-Voltage Differential Oscilloscope Probe",
+    "brand": "SeekTherm",
+    "category": "Test & Lab Instruments",
+    "description": "Allows safe non-grounded oscilloscope measurements across mains inverters and 3-phase motor drives.",
+    "specs": {
+      "bandwidth": "100 MHz",
+      "voltage": "1500V"
+    },
+    "price_usd": 295.0
+  },
+  {
+    "product_id": "PRD-0260",
+    "sku": "PROBE-CURR-100A",
+    "title": "HakkoLab 100A DC/AC Hall-Effect Clamp Oscilloscope Current Probe (100kHz)",
+    "brand": "HakkoLab",
+    "category": "Test & Lab Instruments",
+    "description": "Visualizes switching regulator and motor phase current waveforms directly on bench scopes.",
+    "specs": {
+      "current": "100A AC/DC",
+      "bandwidth": "100 kHz"
+    },
+    "price_usd": 310.0
+  },
+  {
+    "product_id": "PRD-0261",
+    "sku": "HOTAIR-REWORK-1KW",
+    "title": "FlukeBench 1000W Digital Hot-Air SMD Rework Station with Brushless Vortex Fan",
+    "brand": "FlukeBench",
+    "category": "Test & Lab Instruments",
+    "description": "Precision temperature-controlled air gun for QFN, BGA, and USB-C connector desoldering.",
+    "specs": {
+      "power": "1000W",
+      "airflow": "120 L/min"
+    },
+    "price_usd": 195.0
+  },
+  {
+    "product_id": "PRD-0262",
+    "sku": "MICRO-TRINO-45X",
+    "title": "RigolWave 7x-45x Trinocular Stereo Inspection Microscope with 4K HDMI Camera & Ring Light",
+    "brand": "RigolWave",
+    "category": "Test & Lab Instruments",
+    "description": "Long-working-distance PCB soldering microscope for fine-pitch IC rework and failure forensics.",
+    "specs": {
+      "zoom": "7x-45x",
+      "camera": "4K HDMI/USB"
+    },
+    "price_usd": 465.0
+  },
+  {
+    "product_id": "PRD-0263",
+    "sku": "FUME-EXT-HEPA",
+    "title": "SeekTherm Benchtop HEPA + Activated Carbon Soldering Fume Extractor (240 m3/h)",
+    "brand": "SeekTherm",
+    "category": "Test & Lab Instruments",
+    "description": "Whisper-quiet 3-stage filtration removing rosin flux smoke and VOCs from lab workbenches.",
+    "specs": {
+      "filters": "Pre + HEPA13 + Carbon"
+    },
+    "price_usd": 179.0
+  },
+  {
+    "product_id": "PRD-0264",
+    "sku": "ESD-MAT-12060",
+    "title": "HakkoLab 1200x600mm Dual-Layer Dissipative Rubber ESD Bench Mat with Ground Cord",
+    "brand": "HakkoLab",
+    "category": "Test & Lab Instruments",
+    "description": "Heat-resistant anti-static work surface protecting sensitive CMOS and FPGA boards from static discharge.",
+    "specs": {
+      "size": "1200x600mm",
+      "resistance": "10^6-10^9 Ohm"
+    },
+    "price_usd": 54.0
+  },
+  {
+    "product_id": "PRD-0265",
+    "sku": "USBC-PD-ANALYZ",
+    "title": "FlukeBench USB-C PD 3.1 / PPS Inline Protocol & Voltage/Current Power Meter",
+    "brand": "FlukeBench",
+    "category": "Test & Lab Instruments",
+    "description": "Captures USB-C power-delivery negotiation packets, ripple, and real-time wattage up to 240W.",
+    "specs": {
+      "rating": "48V 5A 240W",
+      "protocol": "PD 3.1 + PPS"
+    },
+    "price_usd": 68.0
+  },
+  {
+    "product_id": "PRD-0266",
+    "sku": "OPT-PWR-MTR-VFL",
+    "title": "RigolWave Fiber Optic Optical Power Meter + 10mW Visual Fault Locator Kit",
+    "brand": "RigolWave",
+    "category": "Test & Lab Instruments",
+    "description": "Measures dBm attenuation on single-mode and multi-mode SFP links and traces broken fiber bends.",
+    "specs": {
+      "wavelengths": "850-1625nm",
+      "vfl": "10mW red laser"
+    },
+    "price_usd": 84.0
+  },
+  {
+    "product_id": "PRD-0267",
+    "sku": "TONE-PROBE-ETH",
+    "title": "SeekTherm Digital Anti-Interference Network Cable Toner & Live PoE Wiremapper",
+    "brand": "SeekTherm",
+    "category": "Test & Lab Instruments",
+    "description": "Traces unlabeled Cat6/Cat6A runs inside dense patch panels without tripping live switch ports.",
+    "specs": {
+      "type": "digital toner + wiremap"
+    },
+    "price_usd": 124.0
+  },
+  {
+    "product_id": "PRD-0268",
+    "sku": "TACH-LASER-RPM",
+    "title": "HakkoLab Non-Contact Optical Laser Tachometer (2.5-99,999 RPM)",
+    "brand": "HakkoLab",
+    "category": "Test & Lab Instruments",
+    "description": "Measures motor shaft, fan, and spindle rotational speed safely from up to 50cm away.",
+    "specs": {
+      "range": "2.5-99999 RPM",
+      "type": "laser optical"
+    },
+    "price_usd": 48.0
+  },
+  {
+    "product_id": "PRD-0269",
+    "sku": "SPL-MTR-CLASS2",
+    "title": "FlukeBench Class-2 Digital Sound Level Decibel Meter (30-130 dBA, Data Logger)",
+    "brand": "FlukeBench",
+    "category": "Test & Lab Instruments",
+    "description": "Verifies datacenter rack acoustics, machinery noise compliance, and fan dBA ratings.",
+    "specs": {
+      "accuracy": "Class 2",
+      "range": "30-130 dBA"
+    },
+    "price_usd": 92.0
+  },
+  {
+    "product_id": "PRD-0270",
+    "sku": "BORESC-DUAL-5M",
+    "title": "RigolWave 5m Articulating Dual-Lens IP67 Industrial Inspection Endoscope Camera",
+    "brand": "RigolWave",
+    "category": "Test & Lab Instruments",
+    "description": "Inspects conduit blockages, HVAC ducts, and inside machinery housings on a 5-inch IPS screen.",
+    "specs": {
+      "length": "5m",
+      "probe": "IP67 dual lens"
+    },
+    "price_usd": 149.0
+  },
+  {
+    "product_id": "PRD-0271",
+    "sku": "TORQ-ELEC-30NM",
+    "title": "SeekTherm 1.5-30 Nm Precision Digital Torque Screwdriver & Ratchet Set",
+    "brand": "SeekTherm",
+    "category": "Test & Lab Instruments",
+    "description": "Ensures repeatable busbar, breaker lug, and heatsink clamping force with audible/LED alerts.",
+    "specs": {
+      "range": "1.5-30 Nm",
+      "accuracy": "+/-2%"
+    },
+    "price_usd": 165.0
+  },
+  {
+    "product_id": "PRD-0272",
+    "sku": "CRIMP-FERRULE-KIT",
+    "title": "HakkoLab Self-Adjusting Hex Bootlace Ferrule Crimper with 1200 Wire Ferrules",
+    "brand": "HakkoLab",
+    "category": "Test & Lab Instruments",
+    "description": "Produces gas-tight DIN-rail terminal terminations from 24 AWG to 7 AWG.",
+    "specs": {
+      "range": "0.25-10 mm2",
+      "type": "hex ratchet"
+    },
+    "price_usd": 44.0
+  },
+  {
+    "product_id": "PRD-0273",
+    "sku": "CRIMP-RJ45-PASS",
+    "title": "FlukeBench Pass-Through Cat6A Shielded RJ45 Modular Crimp Tool & Stripper",
+    "brand": "FlukeBench",
+    "category": "Test & Lab Instruments",
+    "description": "Cleanly terminates shielded industrial Ethernet plugs with flush wire trim.",
+    "specs": {
+      "fit": "Cat5e/Cat6/Cat6A"
+    },
+    "price_usd": 52.0
+  },
+  {
+    "product_id": "PRD-0274",
+    "sku": "SOLDER-PASTE-DISP",
+    "title": "RigolWave Precision ESD Ultrasonic PCB Flux Cleaner & 63/37 Solder Wire Lab Kit",
+    "brand": "RigolWave",
+    "category": "Test & Lab Instruments",
+    "description": "Essential bench consumables for clean prototype hand-assembly and rework.",
+    "specs": {
+      "type": "rework consumables"
+    },
+    "price_usd": 39.0
+  },
+  {
+    "product_id": "PRD-0275",
+    "sku": "ULTRAS-CLN-3L",
+    "title": "SeekTherm 3-Liter Digital Heated Ultrasonic PCB & Parts Cleaner (40kHz)",
+    "brand": "SeekTherm",
+    "category": "Test & Lab Instruments",
+    "description": "Removes ionic flux residue and grime from circuit boards and mechanical valves.",
+    "specs": {
+      "capacity": "3L",
+      "frequency": "40 kHz"
+    },
+    "price_usd": 118.0
+  },
+  {
+    "product_id": "PRD-0276",
+    "sku": "CALIPER-DIG-150",
+    "title": "HakkoLab 150mm IP67 Coolant-Proof Stainless Digital Vernier Caliper (0.01mm)",
+    "brand": "HakkoLab",
+    "category": "Test & Lab Instruments",
+    "description": "Precision mechanical measurement tool for enclosure cutouts, PCB standoffs, and shafts.",
+    "specs": {
+      "range": "0-150mm",
+      "resolution": "0.01mm"
+    },
+    "price_usd": 89.0
+  },
+  {
+    "product_id": "PRD-0277",
+    "sku": "IR-THERM-LASER",
+    "title": "FlukeBench Dual-Laser 12:1 Non-Contact Infrared Spot Thermometer (-50..800C)",
+    "brand": "FlukeBench",
+    "category": "Test & Lab Instruments",
+    "description": "Quick handheld surface temperature check for bearings, radiators, and exhaust manifolds.",
+    "specs": {
+      "range": "-50C to 800C",
+      "ratio": "12:1"
+    },
+    "price_usd": 56.0
+  },
+  {
+    "product_id": "PRD-0278",
+    "sku": "PWR-QUAL-3PH",
+    "title": "RigolWave 3-Phase Handheld Power Quality & Harmonics Analyzer with Rogowski Coils",
+    "brand": "RigolWave",
+    "category": "Test & Lab Instruments",
+    "description": "Diagnoses voltage sags, THD harmonics, and neutral overloads across industrial panels.",
+    "specs": {
+      "phases": "3-phase + N",
+      "sensors": "4x 3000A Rogowski"
+    },
+    "price_usd": 1850.0
+  },
+  {
+    "product_id": "PRD-0279",
+    "sku": "PREHEAT-PCB-100",
+    "title": "SeekTherm 100x100mm USB-C/AC Mini Ceramic SMD PCB Hot-Plate Preheater",
+    "brand": "SeekTherm",
+    "category": "Test & Lab Instruments",
+    "description": "Preheats aluminum LED boards and dense ground planes for effortless component reflow.",
+    "specs": {
+      "plate": "100x100mm",
+      "max_temp": "350C"
+    },
+    "price_usd": 94.0
+  },
+  {
+    "product_id": "PRD-0280",
+    "sku": "LABEL-IND-THERM",
+    "title": "HakkoLab Industrial Thermal-Transfer Wire Wrap & Heat-Shrink Cable Label Printer",
+    "brand": "HakkoLab",
+    "category": "Test & Lab Instruments",
+    "description": "Prints durable oil- and UV-resistant panel tags, breaker schedules, and patch-cord wraps.",
+    "specs": {
+      "media": "heat-shrink + vinyl wrap"
+    },
+    "price_usd": 169.0
+  },
+  {
+    "product_id": "PRD-0281",
+    "sku": "CAM-4K-TUR-IR30",
+    "title": "AxisGuard 4K 8MP Outdoor PoE IP Turret Camera with 30m IR Night Vision (IP67/IK10)",
+    "brand": "AxisGuard",
+    "category": "Smart Building & Security",
+    "description": "Vandal-resistant 4K PoE turret security camera featuring 120dB WDR, 30-meter infrared night vision, on-edge person/vehicle AI detection, and ONVIF Profile S/T.",
+    "specs": {
+      "resolution": "4K 8MP",
+      "night_vision": "30m IR",
+      "power": "PoE 802.3af",
+      "rating": "IP67 / IK10"
+    },
+    "price_usd": 219.0
+  },
+  {
+    "product_id": "PRD-0282",
+    "sku": "CAM-4K-BUL-IR50",
+    "title": "AxisGuard 4K 8MP Motorized Varifocal Outdoor PoE Bullet Camera (50m IR, IP67)",
+    "brand": "AxisGuard",
+    "category": "Smart Building & Security",
+    "description": "Long-range motorized zoom bullet camera capturing license plates and perimeter driveways at up to 50m in complete darkness.",
+    "specs": {
+      "resolution": "4K 8MP",
+      "night_vision": "50m IR",
+      "lens": "2.8-12mm motorized",
+      "rating": "IP67"
+    },
+    "price_usd": 295.0
+  },
+  {
+    "product_id": "PRD-0283",
+    "sku": "CAM-5MP-FISH-360",
+    "title": "AxisGuard 5MP 360-Degree Indoor Ceiling Fisheye PoE Camera (ONVIF)",
+    "brand": "AxisGuard",
+    "category": "Smart Building & Security",
+    "description": "Single-lens panoramic warehouse and lobby security camera providing dewarped quad-view coverage with zero blind spots.",
+    "specs": {
+      "resolution": "5MP 360-deg",
+      "power": "PoE",
+      "mount": "ceiling"
+    },
+    "price_usd": 265.0
+  },
+  {
+    "product_id": "PRD-0284",
+    "sku": "RFID-WIEG-NFC-IP65",
+    "title": "HidVault Mullion RFID 13.56MHz DESFire & NFC Office Door Access Badge Reader (Wiegand/OSDP)",
+    "brand": "HidVault",
+    "category": "Smart Building & Security",
+    "description": "Encrypted smart-card and mobile NFC employee badge reader supporting Wiegand 26/34-bit and RS-485 OSDP v2 secure channels for office door entry control.",
+    "specs": {
+      "freq": "13.56MHz MIFARE DESFire + NFC",
+      "interface": "OSDP / Wiegand",
+      "rating": "IP65"
+    },
+    "price_usd": 174.0
+  },
+  {
+    "product_id": "PRD-0285",
+    "sku": "RFID-KPAD-PIN-IP66",
+    "title": "HidVault Outdoor Backlit PIN Keypad + RFID Smart Card Door Access Reader",
+    "brand": "HidVault",
+    "category": "Smart Building & Security",
+    "description": "Dual-factor badge plus PIN entry terminal for server rooms and exterior warehouse doors.",
+    "specs": {
+      "auth": "RFID + PIN",
+      "interface": "OSDP / Wiegand",
+      "rating": "IP66"
+    },
+    "price_usd": 215.0
+  },
+  {
+    "product_id": "PRD-0286",
+    "sku": "MAG-LOCK-1200LB",
+    "title": "HidVault 1200 lb Holding Force Fail-Safe Electromagnetic Door Lock (12/24V DC)",
+    "brand": "HidVault",
+    "category": "Smart Building & Security",
+    "description": "Heavy-duty 1200 lb (540 kg) fail-safe maglock with built-in Hall-effect lock status sensor and instant fire-alarm power-cut release for perimeter commercial doors.",
+    "specs": {
+      "holding_force": "1200 lb (540 kg)",
+      "mode": "fail-safe",
+      "voltage": "12/24V DC"
+    },
+    "price_usd": 139.0
+  },
+  {
+    "product_id": "PRD-0287",
+    "sku": "MAG-LOCK-600LB",
+    "title": "HidVault 600 lb Holding Force Fail-Safe Electromagnetic Door Lock (12/24V DC)",
+    "brand": "HidVault",
+    "category": "Smart Building & Security",
+    "description": "Standard 600 lb fail-safe magnetic lock for interior office doors, glass frames, and server closets.",
+    "specs": {
+      "holding_force": "600 lb (270 kg)",
+      "mode": "fail-safe",
+      "voltage": "12/24V DC"
+    },
+    "price_usd": 84.0
+  },
+  {
+    "product_id": "PRD-0288",
+    "sku": "STRIKE-FS-24V",
+    "title": "HidVault Heavy-Duty Fail-Secure Electric Door Strike (Stainless, 12/24V)",
+    "brand": "HidVault",
+    "category": "Smart Building & Security",
+    "description": "Mortise electric latch strike remaining locked during power outages while allowing mechanical free egress from inside.",
+    "specs": {
+      "mode": "fail-secure",
+      "voltage": "12/24V DC",
+      "material": "stainless steel"
+    },
+    "price_usd": 112.0
+  },
+  {
+    "product_id": "PRD-0289",
+    "sku": "CO2-NDIR-ZIG-MAT",
+    "title": "AqaraSense NDIR CO2, Temperature & Humidity Air Quality Monitor (Matter / Zigbee)",
+    "brand": "AqaraSense",
+    "category": "Smart Building & Security",
+    "description": "True dual-beam NDIR carbon dioxide indoor air monitor alerting conference rooms and classrooms when CO2 rises above 1000 ppm to automate fresh-air ventilation.",
+    "specs": {
+      "sensor": "NDIR CO2 + Temp + RH",
+      "protocol": "Matter / Zigbee / Thread"
+    },
+    "price_usd": 98.0
+  },
+  {
+    "product_id": "PRD-0290",
+    "sku": "CO2-LORA-EINK",
+    "title": "MilesightIoT LoRaWAN E-Ink Smart Office CO2, TVOC & Barometric Monitor (3-Year Battery)",
+    "brand": "MilesightIoT",
+    "category": "Smart Building & Security",
+    "description": "Wire-free long-range LoRaWAN environmental quality node with ultra-low-power e-paper display for multi-floor commercial buildings.",
+    "specs": {
+      "sensor": "NDIR CO2 + TVOC + Temp + RH",
+      "protocol": "LoRaWAN",
+      "battery": "3 years"
+    },
+    "price_usd": 165.0
+  },
+  {
+    "product_id": "PRD-0291",
+    "sku": "LEAK-LORA-SPOT",
+    "title": "MilesightIoT LoRaWAN IP67 Water Leak & Flood Rope Sensor (5-Year Battery)",
+    "brand": "MilesightIoT",
+    "category": "Smart Building & Security",
+    "description": "Battery-powered wireless water-intrusion detector placed under raised datacenter floors, HVAC drip pans, and mechanical rooms to trigger instant leak alerts.",
+    "specs": {
+      "detection": "water leak rope 3m",
+      "protocol": "LoRaWAN",
+      "rating": "IP67"
+    },
+    "price_usd": 89.0
+  },
+  {
+    "product_id": "PRD-0292",
+    "sku": "CTRL-DOOR-4P-POE",
+    "title": "HidVault 4-Door PoE+ Network Access Control Panel (OSDP / Wiegand, REST API)",
+    "brand": "HidVault",
+    "category": "Smart Building & Security",
+    "description": "DIN-rail / wall-cabinet IP door controller managing 4 badge readers, 4 locks, REX buttons, and fire-alarm relays with offline local credential caching.",
+    "specs": {
+      "doors": "4 doors",
+      "power": "PoE++ or 12/24V",
+      "api": "REST / OSDP"
+    },
+    "price_usd": 485.0
+  },
+  {
+    "product_id": "PRD-0293",
+    "sku": "NVR-16CH-POE-4K",
+    "title": "AxisGuard 16-Channel 4K ONVIF Network Video Recorder (2x SATA, 16x PoE+)",
+    "brand": "AxisGuard",
+    "category": "Smart Building & Security",
+    "description": "Dedicated Linux NVR appliance recording up to sixteen 4K IP security cameras with smart timeline search.",
+    "specs": {
+      "channels": "16x PoE+",
+      "bays": "2x 3.5-inch SATA"
+    },
+    "price_usd": 440.0
+  },
+  {
+    "product_id": "PRD-0294",
+    "sku": "INTERCOM-SIP-POE",
+    "title": "HidVault IP65 Stainless PoE Video Door Intercom with SIP VoIP & RFID Reader",
+    "brand": "HidVault",
+    "category": "Smart Building & Security",
+    "description": "Weatherproof entry station calling office IP phones or mobile apps with one-tap gate unlock.",
+    "specs": {
+      "protocol": "SIP / ONVIF / RFID",
+      "rating": "IP65"
+    },
+    "price_usd": 365.0
+  },
+  {
+    "product_id": "PRD-0295",
+    "sku": "REX-TOUCH-IR",
+    "title": "AqaraSense No-Touch Infrared Request-to-Exit (REX) Door Release Button (Stainless)",
+    "brand": "AqaraSense",
+    "category": "Smart Building & Security",
+    "description": "Hygienic contactless wave-to-exit sensor releasing magnetic locks cleanly from inside secure rooms.",
+    "specs": {
+      "type": "IR contactless REX",
+      "voltage": "12/24V DC"
+    },
+    "price_usd": 38.0
+  },
+  {
+    "product_id": "PRD-0296",
+    "sku": "BG-EMERG-GRN",
+    "title": "MilesightIoT Resettable Green Emergency Door Release Break-Glass Call Point (DPDT)",
+    "brand": "MilesightIoT",
+    "category": "Smart Building & Security",
+    "description": "Mandatory code-compliant manual fail-safe override cutting power directly to magnetic door locks.",
+    "specs": {
+      "contacts": "DPDT",
+      "reset": "key resettable"
+    },
+    "price_usd": 26.0
+  },
+  {
+    "product_id": "PRD-0297",
+    "sku": "BRKT-ZL-1200",
+    "title": "AxisGuard Anodized Aluminum Z & L Mounting Bracket Kit for 1200 lb Maglock",
+    "brand": "AxisGuard",
+    "category": "Smart Building & Security",
+    "description": "Inswinging door bracket assembly cleanly aligning 1200 lb electromagnetic locks on hollow-metal frames.",
+    "specs": {
+      "fit": "1200 lb maglock",
+      "material": "aluminum"
+    },
+    "price_usd": 42.0
+  },
+  {
+    "product_id": "PRD-0298",
+    "sku": "BRKT-ZL-600",
+    "title": "HidVault Anodized Aluminum Z & L Mounting Bracket Kit for 600 lb Maglock",
+    "brand": "HidVault",
+    "category": "Smart Building & Security",
+    "description": "Mounting bracket set for interior inward-opening office doors using 600 lb maglocks.",
+    "specs": {
+      "fit": "600 lb maglock",
+      "material": "aluminum"
+    },
+    "price_usd": 32.0
+  },
+  {
+    "product_id": "PRD-0299",
+    "sku": "CARD-DESF-100",
+    "title": "AqaraSense MIFARE DESFire EV3 4K Blank Printable PVC Access Badges (Pack of 100)",
+    "brand": "AqaraSense",
+    "category": "Smart Building & Security",
+    "description": "AES-128 encrypted contactless employee ID cards preventing badge cloning.",
+    "specs": {
+      "chip": "DESFire EV3 4K",
+      "qty": "100"
+    },
+    "price_usd": 145.0
+  },
+  {
+    "product_id": "PRD-0300",
+    "sku": "DOOR-CONT-REC",
+    "title": "MilesightIoT Recessed Steel-Door Magnetic Contact Reed Switch (NC, 10-Pack)",
+    "brand": "MilesightIoT",
+    "category": "Smart Building & Security",
+    "description": "Concealed frame sensor verifying whether server room and perimeter doors are fully closed.",
+    "specs": {
+      "type": "recessed reed NC",
+      "qty": "10"
+    },
+    "price_usd": 34.0
+  },
+  {
+    "product_id": "PRD-0301",
+    "sku": "PRES-MMW-ZIG",
+    "title": "AxisGuard 24GHz mmWave Human Presence & Micro-Motion Ceiling Sensor (Zigbee / PoE)",
+    "brand": "AxisGuard",
+    "category": "Smart Building & Security",
+    "description": "Detects stationary seated occupants in meeting rooms so lights and HVAC never turn off mid-meeting.",
+    "specs": {
+      "radar": "24GHz mmWave",
+      "protocol": "Zigbee"
+    },
+    "price_usd": 64.0
+  },
+  {
+    "product_id": "PRD-0302",
+    "sku": "PIR-PET-DUAL",
+    "title": "HidVault Dual-Tech PIR + Microwave Intrusion Motion Detector (Anti-Masking)",
+    "brand": "HidVault",
+    "category": "Smart Building & Security",
+    "description": "Eliminates false alarms from drafts and heaters in warehouse corridors.",
+    "specs": {
+      "tech": "PIR + microwave",
+      "grade": "EN50131 Grade 3"
+    },
+    "price_usd": 72.0
+  },
+  {
+    "product_id": "PRD-0303",
+    "sku": "OCC-COUNT-3D",
+    "title": "AqaraSense Overhead 3D Time-of-Flight Privacy-Safe People Counter (PoE / MQTT)",
+    "brand": "AqaraSense",
+    "category": "Smart Building & Security",
+    "description": "Counts anonymous lobby and retail footfall at 99% accuracy without capturing identifiable video.",
+    "specs": {
+      "sensor": "3D ToF anonymous",
+      "comms": "PoE + MQTT"
+    },
+    "price_usd": 490.0
+  },
+  {
+    "product_id": "PRD-0304",
+    "sku": "LEAK-ZIG-PUCK",
+    "title": "MilesightIoT Compact Wireless Water Leak & Drip Detector Puck (Zigbee / Matter)",
+    "brand": "MilesightIoT",
+    "category": "Smart Building & Security",
+    "description": "Slides beneath sinks, water heaters, and coffee machines with 2-year coin-cell battery.",
+    "specs": {
+      "protocol": "Zigbee / Matter",
+      "rating": "IP67"
+    },
+    "price_usd": 28.0
+  },
+  {
+    "product_id": "PRD-0305",
+    "sku": "VALVE-SHUT-ZIG",
+    "title": "AxisGuard Motorized Smart Water Main Shutoff Valve Actuator (DN20/DN25, Zigbee)",
+    "brand": "AxisGuard",
+    "category": "Smart Building & Security",
+    "description": "Clamps onto existing ball valves to automatically shut off water supply when a leak sensor triggers.",
+    "specs": {
+      "fit": "DN20/DN25 ball valve",
+      "protocol": "Zigbee"
+    },
+    "price_usd": 96.0
+  },
+  {
+    "product_id": "PRD-0306",
+    "sku": "TEMP-LORA-COLD",
+    "title": "HidVault LoRaWAN Cold-Chain Freezer Temperature Probe (-40C to +85C, External PT100)",
+    "brand": "HidVault",
+    "category": "Smart Building & Security",
+    "description": "Wireless pharmacy and food cold-storage logger transmitting automated HACCP compliance records.",
+    "specs": {
+      "range": "-40C to +85C",
+      "protocol": "LoRaWAN"
+    },
+    "price_usd": 129.0
+  },
+  {
+    "product_id": "PRD-0307",
+    "sku": "PLUG-MT-ZIG-16A",
+    "title": "AqaraSense 16A Smart Energy-Monitoring Zigbee Power Plug (Repeater + kWh)",
+    "brand": "AqaraSense",
+    "category": "Smart Building & Security",
+    "description": "Measures real-time appliance power draw and extends Zigbee mesh coverage across offices.",
+    "specs": {
+      "rating": "16A",
+      "protocol": "Zigbee 3.0"
+    },
+    "price_usd": 29.0
+  },
+  {
+    "product_id": "PRD-0308",
+    "sku": "RELAY-DIN-ZIG-2C",
+    "title": "MilesightIoT Dual-Channel 16A DIN Rail Smart Lighting & HVAC Relay (Zigbee / Matter)",
+    "brand": "MilesightIoT",
+    "category": "Smart Building & Security",
+    "description": "Retrofits electrical distribution boards with automated schedule and occupancy lighting control.",
+    "specs": {
+      "channels": "2x 16A",
+      "mount": "DIN rail"
+    },
+    "price_usd": 54.0
+  },
+  {
+    "product_id": "PRD-0309",
+    "sku": "HUB-ZIG-POE",
+    "title": "AxisGuard Ethernet PoE Zigbee 3.0 & Thread Border Router Coordinator (CC2652P)",
+    "brand": "AxisGuard",
+    "category": "Smart Building & Security",
+    "description": "Dedicated network-attached coordinator positioning smart-building radio coverage centrally via PoE.",
+    "specs": {
+      "radios": "Zigbee 3.0 + Thread",
+      "power": "PoE"
+    },
+    "price_usd": 68.0
+  },
+  {
+    "product_id": "PRD-0310",
+    "sku": "SMOKE-PHOTO-ZIG",
+    "title": "HidVault EN14604 Photoelectric Smart Smoke & Heat Alarm (10-Year Battery, Zigbee)",
+    "brand": "HidVault",
+    "category": "Smart Building & Security",
+    "description": "Interlinked optical fire detector pushing instant mobile and BMS alerts.",
+    "specs": {
+      "battery": "10-year sealed",
+      "protocol": "Zigbee"
+    },
+    "price_usd": 49.0
+  },
+  {
+    "product_id": "PRD-0311",
+    "sku": "SIREN-STRB-OUT",
+    "title": "AqaraSense Outdoor IP65 115dB Piezo Alarm Siren & Red Strobe Beacon (12/24V)",
+    "brand": "AqaraSense",
+    "category": "Smart Building & Security",
+    "description": "Tamper-protected weatherproof audible/visual deterrent for commercial perimeters.",
+    "specs": {
+      "volume": "115 dB",
+      "rating": "IP65"
+    },
+    "price_usd": 58.0
+  },
+  {
+    "product_id": "PRD-0312",
+    "sku": "PM25-MODB-WALL",
+    "title": "MilesightIoT Wall-Mount PM2.5 / PM10 Particulate & VOC Air Quality Transmitter (RS-485/BACnet)",
+    "brand": "MilesightIoT",
+    "category": "Smart Building & Security",
+    "description": "Laser-scattering dust and air-quality sensor tying directly into commercial BACnet HVAC controllers.",
+    "specs": {
+      "sensors": "PM2.5/PM10/VOC",
+      "comms": "Modbus / BACnet"
+    },
+    "price_usd": 185.0
+  },
+  {
+    "product_id": "PRD-0313",
+    "sku": "THERM-BAC-HVAC",
+    "title": "AxisGuard Smart Commercial Fan-Coil HVAC Thermostat (BACnet MS/TP & Modbus)",
+    "brand": "AxisGuard",
+    "category": "Smart Building & Security",
+    "description": "Glass touchscreen room controller managing 2-pipe/4-pipe valves and EC fan speeds.",
+    "specs": {
+      "comms": "BACnet / Modbus",
+      "voltage": "24V AC"
+    },
+    "price_usd": 164.0
+  },
+  {
+    "product_id": "PRD-0314",
+    "sku": "CAM-ANPR-LPR",
+    "title": "HidVault Dedicated 4MP License Plate Recognition (ANPR/LPR) Gate Camera (PoE, Relay Out)",
+    "brand": "HidVault",
+    "category": "Smart Building & Security",
+    "description": "High-shutter IR camera reading vehicle plates at up to 70 km/h and opening parking barriers automatically.",
+    "specs": {
+      "feature": "on-edge ANPR/LPR",
+      "relay": "barrier trigger"
+    },
+    "price_usd": 520.0
+  },
+  {
+    "product_id": "PRD-0315",
+    "sku": "CAM-THERM-PERIM",
+    "title": "AqaraSense Dual-Spectrum Thermal + Optical Perimeter Intrusion Camera (PoE, IP67)",
+    "brand": "AqaraSense",
+    "category": "Smart Building & Security",
+    "description": "Detects human trespassers across 150m fence lines through fog, foliage, and pitch darkness.",
+    "specs": {
+      "spectrum": "thermal + 4MP optical",
+      "rating": "IP67"
+    },
+    "price_usd": 1190.0
+  },
+  {
+    "product_id": "PRD-0316",
+    "sku": "JBOX-CAM-ALU",
+    "title": "MilesightIoT IP66 Die-Cast Aluminum Waterproof Conduit Junction Box for Turret Cameras",
+    "brand": "MilesightIoT",
+    "category": "Smart Building & Security",
+    "description": "Conceals RJ45 PoE pigtails cleanly behind wall- and soffit-mounted security cameras.",
+    "specs": {
+      "material": "aluminum",
+      "rating": "IP66"
+    },
+    "price_usd": 24.0
+  },
+  {
+    "product_id": "PRD-0317",
+    "sku": "PSU-ACC-12V5A-BB",
+    "title": "AxisGuard 12V 5A Access Control Power Supply Box with 7Ah Battery Charger & Fire Relay",
+    "brand": "AxisGuard",
+    "category": "Smart Building & Security",
+    "description": "Metal lockable access-control charger cabinet sustaining door controllers and maglocks during power loss.",
+    "specs": {
+      "output": "12V 5A",
+      "feature": "battery backup + fire relay"
+    },
+    "price_usd": 118.0
+  },
+  {
+    "product_id": "PRD-0318",
+    "sku": "KEYBOX-SMART-PIN",
+    "title": "HidVault Wall-Mount Steel Audit-Trail Smart Key Safe (BLE + Time-Limited PIN)",
+    "brand": "HidVault",
+    "category": "Smart Building & Security",
+    "description": "Issues expiring contractor access codes and logs every physical key retrieval.",
+    "specs": {
+      "material": "hardened steel",
+      "auth": "time-limited PIN / BLE"
+    },
+    "price_usd": 135.0
+  },
+  {
+    "product_id": "PRD-0319",
+    "sku": "SOLAR-CAM-KIT",
+    "title": "AqaraSense Off-Grid 40W Solar Panel & 20Ah LiFePO4 PoE Power Kit for Remote Cameras",
+    "brand": "AqaraSense",
+    "category": "Smart Building & Security",
+    "description": "Autonomous solar power pole box driving a 4G router and PoE security camera with 4-day cloudy autonomy.",
+    "specs": {
+      "panel": "40W",
+      "battery": "20Ah LiFePO4"
+    },
+    "price_usd": 345.0
+  },
+  {
+    "product_id": "PRD-0320",
+    "sku": "BATT-12V-9AH-AGM",
+    "title": "MilesightIoT 12V 9Ah Sealed Lead-Acid AGM Standby Battery for Alarm & Access Panels",
+    "brand": "MilesightIoT",
+    "category": "Smart Building & Security",
+    "description": "Maintenance-free VRLA replacement backup battery with F2 spade terminals.",
+    "specs": {
+      "voltage": "12V",
+      "capacity": "9Ah AGM"
+    },
+    "price_usd": 29.0
+  }
+]

@@ -1,0 +1,472 @@
+{
+  "timestamp_utc": "2026-12-17T17:36:11.954838+00:00",
+  "environment": {
+    "python": "3.13.7",
+    "platform": "Windows-11-10.0.26200-SP0",
+    "processor": "Intel64 Family 6 Model 170 Stepping 4, GenuineIntel",
+    "accelerator": "CPU (ONNX Runtime)"
+  },
+  "models": {
+    "embedding_model": "BAAI/bge-small-en-v1.5",
+    "embedding_dim": 384,
+    "reranker_model": "Xenova/ms-marco-MiniLM-L-6-v2",
+    "rrf_k": 60,
+    "rerank_candidates": 25,
+    "index_build_seconds": 17.24
+  },
+  "dataset": {
+    "catalog_products": 320,
+    "qrel_queries": 60,
+    "categories": [
+      "ambiguous_synonym",
+      "attribute_spec",
+      "exact_sku_code",
+      "semantic_intent"
+    ]
+  },
+  "modes": {
+    "bm25": {
+      "mode": "bm25",
+      "query_count": 60,
+      "ndcg_at_10": 0.9125,
+      "mrr_at_10": 0.9563,
+      "recall_at_10": 0.9133,
+      "precision_at_3": 0.5722,
+      "p50_latency_ms": 0.55,
+      "p95_latency_ms": 0.82,
+      "mean_latency_ms": 0.59,
+      "by_category": {
+        "ambiguous_synonym": {
+          "query_count": 15,
+          "ndcg_at_10": 0.9162,
+          "mrr_at_10": 0.9667,
+          "recall_at_10": 0.9,
+          "precision_at_3": 0.5333,
+          "p50_latency_ms": 0.55,
+          "p95_latency_ms": 0.75
+        },
+        "attribute_spec": {
+          "query_count": 15,
+          "ndcg_at_10": 0.9698,
+          "mrr_at_10": 1.0,
+          "recall_at_10": 1.0,
+          "precision_at_3": 0.6667,
+          "p50_latency_ms": 0.54,
+          "p95_latency_ms": 0.68
+        },
+        "exact_sku_code": {
+          "query_count": 15,
+          "ndcg_at_10": 0.9854,
+          "mrr_at_10": 1.0,
+          "recall_at_10": 1.0,
+          "precision_at_3": 0.5778,
+          "p50_latency_ms": 0.47,
+          "p95_latency_ms": 0.75
+        },
+        "semantic_intent": {
+          "query_count": 15,
+          "ndcg_at_10": 0.7783,
+          "mrr_at_10": 0.8583,
+          "recall_at_10": 0.7533,
+          "precision_at_3": 0.5111,
+          "p50_latency_ms": 0.72,
+          "p95_latency_ms": 0.93
+        }
+      }
+    },
+    "vector": {
+      "mode": "vector",
+      "query_count": 60,
+      "ndcg_at_10": 0.8676,
+      "mrr_at_10": 0.8936,
+      "recall_at_10": 0.9175,
+      "precision_at_3": 0.5611,
+      "p50_latency_ms": 9.23,
+      "p95_latency_ms": 48.31,
+      "mean_latency_ms": 15.78,
+      "by_category": {
+        "ambiguous_synonym": {
+          "query_count": 15,
+          "ndcg_at_10": 0.848,
+          "mrr_at_10": 0.8833,
+          "recall_at_10": 0.9,
+          "precision_at_3": 0.5111,
+          "p50_latency_ms": 8.61,
+          "p95_latency_ms": 10.38
+        },
+        "attribute_spec": {
+          "query_count": 15,
+          "ndcg_at_10": 0.9864,
+          "mrr_at_10": 1.0,
+          "recall_at_10": 1.0,
+          "precision_at_3": 0.6889,
+          "p50_latency_ms": 9.14,
+          "p95_latency_ms": 16.65
+        },
+        "exact_sku_code": {
+          "query_count": 15,
+          "ndcg_at_10": 0.8913,
+          "mrr_at_10": 0.9,
+          "recall_at_10": 0.9667,
+          "precision_at_3": 0.5556,
+          "p50_latency_ms": 22.51,
+          "p95_latency_ms": 72.16
+        },
+        "semantic_intent": {
+          "query_count": 15,
+          "ndcg_at_10": 0.7447,
+          "mrr_at_10": 0.7911,
+          "recall_at_10": 0.8033,
+          "precision_at_3": 0.4889,
+          "p50_latency_ms": 9.75,
+          "p95_latency_ms": 32.11
+        }
+      }
+    },
+    "hybrid": {
+      "mode": "hybrid",
+      "query_count": 60,
+      "ndcg_at_10": 0.9278,
+      "mrr_at_10": 0.9576,
+      "recall_at_10": 0.9278,
+      "precision_at_3": 0.5944,
+      "p50_latency_ms": 9.22,
+      "p95_latency_ms": 10.79,
+      "mean_latency_ms": 9.38,
+      "by_category": {
+        "ambiguous_synonym": {
+          "query_count": 15,
+          "ndcg_at_10": 0.9135,
+          "mrr_at_10": 0.9556,
+          "recall_at_10": 0.9,
+          "precision_at_3": 0.5556,
+          "p50_latency_ms": 10.27,
+          "p95_latency_ms": 11.1
+        },
+        "attribute_spec": {
+          "query_count": 15,
+          "ndcg_at_10": 0.9896,
+          "mrr_at_10": 1.0,
+          "recall_at_10": 1.0,
+          "precision_at_3": 0.6889,
+          "p50_latency_ms": 9.16,
+          "p95_latency_ms": 10.49
+        },
+        "exact_sku_code": {
+          "query_count": 15,
+          "ndcg_at_10": 0.9854,
+          "mrr_at_10": 1.0,
+          "recall_at_10": 1.0,
+          "precision_at_3": 0.5778,
+          "p50_latency_ms": 8.45,
+          "p95_latency_ms": 9.29
+        },
+        "semantic_intent": {
+          "query_count": 15,
+          "ndcg_at_10": 0.8226,
+          "mrr_at_10": 0.875,
+          "recall_at_10": 0.8111,
+          "precision_at_3": 0.5556,
+          "p50_latency_ms": 9.58,
+          "p95_latency_ms": 10.28
+        }
+      }
+    },
+    "hybrid_rerank": {
+      "mode": "hybrid_rerank",
+      "query_count": 60,
+      "ndcg_at_10": 0.9587,
+      "mrr_at_10": 1.0,
+      "recall_at_10": 0.9411,
+      "precision_at_3": 0.6056,
+      "p50_latency_ms": 1128.14,
+      "p95_latency_ms": 1305.97,
+      "mean_latency_ms": 1115.7,
+      "by_category": {
+        "ambiguous_synonym": {
+          "query_count": 15,
+          "ndcg_at_10": 0.9546,
+          "mrr_at_10": 1.0,
+          "recall_at_10": 0.9222,
+          "precision_at_3": 0.5778,
+          "p50_latency_ms": 1128.0,
+          "p95_latency_ms": 1208.0
+        },
+        "attribute_spec": {
+          "query_count": 15,
+          "ndcg_at_10": 0.9833,
+          "mrr_at_10": 1.0,
+          "recall_at_10": 1.0,
+          "precision_at_3": 0.6444,
+          "p50_latency_ms": 1138.78,
+          "p95_latency_ms": 1323.62
+        },
+        "exact_sku_code": {
+          "query_count": 15,
+          "ndcg_at_10": 0.9809,
+          "mrr_at_10": 1.0,
+          "recall_at_10": 1.0,
+          "precision_at_3": 0.5778,
+          "p50_latency_ms": 1068.3,
+          "p95_latency_ms": 1269.57
+        },
+        "semantic_intent": {
+          "query_count": 15,
+          "ndcg_at_10": 0.9158,
+          "mrr_at_10": 1.0,
+          "recall_at_10": 0.8422,
+          "precision_at_3": 0.6222,
+          "p50_latency_ms": 1135.92,
+          "p95_latency_ms": 1280.2
+        }
+      }
+    }
+  },
+  "statistical_significance": {
+    "hybrid_vs_bm25_ndcg10": {
+      "mean_delta": 0.0153,
+      "t_statistic": 1.2545,
+      "p_value": 0.214614
+    },
+    "hybrid_vs_vector_ndcg10": {
+      "mean_delta": 0.0602,
+      "t_statistic": 3.235,
+      "p_value": 0.001995
+    },
+    "hybrid_rerank_vs_bm25_ndcg10": {
+      "mean_delta": 0.0462,
+      "t_statistic": 2.4589,
+      "p_value": 0.016888
+    },
+    "hybrid_rerank_vs_vector_ndcg10": {
+      "mean_delta": 0.0911,
+      "t_statistic": 3.5246,
+      "p_value": 0.000827
+    },
+    "hybrid_rerank_vs_hybrid_ndcg10": {
+      "mean_delta": 0.0309,
+      "t_statistic": 1.8523,
+      "p_value": 0.068981
+    },
+    "hybrid_rerank_vs_bm25_mrr10": {
+      "mean_delta": 0.0437,
+      "t_statistic": 1.9887,
+      "p_value": 0.051381
+    },
+    "hybrid_rerank_vs_vector_mrr10": {
+      "mean_delta": 0.1064,
+      "t_statistic": 3.2829,
+      "p_value": 0.00173
+    }
+  },
+  "sample_comparisons": [
+    {
+      "query_id": "Q01",
+      "category": "exact_sku_code",
+      "query": "DRP-24V240W-S1",
+      "mode": "bm25",
+      "top3_skus": [
+        "DRP-24V240W-S1",
+        "DRP-24V240W-EX",
+        "DRP-24V240W-RED"
+      ],
+      "ndcg_at_10": 0.9639,
+      "latency_ms": 0.81
+    },
+    {
+      "query_id": "Q16",
+      "category": "semantic_intent",
+      "query": "prevent moisture buildup and winter frost inside outdoor electrical control cabinet",
+      "mode": "bm25",
+      "top3_skus": [
+        "HTR-DIN-150W-PTC",
+        "HTR-DIN-400W-FAN",
+        "DUCT-SLAT-4060"
+      ],
+      "ndcg_at_10": 0.8804,
+      "latency_ms": 0.91
+    },
+    {
+      "query_id": "Q31",
+      "category": "attribute_spec",
+      "query": "24V 240W redundant DIN rail power supply ORing",
+      "mode": "bm25",
+      "top3_skus": [
+        "DRP-24V240W-RED",
+        "DRP-24V480W-RED",
+        "ORING-24V-40A"
+      ],
+      "ndcg_at_10": 0.9904,
+      "latency_ms": 0.53
+    },
+    {
+      "query_id": "Q47",
+      "category": "ambiguous_synonym",
+      "query": "heat camera to spot hot circuit breakers and loose electrical lugs",
+      "mode": "bm25",
+      "top3_skus": [
+        "THERM-CAM-256-PRO",
+        "THERM-CAM-384-IND",
+        "LEAK-LORA-SPOT"
+      ],
+      "ndcg_at_10": 1.0,
+      "latency_ms": 0.57
+    },
+    {
+      "query_id": "Q01",
+      "category": "exact_sku_code",
+      "query": "DRP-24V240W-S1",
+      "mode": "vector",
+      "top3_skus": [
+        "DRP-24V240W-RED",
+        "DRP-24V240W-S1",
+        "DRP-24V480W-S1"
+      ],
+      "ndcg_at_10": 0.7967,
+      "latency_ms": 6.78
+    },
+    {
+      "query_id": "Q16",
+      "category": "semantic_intent",
+      "query": "prevent moisture buildup and winter frost inside outdoor electrical control cabinet",
+      "mode": "vector",
+      "top3_skus": [
+        "HYGRO-DIN-24V",
+        "HTR-DIN-150W-PTC",
+        "ENV-MON-RACK"
+      ],
+      "ndcg_at_10": 0.8804,
+      "latency_ms": 39.36
+    },
+    {
+      "query_id": "Q31",
+      "category": "attribute_spec",
+      "query": "24V 240W redundant DIN rail power supply ORing",
+      "mode": "vector",
+      "top3_skus": [
+        "DRP-24V240W-RED",
+        "ORING-24V-40A",
+        "DRP-24V480W-RED"
+      ],
+      "ndcg_at_10": 0.9787,
+      "latency_ms": 9.1
+    },
+    {
+      "query_id": "Q47",
+      "category": "ambiguous_synonym",
+      "query": "heat camera to spot hot circuit breakers and loose electrical lugs",
+      "mode": "vector",
+      "top3_skus": [
+        "THERM-CAM-256-PRO",
+        "CAM-THERM-PERIM",
+        "LEAK-LORA-SPOT"
+      ],
+      "ndcg_at_10": 0.8772,
+      "latency_ms": 9.01
+    },
+    {
+      "query_id": "Q01",
+      "category": "exact_sku_code",
+      "query": "DRP-24V240W-S1",
+      "mode": "hybrid",
+      "top3_skus": [
+        "DRP-24V240W-S1",
+        "DRP-24V240W-RED",
+        "DRP-24V240W-EX"
+      ],
+      "ndcg_at_10": 1.0,
+      "latency_ms": 9.2
+    },
+    {
+      "query_id": "Q16",
+      "category": "semantic_intent",
+      "query": "prevent moisture buildup and winter frost inside outdoor electrical control cabinet",
+      "mode": "hybrid",
+      "top3_skus": [
+        "HTR-DIN-150W-PTC",
+        "HYGRO-DIN-24V",
+        "HTR-DIN-400W-FAN"
+      ],
+      "ndcg_at_10": 0.9897,
+      "latency_ms": 10.26
+    },
+    {
+      "query_id": "Q31",
+      "category": "attribute_spec",
+      "query": "24V 240W redundant DIN rail power supply ORing",
+      "mode": "hybrid",
+      "top3_skus": [
+        "DRP-24V240W-RED",
+        "DRP-24V480W-RED",
+        "ORING-24V-40A"
+      ],
+      "ndcg_at_10": 1.0,
+      "latency_ms": 8.86
+    },
+    {
+      "query_id": "Q47",
+      "category": "ambiguous_synonym",
+      "query": "heat camera to spot hot circuit breakers and loose electrical lugs",
+      "mode": "hybrid",
+      "top3_skus": [
+        "THERM-CAM-256-PRO",
+        "THERM-CAM-384-IND",
+        "LEAK-LORA-SPOT"
+      ],
+      "ndcg_at_10": 1.0,
+      "latency_ms": 10.67
+    },
+    {
+      "query_id": "Q01",
+      "category": "exact_sku_code",
+      "query": "DRP-24V240W-S1",
+      "mode": "hybrid_rerank",
+      "top3_skus": [
+        "DRP-24V240W-S1",
+        "DRP-24V480W-S1",
+        "DRP-24V120W-S1"
+      ],
+      "ndcg_at_10": 0.9131,
+      "latency_ms": 955.54
+    },
+    {
+      "query_id": "Q16",
+      "category": "semantic_intent",
+      "query": "prevent moisture buildup and winter frost inside outdoor electrical control cabinet",
+      "mode": "hybrid_rerank",
+      "top3_skus": [
+        "HTR-DIN-150W-PTC",
+        "HTR-DIN-400W-FAN",
+        "HYGRO-DIN-24V"
+      ],
+      "ndcg_at_10": 0.9463,
+      "latency_ms": 1007.5
+    },
+    {
+      "query_id": "Q31",
+      "category": "attribute_spec",
+      "query": "24V 240W redundant DIN rail power supply ORing",
+      "mode": "hybrid_rerank",
+      "top3_skus": [
+        "DRP-24V240W-RED",
+        "DRP-24V480W-RED",
+        "DRP-24V240W-S1"
+      ],
+      "ndcg_at_10": 0.9837,
+      "latency_ms": 488.3
+    },
+    {
+      "query_id": "Q47",
+      "category": "ambiguous_synonym",
+      "query": "heat camera to spot hot circuit breakers and loose electrical lugs",
+      "mode": "hybrid_rerank",
+      "top3_skus": [
+        "THERM-CAM-256-PRO",
+        "THERM-CAM-384-IND",
+        "CAM-THERM-PERIM"
+      ],
+      "ndcg_at_10": 1.0,
+      "latency_ms": 1052.74
+    }
+  ]
+}
